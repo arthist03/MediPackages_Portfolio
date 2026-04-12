@@ -1,12 +1,17 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom"; // ← ADDED
 import App from "./App.tsx";
 import "./index.css";
 import emailjs from "@emailjs/browser";
-emailjs.init(process.env.EMAILJS_PUBLIC_KEY || "");
+
+// Initialize EmailJS (Vite way - safer)
+emailjs.init(import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "");
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <App />
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <App />
+    </BrowserRouter>
   </StrictMode>,
 );

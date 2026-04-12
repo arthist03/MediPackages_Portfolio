@@ -3,18 +3,18 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router';
-import { AnimatePresence } from 'motion/react';
-import { Navbar } from './components/Navbar';
-import { Footer } from './components/Footer';
-import Home from './pages/Home';
-import Features from './pages/Features';
-import AboutUs from './pages/AboutUs';
-import ContactUs from './pages/ContactUs';
+import { Routes, Route, useLocation } from "react-router-dom"; // ← FIXED import
+import { AnimatePresence } from "motion/react";
+import { Navbar } from "./components/Navbar";
+import { Footer } from "./components/Footer";
+import Home from "./pages/Home";
+import Features from "./pages/Features";
+import AboutUs from "./pages/AboutUs";
+import ContactUs from "./pages/ContactUs";
 
 function AnimatedRoutes() {
   const location = useLocation();
-  
+
   return (
     <AnimatePresence mode="wait">
       {/* @ts-ignore */}
@@ -30,15 +30,12 @@ function AnimatedRoutes() {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <div className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic">
-        <Navbar />
-        <main className="flex-grow">
-          <AnimatedRoutes />
-        </main>
-        <Footer />
-      </div>
-    </BrowserRouter>
+    <div className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic">
+      <Navbar />
+      <main className="flex-grow">
+        <AnimatedRoutes />
+      </main>
+      <Footer />
+    </div>
   );
 }
-
