@@ -1,6 +1,6 @@
-import { Link } from 'react-router';
-import { Activity, Twitter, Linkedin, Github } from 'lucide-react';
-import { MedicalSearchIcon } from './MedicalSearchIcon';
+import { Link } from "react-router-dom";
+import { Twitter, Linkedin, Github } from "lucide-react";
+import { MedicalSearchIcon } from "./MedicalSearchIcon";
 
 export function Footer() {
   return (
@@ -17,50 +17,112 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-slate-400 max-w-sm mb-8 leading-relaxed">
-              Simplifying healthcare billing with AI-powered search, PMJAY rule validation, and real-time package verification.
+              Simplifying healthcare billing with AI-powered search, PMJAY rule
+              validation, and real-time package verification.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors">
+              <a
+                href="#"
+                className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors"
+              >
                 <Twitter size={20} />
               </a>
-              <a href="#" className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors">
+              <a
+                href="#"
+                className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors"
+              >
                 <Linkedin size={20} />
               </a>
-              <a href="#" className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors">
+              <a
+                href="#"
+                className="p-2 rounded-full bg-slate-800 hover:bg-oceanic hover:text-white transition-colors"
+              >
                 <Github size={20} />
               </a>
             </div>
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Product</h3>
+            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">
+              Product
+            </h3>
             <ul className="space-y-4">
-              <li><Link to="/features" className="hover:text-electric transition-colors">Features</Link></li>
-              <li><Link to="#" className="hover:text-electric transition-colors">Pricing</Link></li>
-              <li><Link to="#" className="hover:text-electric transition-colors">Case Studies</Link></li>
-              <li><Link to="#" className="hover:text-electric transition-colors">Reviews</Link></li>
+              <li>
+                <Link
+                  to="/features"
+                  className="hover:text-electric transition-colors"
+                >
+                  Features
+                </Link>
+              </li>
+              <li>
+                <Link to="#" className="hover:text-electric transition-colors">
+                  Pricing
+                </Link>
+              </li>
+              <li>
+                <Link to="#" className="hover:text-electric transition-colors">
+                  Case Studies
+                </Link>
+              </li>
+              <li>
+                <Link to="#" className="hover:text-electric transition-colors">
+                  Reviews
+                </Link>
+              </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Company</h3>
+            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">
+              Company
+            </h3>
             <ul className="space-y-4">
-              <li><Link to="/about" className="hover:text-electric transition-colors">About Us</Link></li>
-              <li><Link to="/contact" className="hover:text-electric transition-colors">Contact</Link></li>
-              <li><Link to="#" className="hover:text-electric transition-colors">Careers</Link></li>
-              <li><Link to="#" className="hover:text-electric transition-colors">Privacy Policy</Link></li>
+              <li>
+                <Link
+                  to="/about"
+                  className="hover:text-electric transition-colors"
+                >
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contact"
+                  className="hover:text-electric transition-colors"
+                >
+                  Contact
+                </Link>
+              </li>
+              <li>
+                <Link to="#" className="hover:text-electric transition-colors">
+                  Careers
+                </Link>
+              </li>
+              <li>
+                <Link to="#" className="hover:text-electric transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-16 pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} Team MediPackages. Made with 💙 in India 🇮🇳.
+            © {new Date().getFullYear()} Team MediPackages. Made with 💙 in
+            India 🇮🇳.
           </p>
           <div className="flex gap-6 text-sm text-slate-500">
-            <Link to="#" className="hover:text-white transition-colors">Terms</Link>
-            <Link to="#" className="hover:text-white transition-colors">Privacy</Link>
-            <Link to="#" className="hover:text-white transition-colors">Cookies</Link>
+            <Link to="#" className="hover:text-white transition-colors">
+              Terms
+            </Link>
+            <Link to="#" className="hover:text-white transition-colors">
+              Privacy
+            </Link>
+            <Link to="#" className="hover:text-white transition-colors">
+              Cookies
+            </Link>
           </div>
         </div>
       </div>

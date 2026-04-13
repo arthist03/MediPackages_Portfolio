@@ -65,7 +65,7 @@ export default function AboutUs() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="my-16 relative rounded-3xl overflow-hidden h-[400px]"
+              className="my-16 relative rounded-3xl overflow-hidden h-100"
             >
               <img
                 src={`${baseUrl}Together.jpg`}
@@ -73,7 +73,7 @@ export default function AboutUs() {
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent flex items-end p-8">
+              <div className="absolute inset-0 bg-linear-to-t from-slate-900/80 to-transparent flex items-end p-8">
                 <p className="text-white font-medium text-lg max-w-2xl">
                   "Making healthcare accessible, one package at a time."
                 </p>
@@ -118,7 +118,7 @@ export default function AboutUs() {
                   href={member.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block relative overflow-hidden rounded-2xl aspect-[3/4] mb-4 bg-slate-100"
+                  className="block relative overflow-hidden rounded-2xl aspect-3/4 mb-4 bg-slate-100"
                 >
                   <div className="absolute inset-0 opacity-20 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiMwMDUyRDQiLz48L3N2Zz4=')]"></div>
 
@@ -128,7 +128,7 @@ export default function AboutUs() {
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 filter grayscale group-hover:grayscale-0 relative z-10 mix-blend-multiply"
                     referrerPolicy="no-referrer"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-oceanic/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20"></div>
+                  <div className="absolute inset-0 bg-linear-to-t from-oceanic/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20"></div>
 
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-30 pointer-events-none flex items-center justify-center">
                     <svg

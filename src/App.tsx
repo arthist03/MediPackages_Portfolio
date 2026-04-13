@@ -32,7 +32,7 @@ export default function App() {
   return (
     <div className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic">
       <Navbar />
-      <main className="flex-grow">
+      <main className="grow">
         <AnimatedRoutes />
       </main>
       <Footer />
