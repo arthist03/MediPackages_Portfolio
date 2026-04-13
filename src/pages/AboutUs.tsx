@@ -2,6 +2,36 @@ import { motion } from "motion/react";
 import { PageTransition } from "@/components/PageTransition";
 
 export default function AboutUs() {
+  // Use Vite's BASE_URL to handle GitHub Pages subfolders automatically
+  const baseUrl = import.meta.env.BASE_URL;
+
+  const teamMembers = [
+    {
+      name: "Arth Kadiya",
+      role: "Lead Developer",
+      img: "1.jpg",
+      linkedin: "https://www.linkedin.com/in/arthkadiya/",
+    },
+    {
+      name: "Dr. Fahim C.",
+      role: "Lead Developer iOS",
+      img: "2.jpg",
+      linkedin: "#",
+    },
+    {
+      name: "Dr. Ravi Jadav",
+      role: "AI & Backend Developer",
+      img: "3.jpg",
+      linkedin: "https://www.linkedin.com/in/drravijadav/",
+    },
+    {
+      name: "Dr. Anubhav Gupta",
+      role: "Mentor",
+      img: "4.jpg",
+      linkedin: "https://www.linkedin.com/in/anubhav-gupta-05b94080/",
+    },
+  ];
+
   return (
     <PageTransition className="pt-32 pb-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -38,7 +68,7 @@ export default function AboutUs() {
               className="my-16 relative rounded-3xl overflow-hidden h-[400px]"
             >
               <img
-                src="/Together.jpg"
+                src={`${baseUrl}Together.jpg`}
                 alt="Team walking together"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -75,32 +105,7 @@ export default function AboutUs() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              {
-                name: "Arth Kadiya",
-                role: "Lead Developer",
-                img: "1.jpg",
-                linkedin: "https://www.linkedin.com/in/arthkadiya/",
-              },
-              {
-                name: "Dr. Fahim C.",
-                role: "Lead Developer iOS",
-                img: "2.jpg",
-                linkedin: "#",
-              },
-              {
-                name: "Dr. Ravi Jadav",
-                role: "AI & Backend Developer",
-                img: "3.jpg",
-                linkedin: "https://www.linkedin.com/in/drravijadav/",
-              },
-              {
-                name: "Dr. Anubhav Gupta",
-                role: "Mentor",
-                img: "4.jpg",
-                linkedin: "https://www.linkedin.com/in/anubhav-gupta-05b94080/",
-              },
-            ].map((member, idx) => (
+            {teamMembers.map((member, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
@@ -115,18 +120,16 @@ export default function AboutUs() {
                   rel="noopener noreferrer"
                   className="block relative overflow-hidden rounded-2xl aspect-[3/4] mb-4 bg-slate-100"
                 >
-                  {/* Doodle Background Pattern */}
                   <div className="absolute inset-0 opacity-20 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiMwMDUyRDQiLz48L3N2Zz4=')]"></div>
 
                   <img
-                    src={`/${member.img}`}
+                    src={`${baseUrl}${member.img}`}
                     alt={member.name}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 filter grayscale group-hover:grayscale-0 relative z-10 mix-blend-multiply"
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-oceanic/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20"></div>
 
-                  {/* Cool Doodle Overlay on Hover */}
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-30 pointer-events-none flex items-center justify-center">
                     <svg
                       className="w-24 h-24 text-white/30 animate-spin-slow"
