@@ -13,9 +13,12 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # If the request is NOT already targeting the dist/ directory
+  # Don't rewrite requests for the /app/ directory (Flutter app lives at repo root)
+  RewriteCond %{REQUEST_URI} !^/app/
+
+  # Don't rewrite requests already targeting dist/
   RewriteCond %{REQUEST_URI} !^/dist/
 
-  # Rewrite all requests to serve from the dist/ folder
+  # Rewrite all other requests to serve from the dist/ folder
   RewriteRule ^(.*)$ /dist/$1 [L]
 </IfModule>
