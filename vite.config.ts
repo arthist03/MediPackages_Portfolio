@@ -3,9 +3,10 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(({mode}) => {
+export default defineConfig(() => {
   return {
-    base: mode === 'production' ? '/MediPackages_Portfolio/' : '/',
+    // Custom domain serves from site root, not /<repo-name>/.
+    base: '/',
 
     plugins: [react(), tailwindcss()],
     resolve: {
