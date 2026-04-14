@@ -8694,14 +8694,14 @@ s=q}for(;;)switch(s){case 0:if($.al==null)A.bap()
 $.al.toString
 q=3
 s=6
-return A.k($.b7M().Ck(0,"config.env"),$async$UG)
+return A.k($.b7M().Ck(0,"env.txt"),$async$UG)
 case 6:q=1
 s=5
 break
 case 3:q=2
 f=p.pop()
 o=A.ab(f)
-A.dQ().$1("\u26a0\ufe0f .env file not found \u2014 using defaults: "+A.j(o))
+A.dQ().$1("\u26a0\ufe0f env.txt file not found \u2014 using defaults: "+A.j(o))
 s=5
 break
 case 2:s=1
