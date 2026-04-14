@@ -13,6 +13,8 @@ const navLinks = [
   { name: "Contact", path: "/contact" },
 ];
 
+const APP_FOLDER_PATH = `${import.meta.env.BASE_URL}app/index.html`;
+
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -98,7 +100,7 @@ export function Navbar() {
                 variant="primary"
                 className="py-2.5 px-6"
                 onClick={() => {
-                  window.location.href = "./app/";
+                  window.location.href = APP_FOLDER_PATH;
                 }}
               >
                 Get Started
@@ -145,7 +147,7 @@ export function Navbar() {
                 variant="primary"
                 className="w-full"
                 onClick={() => {
-                  window.location.href = "./app/";
+                  window.location.href = APP_FOLDER_PATH;
                 }}
               >
                 Get Started
