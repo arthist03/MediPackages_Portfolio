@@ -8694,7 +8694,7 @@ s=q}for(;;)switch(s){case 0:if($.al==null)A.bap()
 $.al.toString
 q=3
 s=6
-return A.k($.b7M().Ck(0,".env"),$async$UG)
+return A.k($.b7M().Ck(0,"config.env"),$async$UG)
 case 6:q=1
 s=5
 break
