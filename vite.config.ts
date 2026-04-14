@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    // Custom domain serves from site root, not /<repo-name>/.
+    // Serve from root path for standard hosting providers (for example Hostinger root).
     base: '/',
 
     plugins: [react(), tailwindcss()],
