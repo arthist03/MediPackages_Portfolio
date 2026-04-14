@@ -94,7 +94,13 @@ export function Navbar() {
           {/* CTA & Mobile Toggle */}
           <div className="flex items-center gap-4">
             <div className="hidden md:block">
-              <MagnetButton variant="primary" className="py-2.5 px-6">
+              <MagnetButton
+                variant="primary"
+                className="py-2.5 px-6"
+                onClick={() => {
+                  window.location.href = "./app/";
+                }}
+              >
                 Get Started
               </MagnetButton>
             </div>
@@ -135,7 +141,13 @@ export function Navbar() {
               </Link>
             ))}
             <div className="mt-4 pt-4 border-t border-slate-200">
-              <MagnetButton variant="primary" className="w-full">
+              <MagnetButton
+                variant="primary"
+                className="w-full"
+                onClick={() => {
+                  window.location.href = "./app/";
+                }}
+              >
                 Get Started
               </MagnetButton>
             </div>
