@@ -11,6 +11,9 @@ import Home from "./pages/Home";
 import Features from "./pages/Features";
 import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
+import GetStarted from "./pages/GetStarted.tsx";
+import AndroidBeta from "./pages/AndroidBeta.tsx";
+import IOSBeta from "./pages/IOSBeta.tsx";
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -23,6 +26,9 @@ function AnimatedRoutes() {
         <Route path="/features" element={<Features />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/contact" element={<ContactUs />} />
+        <Route path="/get-started" element={<GetStarted />} />
+        <Route path="/get-started/android" element={<AndroidBeta />} />
+        <Route path="/get-started/ios" element={<IOSBeta />} />
       </Routes>
     </AnimatePresence>
   );

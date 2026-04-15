@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Righteous&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -19,10 +19,128 @@
     @apply bg-slate-900/70 backdrop-blur-md border border-slate-700/50 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
   }
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-oceanic to-electric;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-oceanic to-electric;
   }
 }
 
 body {
   @apply bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden;
+}
+
+.nav-9 .item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 18px 14px;
+  margin-left: 4px;
+  margin-right: 4px;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: transparent;
+  border-radius: 9999px;
+  overflow: visible;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.nav-9 {
+  background: transparent;
+  border-radius: 9999px;
+  gap: 2px;
+}
+
+.nav-9 .item .linktext {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  position: relative;
+  top: 0;
+  text-align: center;
+  z-index: 2;
+  color: #60a5fa;
+  text-decoration: none;
+  font-family: "Outfit", Arial, sans-serif;
+  text-transform: uppercase;
+  transition: color 0.25s ease, transform 0.25s ease, top 0.25s ease;
+}
+
+.nav-9 .item .linktext::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: calc(100% + 20px);
+  height: calc(100% + 18px);
+  border-left: 2px solid #60a5fa;
+  border-right: 2px solid #60a5fa;
+  border-radius: 9999px;
+  transition: max-height 0.3s ease, transform 0.3s ease, opacity 0.2s ease;
+  opacity: 0.95;
+  background: transparent;
+  max-height: 0%;
+  transform: translateY(14px);
+}
+
+.nav-9 .item .linktext::after {
+  display: inline-block;
+  content: attr(data-text);
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  width: max-content;
+  white-space: nowrap;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  font-size: 0.52em;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: #60a5fa;
+  transform: translate(-50%, 14px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav-9 .item:hover .linktext::before,
+.nav-9 .item.is-active .linktext::before {
+  max-height: 160%;
+  transition-delay: 0.12s;
+  transform: translateY(0%);
+}
+
+.nav-9 .item:hover .linktext::after,
+.nav-9 .item.is-active .linktext::after {
+  opacity: 1;
+  transition-delay: 0.2s;
+  transform: translate(-50%, 0);
+}
+
+.nav-9 .item:hover .linktext,
+.nav-9 .item.is-active .linktext {
+  color: #0052d4;
+  top: -5px;
+  transform: scale(1.08);
+}
+
+.nav-9.compact .item {
+  min-height: 40px;
+  padding: 8px 14px 10px;
+  margin-left: 2px;
+  margin-right: 2px;
+}
+
+.nav-9.compact .item .linktext {
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+}
+
+.nav-9.compact .item .linktext::before {
+  top: -8px;
+  left: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 14px);
+}
+
+.nav-9.compact .item .linktext::after {
+  top: 18px;
+  font-size: 0.48em;
 }

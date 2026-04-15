@@ -9,24 +9,28 @@ export default function AboutUs() {
     {
       name: "Arth Kadiya",
       role: "Lead Developer",
+      institution: "Masters in MedTech, AIIMS Jodhpur",
       img: "1.jpg",
-      linkedin: "https://www.linkedin.com/in/arthkadiya/",
+      linkedin: "https://arth-portfolio.vercel.app/",
     },
     {
       name: "Dr. Fahim C.",
       role: "Lead Developer iOS",
+      institution: "Masters in MedTech, AIIMS Jodhpur",
       img: "2.jpg",
       linkedin: "#",
     },
     {
       name: "Dr. Ravi Jadav",
       role: "AI & Backend Developer",
+      institution: "Masters-Phd in MedTech, AIIMS Jodhpur",
       img: "3.jpg",
       linkedin: "https://www.linkedin.com/in/drravijadav/",
     },
     {
       name: "Dr. Anubhav Gupta",
       role: "Mentor",
+      institution: "Associate Professor, Transfusion Medicine, AIIMS Jodhpur",
       img: "4.jpg",
       linkedin: "https://www.linkedin.com/in/anubhav-gupta-05b94080/",
     },
@@ -88,9 +92,9 @@ export default function AboutUs() {
             >
               We set out to build a platform that translates clinical needs into
               clear, actionable financial packages. Today, MediPackages helps
-              hospital staff across India reduce billing errors, enforce PMJAY
-              rules automatically, and focus on what really matters: patient
-              care.
+              hospital staff across India reduce errors & enforce MAA YOJANA &
+              PMJAY rules automatically, and focus on what really matters:
+              patient care.
             </motion.p>
           </div>
         </div>
@@ -152,6 +156,9 @@ export default function AboutUs() {
                   </a>
                 </h3>
                 <p className="text-sm text-slate-500">{member.role}</p>
+                <p className="text-xs text-oceanic/80 mt-1">
+                  {member.institution}
+                </p>
               </motion.div>
             ))}
           </div>

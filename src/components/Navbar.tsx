@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { MagnetButton } from "./MagnetButton";
@@ -7,18 +7,17 @@ import { MedicalSearchIcon } from "./MedicalSearchIcon";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { name: "Home", path: "/" },
-  { name: "Features", path: "/features" },
-  { name: "About Us", path: "/about" },
-  { name: "Contact", path: "/contact" },
+  { name: "Home", subText: "Welcome", path: "/" },
+  { name: "Features", subText: "About App", path: "/features" },
+  { name: "About Us", subText: "Developers", path: "/about" },
+  { name: "Contact", subText: "Reach Out To Us", path: "/contact" },
 ];
-
-const APP_FOLDER_PATH = `${import.meta.env.BASE_URL}app/index.html`;
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -39,7 +38,7 @@ export function Navbar() {
     <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        scrolled ? "py-3 sm:py-4" : "py-4 sm:py-6",
+        scrolled ? "py-2 sm:py-3" : "py-4 sm:py-6",
       )}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -47,47 +46,49 @@ export function Navbar() {
           className={cn(
             "flex items-center justify-between rounded-full transition-all duration-500",
             scrolled
-              ? "glass-panel px-4 py-2.5 sm:px-6 sm:py-3"
+              ? "bg-white/80 backdrop-blur-xl border border-white/70 shadow-[0_10px_30px_rgba(0,82,212,0.12)] px-3 py-2 sm:px-5 sm:py-2.5"
               : "bg-transparent px-2 py-2",
           )}
         >
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-xl overflow-hidden shadow-md group-hover:shadow-electric/40 transition-shadow">
+            <div
+              className={cn(
+                "rounded-xl overflow-hidden shadow-md group-hover:shadow-electric/40 transition-all duration-300",
+                scrolled ? "w-9 h-9" : "w-10 h-10",
+              )}
+            >
               <MedicalSearchIcon className="w-full h-full" />
             </div>
-            <span className="font-display font-bold text-xl tracking-tight text-slate-900">
+            <span
+              className={cn(
+                "font-display font-bold tracking-tight text-slate-900 transition-all duration-300",
+                scrolled ? "text-lg" : "text-xl",
+              )}
+            >
               MediPackages
             </span>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1">
+          <nav
+            className={cn(
+              "hidden md:flex items-center nav-9",
+              scrolled && "compact",
+            )}
+          >
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
                 <Link
                   key={link.name}
                   to={link.path}
-                  className={cn(
-                    "relative px-4 py-2 text-sm font-medium rounded-full transition-colors",
-                    isActive
-                      ? "text-oceanic"
-                      : "text-slate-600 hover:text-slate-900",
-                  )}
+                  data-text={link.subText}
+                  className={cn("item", isActive && "is-active")}
                 >
-                  {isActive && (
-                    <motion.div
-                      layoutId="nav-pill"
-                      className="absolute inset-0 bg-oceanic/10 rounded-full -z-10"
-                      transition={{
-                        type: "spring",
-                        stiffness: 300,
-                        damping: 30,
-                      }}
-                    />
-                  )}
-                  {link.name}
+                  <span className="linktext" data-text={link.subText}>
+                    {link.name}
+                  </span>
                 </Link>
               );
             })}
@@ -98,16 +99,19 @@ export function Navbar() {
             <div className="hidden md:block">
               <MagnetButton
                 variant="primary"
-                className="py-2.5 px-6"
+                className={cn(
+                  "transition-all duration-300",
+                  scrolled ? "py-2 px-5 text-[13px]" : "py-2.5 px-6",
+                )}
                 onClick={() => {
-                  window.location.href = APP_FOLDER_PATH;
+                  navigate("/get-started");
                 }}
               >
                 Get Started
               </MagnetButton>
             </div>
             <button
-              className="md:hidden p-2 text-slate-600"
+              className="md:hidden p-2 text-oceanic"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
@@ -136,7 +140,7 @@ export function Navbar() {
                   "px-4 py-3 rounded-xl text-sm font-medium transition-colors",
                   location.pathname === link.path
                     ? "bg-oceanic/10 text-oceanic"
-                    : "text-slate-600 hover:bg-slate-50",
+                    : "text-electric hover:bg-slate-50",
                 )}
               >
                 {link.name}
@@ -147,7 +151,8 @@ export function Navbar() {
                 variant="primary"
                 className="w-full"
                 onClick={() => {
-                  window.location.href = APP_FOLDER_PATH;
+                  setMobileMenuOpen(false);
+                  navigate("/get-started");
                 }}
               >
                 Get Started

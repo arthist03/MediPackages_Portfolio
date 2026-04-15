@@ -54,9 +54,9 @@ export default function Features() {
                 AI Smart Search
               </h3>
               <p className="text-slate-600 max-w-md mb-8">
-                Powered by Groq LLM, our search engine understands complex
-                medical terminology, abbreviations, and symptoms to find the
-                exact PMJAY package you need in milliseconds.
+                Powered by MediPackages LLM, our search engine understands
+                complex medical terminology, abbreviations, and symptoms to find
+                the exact MAA YOJANA & PMJAY package you need in seconds.
               </p>
 
               {/* Mock UI Element */}

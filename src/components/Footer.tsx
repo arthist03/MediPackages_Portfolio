@@ -17,8 +17,11 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-slate-400 max-w-sm mb-8 leading-relaxed">
-              Simplifying healthcare billing with AI-powered search, PMJAY rule
-              validation, and real-time package verification.
+              Simplifying healthcare with AI-powered search, MAA YOJANA & PMJAY
+              rule validation, and real-time package finding.
+            </p>
+            <p className="text-[11px] uppercase tracking-[0.14em] text-electric/80 mb-6">
+              Developed by AIIMS Jodhpur
             </p>
             <div className="flex gap-4">
               <a
@@ -95,14 +98,12 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="#" className="hover:text-electric transition-colors">
-                  Careers
-                </Link>
-              </li>
-              <li>
-                <Link to="#" className="hover:text-electric transition-colors">
+                <a
+                  href="https://arthist03.github.io/medipackages-legal/privacy-policy.html"
+                  className="hover:text-electric transition-colors"
+                >
                   Privacy Policy
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -114,15 +115,25 @@ export function Footer() {
             India 🇮🇳.
           </p>
           <div className="flex gap-6 text-sm text-slate-500">
-            <Link to="#" className="hover:text-white transition-colors">
+            <a
+              href="https://arthist03.github.io/medipackages-legal/terms-and-conditions.html"
+              className="hover:text-white transition-colors"
+            >
               Terms
-            </Link>
-            <Link to="#" className="hover:text-white transition-colors">
+            </a>
+            <a
+              href="https://arthist03.github.io/medipackages-legal/privacy-policy.html"
+              className="hover:text-white transition-colors"
+            >
               Privacy
-            </Link>
-            <Link to="#" className="hover:text-white transition-colors">
-              Cookies
-            </Link>
+            </a>
+            <a
+              href="https://arthist03.github.io/medipackages-legal/privacy-policy.html#cookies"
+              className="hover:text-white transition-colors"
+              aria-label="Cookie preferences"
+            >
+              Cookie Preferences
+            </a>
           </div>
         </div>
       </div>

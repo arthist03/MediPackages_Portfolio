@@ -10,8 +10,11 @@ import {
 } from "lucide-react";
 import { MagnetButton } from "@/components/MagnetButton";
 import { PageTransition } from "@/components/PageTransition";
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
+  const navigate = useNavigate();
+
   return (
     <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       {/* Hero Section */}
@@ -35,17 +38,20 @@ export default function Home() {
             </h1>
             <p className="text-lg text-slate-600 mb-10 max-w-xl leading-relaxed">
               Navigate complex PMJAY & MAA Yojana medical packages with ease.
-              Our platform uses Groq AI to match patients with the right care
+              Our platform uses AI to match patients with the right care
               packages and validate rules instantly.
+            </p>
+            <p className="text-xs font-medium uppercase tracking-[0.14em] text-oceanic/80 mb-6">
+              Developed by AIIMS Jodhpur
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <MagnetButton
                 variant="primary"
                 className="flex items-center gap-2"
+                onClick={() => navigate("/get-started")}
               >
-                Try Smart Search <ArrowRight size={18} />
+                Try Our App <ArrowRight size={18} />
               </MagnetButton>
-              <MagnetButton variant="outline">View Analytics</MagnetButton>
             </div>
 
             <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 text-sm text-slate-500 font-medium">
@@ -232,7 +238,7 @@ export default function Home() {
             {[
               {
                 title: "Smart Search",
-                desc: "Groq LLM-powered search understands medical jargon and finds the exact package instantly.",
+                desc: "MediPackages LLM-powered search understands medical jargon and finds the exact package instantly.",
                 icon: Search,
               },
               {
