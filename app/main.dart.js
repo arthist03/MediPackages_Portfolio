@@ -58354,7 +58354,7 @@ n=A.aU(s.ch.R(0.5),-1,1)
 m=f.h(0,"fullName")
 l=t.p
 m=A.a([new A.iC(1,B.cT,A.x(m==null?"Unknown User":m,h,B.ah,h,h,B.cW,h,h),h),B.a4],l)
-if(J.d(o,"admin"))m.push(A.a1(h,B.aik,B.k,h,h,new A.Z(A.D(B.d.N(25.5),B.G.k()>>>16&255,B.G.k()>>>8&255,B.G.k()&255),h,h,A.J(4),h,h,B.m),h,h,h,h,B.iw,h,h,h))
+if(J.d(o,"admin"))m.push(A.a1(h,B.aim,B.k,h,h,new A.Z(A.D(B.d.N(25.5),B.G.k()>>>16&255,B.G.k()>>>8&255,B.G.k()&255),h,h,A.J(4),h,h,B.m),h,h,h,h,B.iw,h,h,h))
 if(f.h(0,g)!=null){k=A.D(B.d.N(25.5),B.bJ.k()>>>16&255,B.bJ.k()>>>8&255,B.bJ.k()&255)
 j=A.J(4)
 B.b.G(m,A.a([B.a4,A.a1(h,A.x(A.b0(f.h(0,g)).toUpperCase(),h,h,h,h,B.afX,h,h),B.k,h,h,new A.Z(k,h,h,j,h,h,B.m),h,h,h,h,B.iw,h,h,h)],l))}m=A.ad(A.a([A.ba(A.ad(m,B.l,B.j,B.i,0),1)],l),B.l,B.bh,B.i,0)
@@ -58516,8 +58516,8 @@ break
 case 6:case 1:return A.t(q,r)
 case 2:return A.r(o.at(-1),r)}})
 return A.u($async$Fa,r)},
-I(a){var s,r,q,p,o,n,m,l=null,k=A.L(a),j=k.ax,i=j.a===B.U,h=A.bW(a,l,t.w).w,g=A.cJ(a,!0,t.g),f=j.b,e=A.jz(l,l,l,!0,!0,f,l,1,l,l,0,!1,l,!1,B.h,l,l,l,!0,l,l,l,l,l,B.ahN,l,l,l,1,l,!0),d=t.p
-h=A.a1(l,A.dO(A.kH(A.ai(A.a([A.aO(B.w5,A.D(B.d.N(229.5),B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),l,40),B.ab,B.ai2],d),B.l,B.aG,B.i),B.J,B.aO),l,l),B.k,l,l,new A.Z(f,l,l,B.jC,l,l,B.m),l,h.a.b*0.15,l,l,l,l,l,1/0)
+I(a){var s,r,q,p,o,n,m,l=null,k=A.L(a),j=k.ax,i=j.a===B.U,h=A.bW(a,l,t.w).w,g=A.cJ(a,!0,t.g),f=j.b,e=A.jz(l,l,l,!0,!0,f,l,1,l,l,0,!1,l,!1,B.h,l,l,l,!0,l,l,l,l,l,B.ahO,l,l,l,1,l,!0),d=t.p
+h=A.a1(l,A.dO(A.kH(A.ai(A.a([A.aO(B.w5,A.D(B.d.N(229.5),B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),l,40),B.ab,B.ai4],d),B.l,B.aG,B.i),B.J,B.aO),l,l),B.k,l,l,new A.Z(f,l,l,B.jC,l,l,B.m),l,h.a.b*0.15,l,l,l,l,l,1/0)
 s=k.ok
 r=s.z
 if(r==null)r=l
@@ -58536,7 +58536,7 @@ n=k.e
 s=A.hF(l,B.aU,!1,l,!0,B.A,l,A.i5(),this.d,l,l,l,l,l,2,A.eo(l,new A.ce(4,A.J(12),B.r),l,B.cj,l,l,l,l,!0,l,l,l,l,l,l,n.fr,!0,l,l,l,l,new A.ce(4,A.J(12),new A.aH(f,1.5,B.v,-1)),l,l,l,l,l,l,l,l,n.e,"Email Address",l,l,l,l,l,l,l,l,l,!0,!0,!1,l,p,l,l,l,l,l,l,l,l,l,l,l,l),B.E,!0,l,!0,l,!1,l,B.b2,l,l,l,l,B.lY,l,l,l,1,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,B.aC,l,l,l,l,l,l,l,l,l,l,l,s,!0,B.ak,l,B.b1,l,l,l,l)
 p=g.d?l:this.gauJ()
 f=A.ig(l,l,f,l,l,l,2,l,l,B.h,l,l,l,l,new A.bp(A.J(12),B.r),l,l,l,l,l)
-f=A.a([r,B.aa,q,B.bT,s,B.aW,A.cd(A.iB(g.d?B.lR:B.ahx,p,f),50,1/0)],d)
+f=A.a([r,B.aa,q,B.bT,s,B.aW,A.cd(A.iB(g.d?B.lR:B.ahy,p,f),50,1/0)],d)
 if(g.e!=null){j=j.fy
 s=A.D(B.d.N(25.5),j.k()>>>16&255,j.k()>>>8&255,j.k()&255)
 r=A.J(8)
@@ -58659,7 +58659,7 @@ I(a7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=A.L(a7),a3=a2
 a4=a3.b
 s=A.a1(a1,a1,B.k,a1,a1,new A.Z(a4,a1,a1,B.jC,a1,a1,B.m),a1,a6,a1,a1,a1,a1,a1,1/0)
 r=t.p
-q=A.cd(A.ai(A.a([A.kH(A.a1(a1,B.JL,B.k,a1,a1,new A.Z(A.D(51,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,B.bc),a1,a1,a1,a1,B.bf,a1,a1,a1),B.J,B.aO),B.a2,A.kH(B.ahV,B.N,B.aO),B.ab,A.kH(A.ai(A.a([A.x("Smarter way to choose your healthcare packages",a1,a1,a1,a1,A.U(a1,a1,A.D(153,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,a1,a1,a1,13,a1,a1,a1,a1,a1,!0,a1,0.5,a1,a1,a1,a1,a1,a1),a1,a1),B.dA,A.x("Developed by AIIMS Jodhpur",a1,a1,a1,a1,A.U(a1,a1,A.D(102,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,a1,a1,a1,11,a1,a1,B.W,a1,a1,!0,a1,1,a1,a1,a1,a1,a1,a1),a1,a1)],r),B.l,B.j,B.i),B.ef,B.aO)],r),B.l,B.aG,B.i),a6-30,1/0)
+q=A.cd(A.ai(A.a([A.kH(A.a1(a1,B.JL,B.k,a1,a1,new A.Z(A.D(51,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,B.bc),a1,a1,a1,a1,B.bf,a1,a1,a1),B.J,B.aO),B.a2,A.kH(B.ahW,B.N,B.aO),B.ab,A.kH(A.ai(A.a([A.x("Browse & search government scheme packages",a1,a1,a1,a1,A.U(a1,a1,A.D(153,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,a1,a1,a1,13,a1,a1,a1,a1,a1,!0,a1,0.5,a1,a1,a1,a1,a1,a1),a1,a1),B.dA,A.x("Developed by AIIMS Jodhpur",a1,a1,a1,a1,A.U(a1,a1,A.D(102,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),a1,a1,a1,a1,a1,a1,a1,a1,11,a1,a1,B.W,a1,a1,!0,a1,1,a1,a1,a1,a1,a1,a1),a1,a1)],r),B.l,B.j,B.i),B.ef,B.aO)],r),B.l,B.aG,B.i),a6-30,1/0)
 p=A.J(24)
 o=A.a([new A.b7(0,B.z,A.D(13,B.p.k()>>>16&255,B.p.k()>>>8&255,B.p.k()&255),B.le,20)],t.V)
 n=a2.ok
@@ -58696,7 +58696,7 @@ m=A.hF(a1,B.aU,!1,a1,!0,B.A,a1,A.i5(),a0.e,a1,a1,a1,a1,a1,2,A.eo(a1,new A.ce(4,A
 d=A.eg(A.x("Forgot Password?",a1,a1,a1,a1,A.U(a1,a1,a4,a1,a1,a1,a1,a1,a1,a1,a1,12,a1,a1,B.t,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1),new A.aXl(a7),a1)
 l=a5.d?a1:a0.gatT()
 g=A.ig(a1,a1,a4,a1,a1,a1,2,a1,a1,B.h,a1,a1,a1,a1,new A.bp(A.J(12),B.r),a1,a1,a1,a1,a1)
-m=A.a([k,B.ab,i,B.aW,f,B.aW,e,B.aW,h,B.a2,m,new A.fx(B.cM,a1,a1,d,a1),B.a2,A.cd(A.iB(a5.d?B.lR:B.ahR,l,g),50,1/0)],r)
+m=A.a([k,B.ab,i,B.aW,f,B.aW,e,B.aW,h,B.a2,m,new A.fx(B.cM,a1,a1,d,a1),B.a2,A.cd(A.iB(a5.d?B.lR:B.ahS,l,g),50,1/0)],r)
 if(a5.e!=null){a3=a3.fy
 l=A.D(B.d.N(25.5),a3.k()>>>16&255,a3.k()>>>8&255,a3.k()&255)
 k=A.J(8)
@@ -58889,7 +58889,7 @@ s=A.U(a1,a1,o?a1:s.b,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1
 n=A.aO(B.XR,m,a1,a1)
 f.push(A.E1(a0.w,A.eo(a1,new A.ce(4,A.J(12),B.cy),a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,j,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,k,"Years of Experience",!0,!0,!1,a1,n,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),B.If,s,B.b1,new A.aYj()))
 f.push(B.bT)
-f.push(a2.d?B.i0:A.b9J(A.a1(a1,B.aim,B.k,a1,a1,new A.Z(m,a1,a1,A.J(30),A.a([new A.b7(0,B.z,m.R(0.3),B.c9,8)],t.V),a1,B.m),a1,a1,a1,a1,B.cj,a1,a1,1/0),a0.gaDn()))
+f.push(a2.d?B.i0:A.b9J(A.a1(a1,B.aio,B.k,a1,a1,new A.Z(m,a1,a1,A.J(30),A.a([new A.b7(0,B.z,m.R(0.3),B.c9,8)],t.V),a1,B.m),a1,a1,a1,a1,B.cj,a1,a1,1/0),a0.gaDn()))
 return A.f6(a4,a3.fx,A.im(A.h_(A.ai(A.a([r,B.aW,A.f3(A.Wd(new A.ag(B.cS,A.bf6(A.ai(f,B.eO,B.j,B.i),a0.d),a1),a1,q,4,a1,new A.bp(p,B.r)),B.J,B.cR)],a),B.l,B.j,B.i),a1,B.E,B.cS,a1,B.ai)),a1,a1)}}
 A.aYs.prototype={
 $1(a){var s=this.a,r=s.c
@@ -59146,7 +59146,7 @@ o=p.e
 o.toString
 n.fj(A.DD(null,null,null,null,null,B.A,null,A.x(o,null,null,null,null,null,null,null),null,B.bC,null,null,null,null,null,null,null,null,null,null))}else n.aj(o).f.fj(B.ab6)}return A.t(null,r)}})
 return A.u($async$G0,r)},
-I(a){var s,r,q,p,o,n=null,m=A.L(a),l=A.bW(a,n,t.w).w.a.b*0.35,k=m.ax.b,j=A.a1(n,n,B.k,n,n,new A.Z(k,n,n,B.jC,n,n,B.m),n,l,n,n,n,n,n,1/0),i=t.p,h=A.cd(A.ai(A.a([A.kH(A.a1(n,B.Z_,B.k,n,n,new A.Z(A.D(51,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),n,n,n,n,n,B.bc),n,n,n,n,B.bf,n,n,n),B.J,B.aO),B.a2,A.kH(B.ahZ,B.N,B.aO)],i),B.l,B.aG,B.i),l-30,1/0),g=A.J(24),f=A.a([new A.b7(0,B.z,A.D(13,B.p.k()>>>16&255,B.p.k()>>>8&255,B.p.k()&255),B.le,20)],t.V),e=A.a([],i)
+I(a){var s,r,q,p,o,n=null,m=A.L(a),l=A.bW(a,n,t.w).w.a.b*0.35,k=m.ax.b,j=A.a1(n,n,B.k,n,n,new A.Z(k,n,n,B.jC,n,n,B.m),n,l,n,n,n,n,n,1/0),i=t.p,h=A.cd(A.ai(A.a([A.kH(A.a1(n,B.Z_,B.k,n,n,new A.Z(A.D(51,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255),n,n,n,n,n,B.bc),n,n,n,n,B.bf,n,n,n),B.J,B.aO),B.a2,A.kH(B.ai0,B.N,B.aO)],i),B.l,B.aG,B.i),l-30,1/0),g=A.J(24),f=A.a([new A.b7(0,B.z,A.D(13,B.p.k()>>>16&255,B.p.k()>>>8&255,B.p.k()&255),B.le,20)],t.V),e=A.a([],i)
 if(this.d){k=A.aO(B.dr,k,n,80)
 s=m.ok
 r=s.y
@@ -59242,7 +59242,7 @@ m=A.x("Total Package Value",e,e,e,e,A.U(e,e,m,e,e,e,e,e,e,e,e,13,e,e,B.a0,e,e,!0
 f=p===0?"\u20b9____":"\u20b9"+B.d.al(p,0)
 B.b.G(l,A.a([B.ab,A.a1(e,A.ad(A.a([m,A.x(f,e,e,e,e,A.U(e,e,B.e8,e,e,e,e,e,e,e,e,18,e,e,B.a6,e,e,!0,e,e,e,e,e,e,e,e),e,e)],k),B.l,B.bh,B.i,0),B.k,e,e,new A.Z(j,e,h,i,e,e,B.m),e,e,e,e,B.RD,e,e,e)],k))}l.push(B.aa)
 if(b.d===B.i_&&g.length!==0)l.push(A.cd(A.Bd(B.YP,B.aiS,new A.aO9(a0,b,a),A.ig(e,e,n.b,e,e,e,e,e,e,B.h,e,e,B.dO,e,new A.bp(A.J(14),B.r),e,e,e,e,e)),e,1/0))
-if(b.d===B.eJ)l.push(A.cd(A.tC(B.YN,B.aiB,new A.aOa(a,b),A.n_(e,e,e,e,e,e,e,e,e,e,e,e,B.dO,e,new A.bp(A.J(14),B.r),e,e,e,e,e)),e,1/0))
+if(b.d===B.eJ)l.push(A.cd(A.tC(B.YN,B.aiC,new A.aOa(a,b),A.n_(e,e,e,e,e,e,e,e,e,e,e,e,B.dO,e,new A.bp(A.J(14),B.r),e,e,e,e,e)),e,1/0))
 if(b.d===B.cO)l.push(A.cd(A.tC(A.aO(B.dr,B.e8,e,18),A.x("View Completed",e,e,e,e,A.U(e,e,B.e8,e,e,e,e,e,e,e,e,e,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e),new A.aOb(a,b),A.n_(e,e,e,e,e,e,e,e,e,e,e,e,B.dO,e,new A.bp(A.J(14),B.r),new A.aH(B.nC,1,B.v,-1),e,e,e,e)),e,1/0))
 return A.Wd(A.ez(!1,c,!0,new A.ag(B.aF,A.ai(l,B.w,B.j,B.i),e),e,!0,e,e,e,e,e,e,e,e,e,new A.aOc(b,a),e,e,e,e,e,e,e),e,e,2,B.eS,new A.bp(d,B.r))},
 amR(a3,a4,a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=null,a1=A.y(t.N,t.lh),a2=A.a([],t.DY)
@@ -59280,7 +59280,7 @@ if(b.d===B.i_)B.b.G(r,A.a([B.b0,A.ez(!1,A.J(20),!0,new A.ag(B.iv,A.aO(B.kJ,B.dI,
 return A.a1(s,A.ad(r,B.l,B.j,B.i,0),B.k,s,s,new A.Z(p,s,n,o,s,s,B.m),s,s,s,B.fW,B.is,s,s,s)}}
 A.aOh.prototype={
 $1(a){var s=null,r=A.J(20),q=this.a,p=A.x('Are you sure you want to delete "'+q.b+'"?',s,s,s,s,s,s,s)
-return A.i7(A.a([A.eg(B.hF,new A.aOf(a),s),A.iB(B.ahX,new A.aOg(this.b,q,a),A.ig(s,s,B.G,s,s,s,s,s,s,B.h,s,s,s,s,new A.bp(A.J(12),B.r),s,s,s,s,s))],t.p),s,s,s,p,s,new A.bp(r,B.r),B.ail,s)},
+return A.i7(A.a([A.eg(B.hF,new A.aOf(a),s),A.iB(B.ahZ,new A.aOg(this.b,q,a),A.ig(s,s,B.G,s,s,s,s,s,s,B.h,s,s,s,s,new A.bp(A.J(12),B.r),s,s,s,s,s))],t.p),s,s,s,p,s,new A.bp(r,B.r),B.ain,s)},
 $S:25}
 A.aOf.prototype={
 $0(){A.aM(this.a,!1).bJ(null)
@@ -59293,7 +59293,7 @@ $S:0}
 A.aOk.prototype={
 $1(a){var s=this,r=null,q=A.J(20),p=s.b,o=A.hF(r,B.aU,!0,r,!0,B.A,r,A.i5(),p,r,r,r,r,r,2,A.eo(r,new A.ce(4,A.J(12),B.cy),r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"Enter list name",r,r,r,r,r,r,r,r,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.E,!0,r,!0,r,!1,r,B.b2,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aC,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.ak,r,B.b1,r,r,r,r),n=A.eg(B.hF,new A.aOi(a),r),m=s.a.c
 m.toString
-return A.i7(A.a([n,A.iB(B.ahy,new A.aOj(p,s.c,s.d,a),A.ig(r,r,A.L(m).ax.b,r,r,r,r,r,r,B.h,r,r,r,r,new A.bp(A.J(12),B.r),r,r,r,r,r))],t.p),r,r,r,o,r,new A.bp(q,B.r),B.ait,r)},
+return A.i7(A.a([n,A.iB(B.ahz,new A.aOj(p,s.c,s.d,a),A.ig(r,r,A.L(m).ax.b,r,r,r,r,r,r,B.h,r,r,r,r,new A.bp(A.J(12),B.r),r,r,r,r,r))],t.p),r,r,r,o,r,new A.bp(q,B.r),B.aiv,r)},
 $S:25}
 A.aOi.prototype={
 $0(){A.aM(this.a,!1).bJ(null)
@@ -59323,7 +59323,7 @@ r=s.length
 if(r===0){r=this.b
 q=A.aO(B.oZ,r.ay,n,80)
 p=r.ok.r
-return A.dO(A.b8r(A.ai(A.a([q,B.a2,A.x("No package lists for today",n,n,n,n,p==null?n:p.hY(B.t),n,n),B.ab,A.x("Add a package from the home screen\nand a list will be created automatically!",n,n,n,n,n,B.aH,n),B.aW,A.cd(A.Bd(B.p4,B.aiz,new A.aOn(a),A.ig(n,n,r.ax.b,n,n,n,0,n,n,B.h,n,n,B.dO,n,new A.bp(A.J(14),B.r),n,n,n,n,n)),n,200)],t.p),B.l,B.aG,B.i),B.J,B.eg),n,n)}q=this.b
+return A.dO(A.b8r(A.ai(A.a([q,B.a2,A.x("No package lists for today",n,n,n,n,p==null?n:p.hY(B.t),n,n),B.ab,A.x("Add a package from the home screen\nand a list will be created automatically!",n,n,n,n,n,B.aH,n),B.aW,A.cd(A.Bd(B.p4,B.aiA,new A.aOn(a),A.ig(n,n,r.ax.b,n,n,n,0,n,n,B.h,n,n,B.dO,n,new A.bp(A.J(14),B.r),n,n,n,n,n)),n,200)],t.p),B.l,B.aG,B.i),B.J,B.eg),n,n)}q=this.b
 p=q.ok.w
 p=p==null?n:p.hY(B.t)
 o=t.p
@@ -59579,7 +59579,7 @@ r.ar9(null,s.c,q,s.d,r.c,p)},
 $S:0}
 A.al0.prototype={
 $1(a){var s=null,r=A.J(16)
-return A.i7(A.a([A.IC(B.Iv,new A.al_(a,this.a),A.pR(B.F,s,s,s,s,s,s))],t.p),B.aG,s,s,B.ahD,B.Z7,new A.bp(r,B.r),B.ai5,s)},
+return A.i7(A.a([A.IC(B.Iv,new A.al_(a,this.a),A.pR(B.F,s,s,s,s,s,s))],t.p),B.aG,s,s,B.ahD,B.Z7,new A.bp(r,B.r),B.ai7,s)},
 $S:25}
 A.al_.prototype={
 $0(){A.aM(this.a,!1).bJ(null)
@@ -60021,14 +60021,14 @@ case 2:s=5
 return A.l(A.rs(q,B.p9),$async$A7)
 case 5:case 3:return A.t(null,r)}})
 return A.u($async$A7,r)},
-I(a){var s,r,q,p,o,n=this,m=null,l=A.kH(B.ai8,B.N,B.cR),k=A.J(14),j=B.d.N(76.5),i=A.aU(A.D(j,B.jS.k()>>>16&255,B.jS.k()>>>8&255,B.jS.k()&255),-1,1),h=t.p
-k=A.a1(m,A.ad(A.a([B.ai1,B.aV,A.ba(A.x("This app is NOT affiliated with, endorsed by, or representative of any government entity including the National Health Authority (NHA), PMJAY, or any State Health Agency. This is an independent reference tool developed for healthcare professionals.",m,m,m,m,A.U(m,m,B.jK,m,m,m,m,m,m,m,m,13.5,m,m,B.W,m,1.5,!0,m,m,m,m,m,m,m,m),m,m),1)],h),B.w,B.j,B.i,0),B.k,m,m,new A.Z(B.O7,m,i,k,m,m,B.m),m,m,m,m,B.aF,m,m,1/0)
+I(a){var s,r,q,p,o,n=this,m=null,l=A.kH(B.aia,B.N,B.cR),k=A.J(14),j=B.d.N(76.5),i=A.aU(A.D(j,B.jS.k()>>>16&255,B.jS.k()>>>8&255,B.jS.k()&255),-1,1),h=t.p
+k=A.a1(m,A.ad(A.a([B.ai3,B.aV,A.ba(A.x("This app is NOT affiliated with, endorsed by, or representative of any government entity including the National Health Authority (NHA), PMJAY, or any State Health Agency. This is an independent reference tool. It does not provide any healthcare services.",m,m,m,m,A.U(m,m,B.jK,m,m,m,m,m,m,m,m,13.5,m,m,B.W,m,1.5,!0,m,m,m,m,m,m,m,m),m,m),1)],h),B.w,B.j,B.i,0),B.k,m,m,new A.Z(B.O7,m,i,k,m,m,B.m),m,m,m,m,B.aF,m,m,1/0)
 i=A.Wd(B.a6Q,m,B.OQ,0,m,new A.bp(A.J(14),new A.aH(A.D(B.d.N(25.5),B.bB.k()>>>16&255,B.bB.k()>>>8&255,B.bB.k()&255),1,B.v,-1)))
 s=A.J(14)
 r=A.aU(A.D(64,B.fP.k()>>>16&255,B.fP.k()>>>8&255,B.fP.k()&255),-1,1)
 s=A.ba(A.f3(A.h_(A.ai(A.a([k,B.a2,i,B.a2,A.a1(m,A.ai(A.a([B.a8s,B.aJ,B.ahn,B.aa,n.Ms("\ud83d\udd17","PMJAY (Ayushman Bharat)","https://pmjay.gov.in"),B.ab,n.Ms("\ud83d\udd17","National Health Authority (NHA)","https://nha.gov.in"),B.ab,n.Ms("\ud83d\udd17","Ayushman Bharat Digital Mission","https://abdm.gov.in")],h),B.w,B.j,B.i),B.k,m,m,new A.Z(B.tP,m,r,s,m,m,B.m),m,m,m,m,B.aF,m,m,1/0),B.ab],h),B.w,B.j,B.i),m,B.E,m,m,B.ai),B.J,B.aO),1)
 r=n.d
-i=A.b7X(B.bB,m,B.aj,B.pc,m,new A.aPU(n),m,B.ahO,r)
+i=A.b7X(B.bB,m,B.aj,B.pc,m,new A.aPU(n),m,B.ahP,r)
 k=r?new A.aPV(n):m
 q=r?B.bB:B.c6
 p=A.J(30)
@@ -60630,7 +60630,7 @@ c=n?i:c.hY(B.a6)
 c=A.ad(A.a([l,B.lU,A.x(A.j(a)+"/"+A.j(s),i,i,i,i,c,i,i)],j),B.l,B.j,B.i,0)
 l=A.pt(A.J(6),A.a_1(A.D(46,q.k()>>>16&255,q.k()>>>8&255,q.k()&255),7,r,new A.ls(q,t.ZU)),B.bG)
 n=A.D(B.d.N(178.5),q.k()>>>16&255,q.k()>>>8&255,q.k()&255)
-B.b.G(m,A.a([B.aa,c,B.dA,l,B.hx,A.cd(A.tC(B.kP,B.aiL,new A.aT1(this),A.n_(i,i,i,i,i,i,i,i,i,q,i,i,B.dO,i,new A.bp(A.J(10),B.r),new A.aH(n,1,B.v,-1),i,i,i,i)),i,1/0)],j))}return new A.l5(new A.ag(B.o7,A.a1(i,A.ai(m,B.w,B.j,B.i),B.k,i,i,new A.Z(i,i,p,b,o,new A.db(B.aM,B.bn,B.ad,h,i,i),B.m),i,i,i,i,B.iu,i,i,1/0),i),i)},
+B.b.G(m,A.a([B.aa,c,B.dA,l,B.hx,A.cd(A.tC(B.kP,B.aiM,new A.aT1(this),A.n_(i,i,i,i,i,i,i,i,i,q,i,i,B.dO,i,new A.bp(A.J(10),B.r),new A.aH(n,1,B.v,-1),i,i,i,i)),i,1/0)],j))}return new A.l5(new A.ag(B.o7,A.a1(i,A.ai(m,B.w,B.j,B.i),B.k,i,i,new A.Z(i,i,p,b,o,new A.db(B.aM,B.bn,B.ad,h,i,i),B.m),i,i,i,i,B.iu,i,i,1/0),i),i)},
 amx(a2,a3,a4){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=a3.b,e=a4.ax,d=e.a===B.U,c=f.gWD().length,b=f.gaT7().length,a=f.ga79().length,a0=f.gaG2(),a1=a0.gbl(a0)?f.gaG2():"REVIEW"
 a0=t.O
 a0=d?A.a([B.O8,B.Pb,B.Ok],a0):A.a([B.Nh,B.NK,B.h],a0)
@@ -60643,7 +60643,7 @@ n=A.J(10)
 n=A.a1(g,A.aO(B.YF,r,g,19),B.k,g,g,new A.Z(o,g,g,n,g,g,B.m),g,34,g,g,g,g,g,34)
 e=e.k3
 o=t.p
-m=A.ba(A.ai(A.a([A.x("Smart Search Doctor Board",g,g,g,g,A.U(g,g,r,g,g,g,g,g,g,g,g,15,g,g,B.a6,g,g,!0,g,0.2,g,g,g,g,g,g),g,g),A.x("Clinically ranked recommendations",g,g,g,g,A.U(g,g,A.D(184,e.k()>>>16&255,e.k()>>>8&255,e.k()&255),g,g,g,g,g,g,g,g,11,g,g,B.a0,g,g,!0,g,g,g,g,g,g,g,g),g,g)],o),B.w,B.j,B.i),1)
+m=A.ba(A.ai(A.a([A.x("Smart Search Results",g,g,g,g,A.U(g,g,r,g,g,g,g,g,g,g,g,15,g,g,B.a6,g,g,!0,g,0.2,g,g,g,g,g,g),g,g),A.x("Relevance-ranked results",g,g,g,g,A.U(g,g,A.D(184,e.k()>>>16&255,e.k()>>>8&255,e.k()&255),g,g,g,g,g,g,g,g,11,g,g,B.a0,g,g,!0,g,g,g,g,g,g,g,g),g,g)],o),B.w,B.j,B.i),1)
 l=a1==="HIGH"
 if(l)k=A.D(38,B.F.k()>>>16&255,B.F.k()>>>8&255,B.F.k()&255)
 else k=a1==="LOW"||a1==="REJECTED"?A.D(41,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255):r.R(0.14)
@@ -60662,7 +60662,7 @@ n=f.gaJO()
 if(n.gbl(n)){n=d?A.D(51,B.p.k()>>>16&255,B.p.k()>>>8&255,B.p.k()&255):A.D(184,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255)
 m=A.J(12)
 l=A.aU(r.R(0.14),-1,1)
-B.b.G(k,A.a([B.aa,A.a1(g,A.ai(A.a([A.ad(A.a([A.aO(B.YD,r,g,16),B.b0,A.x("Doctor Reasoning",g,g,g,g,A.U(g,g,r,g,g,g,g,g,g,g,g,12,g,g,B.a6,g,g,!0,g,g,g,g,g,g,g,g),g,g)],o),B.l,B.j,B.i,0),B.ab,A.x(f.gaJO(),g,g,g,g,A.U(g,g,e,g,g,g,g,g,g,g,g,13,g,g,B.W,g,1.42,!0,g,g,g,g,g,g,g,g),g,g)],o),B.w,B.j,B.i),B.k,g,g,new A.Z(n,g,l,m,g,g,B.m),g,g,g,g,B.RC,g,g,g)],o))}f.gJs()
+B.b.G(k,A.a([B.aa,A.a1(g,A.ai(A.a([A.ad(A.a([A.aO(B.YD,r,g,16),B.b0,A.x("Search Reasoning",g,g,g,g,A.U(g,g,r,g,g,g,g,g,g,g,g,12,g,g,B.a6,g,g,!0,g,g,g,g,g,g,g,g),g,g)],o),B.l,B.j,B.i,0),B.ab,A.x(f.gaJO(),g,g,g,g,A.U(g,g,e,g,g,g,g,g,g,g,g,13,g,g,B.W,g,1.42,!0,g,g,g,g,g,g,g,g),g,g)],o),B.w,B.j,B.i),B.k,g,g,new A.Z(n,g,l,m,g,g,B.m),g,g,g,g,B.RC,g,g,g)],o))}f.gJs()
 e=f.gJs().gpt()
 r=f.gJs().gTX().hS(0,"\n")
 r=r.gL(r)
@@ -60713,7 +60713,7 @@ q=A.D(153,q.k()>>>16&255,q.k()>>>8&255,q.k()&255)}return A.aJU(A.ez(!1,o,!0,A.rD
 anl(a){var s,r=null,q=A.a([B.tw,B.tV],t.O),p=A.J(16),o=A.aU(B.uc,-1,1),n=A.a([new A.b7(0,B.z,A.D(B.d.N(25.5),B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),B.c9,10)],t.V),m=A.a1(r,B.Z6,B.k,r,r,new A.Z(A.D(51,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),r,r,A.J(12),r,r,B.m),r,r,r,r,B.eT,r,r,r),l=A.J(4),k=this.Q
 k.toString
 s=t.p
-return A.kH(A.a1(r,A.ad(A.a([m,B.qv,A.ba(A.ai(A.a([A.ad(A.a([B.ai7,B.a4,A.a1(r,A.x("v"+A.j(J.av(k,"latestVersion")),r,r,r,r,B.Im,r,r),B.k,r,r,new A.Z(B.lb,r,r,l,r,r,B.m),r,r,r,r,B.iw,r,r,r)],s),B.l,B.j,B.i,0),B.cH,A.x("Get the latest features & fixes.",r,r,r,r,A.U(r,r,B.tD,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r)],s),B.w,B.j,B.i),1),A.iB(B.qQ,new A.aT4(this),A.ig(r,r,B.lb,r,r,r,0,r,r,B.h,r,r,B.o5,r,new A.bp(A.J(20),B.r),r,r,r,r,r))],s),B.l,B.j,B.i,0),B.k,r,r,new A.Z(r,r,o,p,n,new A.db(B.aM,B.bn,B.ad,q,r,r),B.m),r,r,r,B.RY,B.aF,r,r,r),B.J,B.cR)},
+return A.kH(A.a1(r,A.ad(A.a([m,B.qv,A.ba(A.ai(A.a([A.ad(A.a([B.ai9,B.a4,A.a1(r,A.x("v"+A.j(J.av(k,"latestVersion")),r,r,r,r,B.Im,r,r),B.k,r,r,new A.Z(B.lb,r,r,l,r,r,B.m),r,r,r,r,B.iw,r,r,r)],s),B.l,B.j,B.i,0),B.cH,A.x("Get the latest features & fixes.",r,r,r,r,A.U(r,r,B.tD,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r)],s),B.w,B.j,B.i),1),A.iB(B.qQ,new A.aT4(this),A.ig(r,r,B.lb,r,r,r,0,r,r,B.h,r,r,B.o5,r,new A.bp(A.J(20),B.r),r,r,r,r,r))],s),B.l,B.j,B.i,0),B.k,r,r,new A.Z(r,r,o,p,n,new A.db(B.aM,B.bn,B.ad,q,r,r),B.m),r,r,r,B.RY,B.aF,r,r,r),B.J,B.cR)},
 and(a,b,c){var s,r,q,p=null
 if(b.at)return B.au
 s=A.J(20)
@@ -60864,7 +60864,7 @@ if(s){s=A.D(B.d.N(25.5),B.a1.k()>>>16&255,B.a1.k()>>>8&255,B.a1.k()&255)
 r=A.J(8)
 B.b.G(k,A.a([B.a2,B.IC,B.cH,A.a1(q,A.x(m.h(n,p),q,q,q,q,B.aeN,q,q),B.k,q,q,new A.Z(s,q,q,r,q,q,B.m),q,q,q,q,B.eT,q,q,q)],l))}k=A.h_(A.ai(k,B.w,B.j,B.ac),q,B.E,q,q,B.ai)
 l=A.a([],l)
-if(!o)l.push(A.eg(B.aih,new A.aTu(a),q))
+if(!o)l.push(A.eg(B.aij,new A.aTu(a),q))
 if(J.aT(m.h(n,"apkUrl")).length!==0)l.push(new A.ag(B.ir,A.iB(B.aj_,new A.aTv(o,a,n),q),q))
 m=m.h(n,p)
 if(J.aT(m==null?"":m).length!==0)l.push(A.Bd(B.w7,B.IH,new A.aTw(this.a,n),A.ig(q,q,A.D(B.d.N(25.5),B.a1.k()>>>16&255,B.a1.k()>>>8&255,B.a1.k()&255),q,q,q,0,q,q,B.p,q,q,q,q,q,q,q,q,q,q)))
@@ -60936,7 +60936,7 @@ m=B.d.N(178.5)
 o=A.aO(B.kO,A.D(m,B.at.k()>>>16&255,B.at.k()>>>8&255,B.at.k()&255),k,13)
 q=q.ax
 i=t.p
-return A.anq(k,B.x,A.a1(k,A.ai(A.a([s,B.HD,p,B.aa,n,B.ab,A.ad(A.a([o,B.qw,A.x("Managed by Team MediPackages",k,k,k,k,q==null?k:q.hb(A.D(m,B.at.k()>>>16&255,B.at.k()>>>8&255,B.at.k()&255),B.a0),k,k)],i),B.l,B.aG,B.i,0),B.aW,A.cd(A.ad(A.a([A.b9o(B.aho,new A.aTf(a),A.n_(k,k,k,k,k,k,k,k,k,B.at,k,k,B.uS,k,new A.bp(A.J(14),B.r),B.Kp,k,k,k,k)),A.IC(B.aio,new A.aTg(this.a,a),A.pR(B.at,k,B.h,B.uS,new A.bp(A.J(14),B.r),k,k))],i),B.l,B.pw,B.i,0),k,1/0)],i),B.l,B.j,B.ac),B.k,k,k,new A.Z(k,k,k,j,r,new A.db(B.aM,B.bn,B.ad,h,k,k),B.m),k,k,k,k,B.uT,k,k,k),k,k,k,B.Sf,B.qa,k,k,k)},
+return A.anq(k,B.x,A.a1(k,A.ai(A.a([s,B.HD,p,B.aa,n,B.ab,A.ad(A.a([o,B.qw,A.x("Managed by Team MediPackages",k,k,k,k,q==null?k:q.hb(A.D(m,B.at.k()>>>16&255,B.at.k()>>>8&255,B.at.k()&255),B.a0),k,k)],i),B.l,B.aG,B.i,0),B.aW,A.cd(A.ad(A.a([A.b9o(B.aho,new A.aTf(a),A.n_(k,k,k,k,k,k,k,k,k,B.at,k,k,B.uS,k,new A.bp(A.J(14),B.r),B.Kp,k,k,k,k)),A.IC(B.aiq,new A.aTg(this.a,a),A.pR(B.at,k,B.h,B.uS,new A.bp(A.J(14),B.r),k,k))],i),B.l,B.pw,B.i,0),k,1/0)],i),B.l,B.j,B.ac),B.k,k,k,new A.Z(k,k,k,j,r,new A.db(B.aM,B.bn,B.ad,h,k,k),B.m),k,k,k,k,B.uT,k,k,k),k,k,k,B.Sf,B.qa,k,k,k)},
 $S:213}
 A.aTf.prototype={
 $0(){return A.aM(this.a,!1).dL()},
@@ -60946,7 +60946,7 @@ $0(){return this.a.awW(this.b)},
 $S:0}
 A.aT8.prototype={
 $1(a){var s=null,r=A.x('We found a better match for your search:\n\n"'+this.a+'"',s,s,s,s,s,s,s)
-return A.i7(A.a([A.eg(B.ai9,new A.aT6(a),s),A.iB(B.aiq,new A.aT7(a),A.ig(s,s,this.b.ax.b,s,s,s,s,s,s,B.h,s,s,s,s,s,s,s,s,s,s))],t.p),s,s,s,r,s,s,B.ahA,s)},
+return A.i7(A.a([A.eg(B.aib,new A.aT6(a),s),A.iB(B.ais,new A.aT7(a),A.ig(s,s,this.b.ax.b,s,s,s,s,s,s,B.h,s,s,s,s,s,s,s,s,s,s))],t.p),s,s,s,r,s,s,B.ahB,s)},
 $S:25}
 A.aT6.prototype={
 $0(){A.aM(this.a,!1).bJ(!1)
@@ -61395,7 +61395,7 @@ b.push(A.a1(a3,A.x(f,a3,a3,a3,a3,A.U(a3,a3,e,a3,a3,a3,a3,a3,a3,a3,a3,11,a3,a3,B.
 c=a}else c=!1
 if(c){c=A.D(31,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255)
 a=A.J(6)
-b.push(A.a1(a3,B.ais,B.k,a3,a3,new A.Z(c,a3,A.aU(A.D(89,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),-1,1),a,a3,a3,B.m),a3,a3,a3,a3,B.ei,a3,a3,a3))}if(h.length!==0){c=a6.ax.b
+b.push(A.a1(a3,B.aiu,B.k,a3,a3,new A.Z(c,a3,A.aU(A.D(89,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),-1,1),a,a3,a3,B.m),a3,a3,a3,a3,B.ei,a3,a3,a3))}if(h.length!==0){c=a6.ax.b
 a=c.R(0.1)
 a0=A.J(6)
 b.push(A.a1(a3,A.x(h,a3,a3,a3,a3,A.U(a3,a3,c,a3,a3,a3,a3,a3,a3,a3,a3,11,a3,a3,B.t,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3),B.k,a3,a3,new A.Z(a,a3,a3,a0,a3,a3,B.m),a3,a3,a3,a3,B.ei,a3,a3,a3))}if(g.length!==0){c=a6.ax
@@ -61477,7 +61477,7 @@ return new A.l6(new A.aTo(s.c,s.d,b,r.ae7(q),r,q),null)},
 $S:568}
 A.aTo.prototype={
 $2(a,b){var s=this,r=null,q=s.b,p=q.ax,o=t.p,n=s.d
-return A.ai(A.a([new A.ag(B.aC,A.ad(A.a([A.x("Filter by "+s.a,r,r,r,r,A.U(r,r,p.k3,r,r,r,r,r,r,r,r,20,r,r,B.t,r,r,!0,r,r,r,r,r,r,r,r),r,r),A.hS(r,r,r,A.aO(B.kJ,q.ay,r,r),r,r,new A.aTk(a),r,r,r,r)],o),B.l,B.bh,B.i,0),r),A.ba(A.bg1(s.c,new A.aTl(n,s.e,s.f,q,b),n.length,r,new A.aTm(q)),1),new A.ag(B.aC,A.cd(A.iB(B.aic,new A.aTn(a),A.ig(r,r,p.b,r,r,r,r,r,r,p.c,r,r,r,r,new A.bp(A.J(15),B.r),r,r,r,r,r)),50,1/0),r)],o),B.l,B.j,B.i)},
+return A.ai(A.a([new A.ag(B.aC,A.ad(A.a([A.x("Filter by "+s.a,r,r,r,r,A.U(r,r,p.k3,r,r,r,r,r,r,r,r,20,r,r,B.t,r,r,!0,r,r,r,r,r,r,r,r),r,r),A.hS(r,r,r,A.aO(B.kJ,q.ay,r,r),r,r,new A.aTk(a),r,r,r,r)],o),B.l,B.bh,B.i,0),r),A.ba(A.bg1(s.c,new A.aTl(n,s.e,s.f,q,b),n.length,r,new A.aTm(q)),1),new A.ag(B.aC,A.cd(A.iB(B.aie,new A.aTn(a),A.ig(r,r,p.b,r,r,r,r,r,r,p.c,r,r,r,r,new A.bp(A.J(15),B.r),r,r,r,r,r)),50,1/0),r)],o),B.l,B.j,B.i)},
 $S:569}
 A.aTk.prototype={
 $0(){A.aM(this.a,!1).bJ(null)
@@ -61508,7 +61508,7 @@ $0(){A.aM(this.a,!1).bJ(null)
 return null},
 $S:0}
 A.Fg.prototype={
-I(a){var s=null,r=A.L(a),q=A.jz(s,s,s,!0,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.aix,s,s,s,1,s,!0),p=A.aO(B.w4,B.eM,s,84),o=r.ok,n=o.r
+I(a){var s=null,r=A.L(a),q=A.jz(s,s,s,!0,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.aiy,s,s,s,1,s,!0),p=A.aO(B.w4,B.eM,s,84),o=r.ok,n=o.r
 n=A.x("No internet connection",s,s,s,s,n==null?s:n.hY(B.a6),B.aH,s)
 o=o.z
 return A.f6(q,r.fx,A.im(A.dO(new A.ag(B.cS,A.ai(A.a([p,B.er,n,B.aJ,A.x("Smart Search needs internet. Please reconnect and try again.",s,s,s,s,o==null?s:o.bv(r.cy),B.aH,s),B.aW,A.cd(A.Bd(B.w9,B.IF,new A.aY3(a),s),s,1/0)],t.p),B.l,B.aG,B.i),s),s,s)),s,s)}}
@@ -61925,7 +61925,7 @@ s=B.c.a4(a).toUpperCase()
 try{r=B.b.jc(this.r,new A.aVs(s))
 return r}catch(q){return null}},
 I(a){var s,r,q,p,o=this,n=null
-if(!o.e)return A.f6(A.jz(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.ahS,n,n,n,1,n,!0),n,B.n3,n,n)
+if(!o.e)return A.f6(A.jz(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.ahT,n,n,n,1,n,!0),n,B.n3,n,n)
 if(o.f)return A.f6(A.jz(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,A.hS(n,n,n,B.w8,n,n,new A.aWB(a),n,n,n,n),n,!0,n,n,n,n,n,B.Iw,n,n,n,1,n,!0),n,o.amA(a),n,n)
 s=o.d
 s===$&&A.b()
@@ -61981,7 +61981,7 @@ o=A.L(a).ok.ax
 l=t.p
 o=A.ad(A.a([m,B.qw,A.x("Access managed by your Super Admin",k,k,k,k,o==null?k:o.hb(B.at.aw(0.7),B.a0),k,k)],l),B.l,B.aG,B.i,0)
 m=B.at.aw(0.65)
-return A.dO(new A.ag(B.fZ,A.a1(k,A.ai(A.a([r,B.aW,p,B.hx,n,B.aJ,o,B.qx,A.cd(A.tC(B.kP,B.aiA,new A.aUJ(this,a),A.n_(k,k,k,k,k,k,k,k,k,B.at,k,k,B.uJ,k,new A.bp(A.J(14),B.r),new A.aH(m,1,B.v,-1),k,k,k,k)),k,1/0),B.aJ,A.cd(A.aqh(B.p4,B.ai0,new A.aUK(a),A.pR(B.at,k,B.h,B.uJ,new A.bp(A.J(14),B.r),k,k)),k,1/0)],l),B.l,B.j,B.ac),B.k,k,k,new A.Z(k,k,s,i,q,new A.db(B.aM,B.bn,B.ad,h,k,k),B.m),k,k,k,k,B.uT,k,k,k),k),k,k)},
+return A.dO(new A.ag(B.fZ,A.a1(k,A.ai(A.a([r,B.aW,p,B.hx,n,B.aJ,o,B.qx,A.cd(A.tC(B.kP,B.aiB,new A.aUJ(this,a),A.n_(k,k,k,k,k,k,k,k,k,B.at,k,k,B.uJ,k,new A.bp(A.J(14),B.r),new A.aH(m,1,B.v,-1),k,k,k,k)),k,1/0),B.aJ,A.cd(A.aqh(B.p4,B.ai2,new A.aUK(a),A.pR(B.at,k,B.h,B.uJ,new A.bp(A.J(14),B.r),k,k)),k,1/0)],l),B.l,B.j,B.ac),B.k,k,k,new A.Z(k,k,s,i,q,new A.db(B.aM,B.bn,B.ad,h,k,k),B.m),k,k,k,k,B.uT,k,k,k),k),k,k)},
 an7(a,b){var s,r,q,p,o,n=null,m=A.L(a).ax.a===B.U,l=A.cJ(a,!1,t.wk),k=m?B.bX:B.ka,j=A.a1(n,B.YR,B.k,n,n,new A.Z(B.al.aw(0.12),n,n,n,n,n,B.bc),n,72,n,n,n,n,n,72),i=A.L(a).ok.f
 if(i==null)i=n
 else i=i.hb(m?B.h:B.ci,B.aT)
@@ -61993,15 +61993,15 @@ p=A.L(a).ok.z
 if(p==null)p=n
 else p=p.aIH(m?B.ae:B.n8,B.W,1.6)
 r=A.a1(n,A.x(b,n,n,n,n,p,B.aH,n),B.k,n,n,new A.Z(s,n,q,r,n,n,B.m),n,n,n,n,B.aC,n,n,n)
-q=A.cd(A.aqh(B.YO,B.ai_,new A.aV8(a),A.pR(B.P6,n,B.h,B.o0,new A.bp(A.J(16),B.r),n,n)),n,1/0)
+q=A.cd(A.aqh(B.YO,B.ai1,new A.aV8(a),A.pR(B.P6,n,B.h,B.o0,new A.bp(A.J(16),B.r),n,n)),n,1/0)
 s=A.J(16)
 p=m?B.ny:B.c6
 o=m?B.ae:B.c5
-return A.f6(n,k,A.dO(A.h_(A.ai(A.a([j,B.aW,i,B.aa,r,B.bT,q,B.hx,A.cd(A.tC(B.YS,B.aii,new A.aV9(l),A.n_(n,n,n,n,n,n,n,n,n,o,n,n,B.o0,n,new A.bp(s,B.r),new A.aH(p,1,B.v,-1),n,n,n,n)),n,1/0)],t.p),B.l,B.aG,B.i),n,B.E,B.Se,n,B.ai),n,n),n,n)},
+return A.f6(n,k,A.dO(A.h_(A.ai(A.a([j,B.aW,i,B.aa,r,B.bT,q,B.hx,A.cd(A.tC(B.YS,B.aik,new A.aV9(l),A.n_(n,n,n,n,n,n,n,n,n,o,n,n,B.o0,n,new A.bp(s,B.r),new A.aH(p,1,B.v,-1),n,n,n,n)),n,1/0)],t.p),B.l,B.aG,B.i),n,B.E,B.Se,n,B.ai),n,n),n,n)},
 amJ(a,b){var s,r=null,q=A.L(a).ax.a===B.U,p=A.J(28),o=q?B.Pi:B.h,n=A.a([new A.b7(0,B.z,B.p.aw(q?0.4:0.06),B.dx,20)],t.V),m=B.a1.aw(0.1)
 m=A.a1(r,A.aO(B.vX,B.eb,r,32),B.k,r,r,new A.Z(m,r,r,r,r,r,B.bc),r,56,r,r,r,r,r,56)
 s=A.L(a).ok.r
-return A.dO(new A.ag(B.fZ,A.a1(r,A.ai(A.a([m,B.er,A.x("Something went wrong",r,r,r,r,s==null?r:s.aIu(B.aT,-0.5),r,r),B.aJ,A.x(b,r,r,r,r,A.U(r,r,B.bI,r,r,r,r,r,r,r,r,r,r,r,B.W,r,1.4,!0,r,r,r,r,r,r,r,r),B.aH,r),B.qx,A.cd(A.IC(B.aiw,new A.aUN(a),A.pR(r,r,r,B.cj,new A.bp(A.J(12),B.r),r,r)),r,1/0)],t.p),B.l,B.j,B.ac),B.k,r,r,new A.Z(o,r,r,p,n,r,B.m),r,r,r,r,B.cS,r,r,r),r),r,r)},
+return A.dO(new A.ag(B.fZ,A.a1(r,A.ai(A.a([m,B.er,A.x("Something went wrong",r,r,r,r,s==null?r:s.aIu(B.aT,-0.5),r,r),B.aJ,A.x(b,r,r,r,r,A.U(r,r,B.bI,r,r,r,r,r,r,r,r,r,r,r,B.W,r,1.4,!0,r,r,r,r,r,r,r,r),B.aH,r),B.qx,A.cd(A.IC(B.aix,new A.aUN(a),A.pR(r,r,r,B.cj,new A.bp(A.J(12),B.r),r,r)),r,1/0)],t.p),B.l,B.j,B.ac),B.k,r,r,new A.Z(o,r,r,p,n,r,B.m),r,r,r,r,B.cS,r,r,r),r),r,r)},
 ane(a3,a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a=this,a0=null,a1="term_index",a2=a4.d
 a2.toString
 s=a4.f.length
@@ -62205,7 +62205,7 @@ p=a1.b
 o=a1.c
 b6[a0]=new A.ni(a1.a,p,o,s,a9.Zx(p,s,o))}}s=A.a1(b0,B.YV,B.k,b0,b0,new A.Z(B.h.aw(0.22),b0,b0,A.J(12),b0,b0,B.m),b0,42,b0,b0,b0,b0,b0,42)
 p=t.p
-o=A.ba(A.ai(A.a([B.ahT,B.qz,A.x("Smart package selection complete",b0,b0,b0,b0,A.U(b0,b0,B.h.aw(0.75),b0,b0,b0,b0,b0,b0,b0,b0,12,b0,b0,B.W,b0,b0,!0,b0,b0,b0,b0,b0,b0,b0,b0),b0,b0)],p),B.w,B.j,B.i),1)
+o=A.ba(A.ai(A.a([B.ahU,B.qz,A.x("Smart package selection complete",b0,b0,b0,b0,A.U(b0,b0,B.h.aw(0.75),b0,b0,b0,b0,b0,b0,b0,b0,12,b0,b0,B.W,b0,b0,!0,b0,b0,b0,b0,b0,b0,b0,b0),b0,b0)],p),B.w,B.j,B.i),1)
 n=B.h.aw(0.2)
 l=A.J(20)
 l=A.a([A.a1(b0,A.ad(A.a([s,B.bb,o,A.a1(b0,A.x(""+a9.aoV(b9,b6)+" pkgs",b0,b0,b0,b0,B.ag7,b0,b0),B.k,b0,b0,new A.Z(n,b0,b0,l,b0,b0,B.m),b0,b0,b0,b0,B.fX,b0,b0,b0)],p),B.l,B.j,B.i,0),B.k,b0,b0,B.KV,b0,b0,b0,b0,B.aC,b0,b0,1/0),B.ab],p)
@@ -62259,7 +62259,7 @@ f=A.J(10)
 a6=A.aU(B.cA.aw(0.3),-1,1)
 l.push(new A.ag(B.RP,A.a1(b0,A.ad(A.a([j,A.a1(b0,A.x(b5===0?"\u20b9____":"\u20b9"+B.d.al(b5,0),b0,b0,b0,b0,B.afo,b0,b0),B.k,b0,b0,new A.Z(i,b0,a6,f,b0,b0,B.m),b0,b0,b0,b0,B.o4,b0,b0,b0)],p),B.l,B.bh,B.i,0),B.k,b0,b0,new A.Z(b0,b0,n,s,b0,new A.db(B.aM,B.bn,B.ad,o,b0,b0),B.m),b0,b0,b0,b0,B.S4,b0,b0,1/0),b0))
 l.push(B.a2)
-l.push(new A.ag(B.bx,A.ad(A.a([A.ba(A.tC(B.YW,B.aiu,new A.aUX(a9,b8),A.n_(b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,B.eh,b0,new A.bp(A.J(12),B.r),b0,b0,b0,b0,b0)),1),B.bb,A.ba(A.aqh(B.Z8,B.aiU,new A.aUY(a9,b8,b9),A.pR(B.cA,b0,B.h,B.eh,new A.bp(A.J(12),B.r),b0,B.Is)),2)],p),B.l,B.j,B.i,0),b0))
+l.push(new A.ag(B.bx,A.ad(A.a([A.ba(A.tC(B.YW,B.aiw,new A.aUX(a9,b8),A.n_(b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,B.eh,b0,new A.bp(A.J(12),B.r),b0,b0,b0,b0,b0)),1),B.bb,A.ba(A.aqh(B.Z8,B.aiU,new A.aUY(a9,b8,b9),A.pR(B.cA,b0,B.h,B.eh,new A.bp(A.J(12),B.r),b0,B.Is)),2)],p),B.l,B.j,B.i,0),b0))
 return A.h_(A.ai(l,B.w,B.j,B.i),b0,B.E,B.Rk,b0,B.ai)},
 zO(a,b,c,d,e){var s=null
 return new A.ag(B.RK,A.ad(A.a([A.aO(c,d,s,16),B.a4,A.x(b,s,s,s,s,A.U(s,s,d,s,s,s,s,s,s,s,s,13,s,s,B.t,s,s,!0,s,s,s,s,s,s,s,s),s,s),B.aV,A.ba(A.a1(s,s,B.k,d.aw(0.2),s,s,s,1,s,s,s,s,s,s),1)],t.p),B.l,B.j,B.i,0),s)},
@@ -62875,7 +62875,7 @@ m=A.J(12)
 l=A.aU(B.h.aw(0.08),-1,1)
 B.b.G(o,A.a([B.er,A.a1(j,A.x(k.c,j,j,j,j,B.adN,B.aH,j),B.k,j,j,new A.Z(n,j,l,m,j,j,B.m),j,j,j,j,B.kq,j,j,1/0)],p))
 o.push(B.qx)
-o.push(A.cd(A.IC(B.ahw,new A.aW0(a,k.d,k.e),A.pR(B.al,0,B.bX,B.cj,new A.bp(A.J(14),B.r),j,j)),j,1/0))
+o.push(A.cd(A.IC(B.ahx,new A.aW0(a,k.d,k.e),A.pR(B.al,0,B.bX,B.cj,new A.bp(A.J(14),B.r),j,j)),j,1/0))
 return A.anq(j,B.x,A.a1(j,A.ai(o,B.l,B.j,B.ac),B.k,j,j,new A.Z(B.bX,j,r,s,q,j,B.m),j,j,j,j,B.uP,j,j,j),j,j,j,B.S9,B.qa,j,j,j)},
 $S:213}
 A.aW0.prototype={
@@ -63041,7 +63041,7 @@ n=A.J(14)
 b3=A.a([new A.b7(0,B.z,B.al.aw(0.3),B.c9,12)],b3)
 m=i.f
 l=A.pR(B.x,0,B.bX,B.cj,new A.bp(A.J(14),B.r),h,h)
-return A.anq(h,B.x,new A.eE(new A.as(0,1/0,0,a8.a.b*0.85),A.a1(h,A.h_(A.ai(A.a([b2,new A.ag(B.S6,A.ai(A.a([r,B.aJ,q,B.HD,p,B.aJ,a7,B.aW,A.cd(A.B_(A.IC(A.ad(A.a([B.Z5,B.a4,B.aid],s),B.l,B.aG,B.i,0),new A.aWf(o,i.b,a6,a5,m),l),new A.Z(h,h,h,n,b3,B.a_B,B.m),B.eP),h,1/0),B.aJ,A.dO(A.eg(A.x("Cancel",h,h,h,h,A.U(h,h,a,h,h,h,h,h,h,h,h,h,h,h,B.a0,h,h,!0,h,h,h,h,h,h,h,h),h,h),new A.aWg(m),h),h,h)],s),B.w,B.j,B.i),h)],s),B.l,B.j,B.ac),h,B.E,h,h,B.ai),B.bG,h,h,new A.Z(f,h,b0,a9,b1,h,B.m),h,h,h,h,h,h,h,h),h),h,h,h,B.uP,B.qa,h,h,h)},
+return A.anq(h,B.x,new A.eE(new A.as(0,1/0,0,a8.a.b*0.85),A.a1(h,A.h_(A.ai(A.a([b2,new A.ag(B.S6,A.ai(A.a([r,B.aJ,q,B.HD,p,B.aJ,a7,B.aW,A.cd(A.B_(A.IC(A.ad(A.a([B.Z5,B.a4,B.aif],s),B.l,B.aG,B.i,0),new A.aWf(o,i.b,a6,a5,m),l),new A.Z(h,h,h,n,b3,B.a_B,B.m),B.eP),h,1/0),B.aJ,A.dO(A.eg(A.x("Cancel",h,h,h,h,A.U(h,h,a,h,h,h,h,h,h,h,h,h,h,h,B.a0,h,h,!0,h,h,h,h,h,h,h,h),h,h),new A.aWg(m),h),h,h)],s),B.w,B.j,B.i),h)],s),B.l,B.j,B.ac),h,B.E,h,h,B.ai),B.bG,h,h,new A.Z(f,h,b0,a9,b1,h,B.m),h,h,h,h,h,h,h,h),h),h,h,h,B.uP,B.qa,h,h,h)},
 $S:597}
 A.aWi.prototype={
 $1(a){var s=this,r=B.c.a4(a)
@@ -63440,7 +63440,7 @@ $1(a){return this.a.u(0,a)},
 $S:8}
 A.aVZ.prototype={
 $1(a){var s=null
-return A.i7(A.a([A.eg(B.Iy,new A.aVY(this.a,a),s)],t.p),s,s,s,B.ahm,s,s,B.aie,s)},
+return A.i7(A.a([A.eg(B.Iy,new A.aVY(this.a,a),s)],t.p),s,s,s,B.ahm,s,s,B.aig,s)},
 $S:25}
 A.aVY.prototype={
 $0(){A.aM(this.b,!1).bJ(null)
@@ -63455,7 +63455,7 @@ return new A.f7("","","",s,s,s,s,s)},
 $S:604}
 A.aVj.prototype={
 $1(a){var s=null
-return A.i7(A.a([A.eg(B.qP,new A.aVh(a),s),A.iB(B.Iv,new A.aVi(a),s)],t.p),s,s,s,B.ahU,s,s,B.aiX,s)},
+return A.i7(A.a([A.eg(B.qP,new A.aVh(a),s),A.iB(B.Iv,new A.aVi(a),s)],t.p),s,s,s,B.ahV,s,s,B.aiX,s)},
 $S:25}
 A.aVh.prototype={
 $0(){return A.aM(this.a,!1).bJ(!1)},
@@ -63484,7 +63484,7 @@ e=A.hF(o,B.aU,!1,o,!0,B.A,o,A.i5(),m,o,o,o,o,o,2,A.eo(o,new A.ce(4,A.J(12),B.r),
 s=n.a
 r=A.L(a).ax.b.aw(0.12)
 q=!n.a?A.L(a).ax.b:B.c5
-s=A.bdK(B.ahQ,A.U(o,o,q,o,o,o,o,o,o,o,o,o,o,o,!n.a?B.t:B.W,o,o,!0,o,o,o,o,o,o,o,o),new A.aVR(n,b,k,m),!s,r,!0)
+s=A.bdK(B.ahR,A.U(o,o,q,o,o,o,o,o,o,o,o,o,o,o,!n.a?B.t:B.W,o,o,!0,o,o,o,o,o,o,o,o),new A.aVR(n,b,k,m),!s,r,!0)
 r=n.a
 q=r?B.p:B.c5
 m=A.ad(A.a([s,B.a4,A.bdK(B.ahl,A.U(o,o,q,o,o,o,o,o,o,o,o,o,o,o,r?B.t:B.W,o,o,!0,o,o,o,o,o,o,o,o),new A.aVS(n,b,k,m),r,B.ea,!1)],j),B.l,B.j,B.i,0)
@@ -63698,7 +63698,7 @@ n=A.x("Smart Search and OCR Scanner are premium AI features.",l,l,l,l,A.U(l,l,d?
 m=d?B.ae:B.i7
 p=A.a1(l,A.ai(A.a([n,B.ab,A.x("To activate AI on your account, please contact the MediPackages Team.",l,l,l,l,A.U(l,l,A.D(204,m.k()>>>16&255,m.k()>>>8&255,m.k()&255),l,l,l,l,l,l,l,l,12,l,l,B.W,l,1.4,!0,l,l,l,l,l,l,l,l),l,l)],q),B.w,B.j,B.i),B.k,l,l,new A.Z(r,l,o,p,l,l,B.m),l,l,l,l,B.fY,l,l,l)
 o=A.pR(B.at,l,B.h,B.eh,new A.bp(A.J(12),B.r),l,l)
-return A.a1(l,A.ai(A.a([s,B.hx,p,B.a2,A.cd(A.IC(A.ad(A.a([B.kP,B.a4,B.ahP],q),B.l,B.aG,B.i,0),new A.b0F(this,a,b),o),l,1/0)],q),B.w,B.j,B.i),B.k,l,l,new A.Z(c.x1.b,l,j,k,i,l,B.m),l,l,l,l,B.aF,l,l,l)},
+return A.a1(l,A.ai(A.a([s,B.hx,p,B.a2,A.cd(A.IC(A.ad(A.a([B.kP,B.a4,B.ahQ],q),B.l,B.aG,B.i,0),new A.b0F(this,a,b),o),l,1/0)],q),B.w,B.j,B.i),B.k,l,l,new A.Z(c.x1.b,l,j,k,i,l,B.m),l,l,l,l,B.aF,l,l,l)},
 Ai(a,b){return this.awU(a,b)},
 awU(a,b){var s=0,r=A.v(t.H),q=1,p=[],o,n,m,l,k,j,i,h,g,f,e
 var $async$Ai=A.q(function(c,d){if(c===1){p.push(d)
@@ -64174,7 +64174,7 @@ $1(a){var s=this
 return new A.l6(new A.b0Y(s.a,s.b,s.c,a,s.d),null)},
 $S:125}
 A.b0Y.prototype={
-$2(a,b){var s,r,q=this,p=null,o=q.a,n=o.a.a,m=n.length,l=m>=8,k=B.c.n(n,A.aV("[A-Z]",!0,!1)),j=B.c.n(n,A.aV("[a-z]",!0,!1)),i=B.c.n(n,A.aV("[0-9]",!0,!1)),h=B.c.n(n,A.aV('[!@#$%^&*(),.?":{}|<>]',!0,!1)),g=l&&k&&j&&i&&h,f=new A.b0Z(),e=q.b,d=t.p,c=A.a([B.aiy,B.a2,A.hF(p,B.aU,!1,p,!0,B.A,p,A.i5(),e,p,p,p,p,p,2,B.ZI,B.E,!0,p,!0,p,!1,p,B.b2,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aC,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ak,p,B.b1,p,p,p,p),B.aa,A.hF(p,B.aU,!1,p,!0,B.A,p,A.i5(),o,p,p,p,p,p,2,B.ZH,B.E,!0,p,!0,p,!1,p,B.b2,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,new A.b0V(b),p,p,p,!1,p,p,!1,p,!0,p,B.aC,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ak,p,B.b1,p,p,p,p)],d)
+$2(a,b){var s,r,q=this,p=null,o=q.a,n=o.a.a,m=n.length,l=m>=8,k=B.c.n(n,A.aV("[A-Z]",!0,!1)),j=B.c.n(n,A.aV("[a-z]",!0,!1)),i=B.c.n(n,A.aV("[0-9]",!0,!1)),h=B.c.n(n,A.aV('[!@#$%^&*(),.?":{}|<>]',!0,!1)),g=l&&k&&j&&i&&h,f=new A.b0Z(),e=q.b,d=t.p,c=A.a([B.aiz,B.a2,A.hF(p,B.aU,!1,p,!0,B.A,p,A.i5(),e,p,p,p,p,p,2,B.ZI,B.E,!0,p,!0,p,!1,p,B.b2,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aC,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ak,p,B.b1,p,p,p,p),B.aa,A.hF(p,B.aU,!1,p,!0,B.A,p,A.i5(),o,p,p,p,p,p,2,B.ZH,B.E,!0,p,!0,p,!1,p,B.b2,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,new A.b0V(b),p,p,p,!1,p,p,!1,p,!0,p,B.aC,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ak,p,B.b1,p,p,p,p)],d)
 if(m!==0){m=g?A.D(13,B.F.k()>>>16&255,B.F.k()>>>8&255,B.F.k()&255):A.D(8,B.G.k()>>>16&255,B.G.k()>>>8&255,B.G.k()&255)
 s=A.J(8)
 r=A.aU(g?A.D(B.d.N(76.5),B.F.k()>>>16&255,B.F.k()>>>8&255,B.F.k()&255):A.D(51,B.a1.k()>>>16&255,B.a1.k()>>>8&255,B.a1.k()&255),-1,1)
@@ -64183,7 +64183,7 @@ m=q.c
 c.push(A.hF(p,B.aU,!1,p,!0,B.A,p,A.i5(),m,p,p,p,p,p,2,B.ZJ,B.E,!0,p,!0,p,!1,p,B.b2,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aC,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ak,p,B.b1,p,p,p,p))
 c=A.h_(A.ai(c,B.w,B.j,B.ac),p,B.E,p,p,B.ai)
 f=q.d
-return A.i7(A.a([A.eg(B.hF,new A.b0W(f),p),A.eg(B.qQ,new A.b0X(e,o,m,a,g,f,q.e),p)],d),p,p,p,c,p,p,B.aif,p)},
+return A.i7(A.a([A.eg(B.hF,new A.b0W(f),p),A.eg(B.qQ,new A.b0X(e,o,m,a,g,f,q.e),p)],d),p,p,p,c,p,p,B.aih,p)},
 $S:209}
 A.b0Z.prototype={
 $2(a,b){var s,r=null,q=b?B.dr:B.vM
@@ -64222,7 +64222,7 @@ return A.u($async$$0,r)},
 $S:6}
 A.b1c.prototype={
 $1(a){var s=null,r=A.D(20,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),q=A.J(10),p=this.a,o=this.b,n=t.p
-o=A.h_(A.ai(A.a([A.a1(s,B.ahB,B.k,s,s,new A.Z(r,s,A.aU(A.D(64,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),-1,1),q,s,s,B.m),s,s,s,s,B.bf,s,s,1/0),B.a2,B.aiK,B.aiM,B.ur,B.aiD,B.aj1,B.ab,p.Mo(o,"PMJAY (Ayushman Bharat)","https://pmjay.gov.in"),p.Mo(o,"National Health Authority","https://nha.gov.in"),p.Mo(o,"Ayushman Bharat Digital Mission","https://abdm.gov.in"),B.ur,B.aig,B.aiv],n),B.w,B.j,B.ac),s,B.E,s,s,B.ai)
+o=A.h_(A.ai(A.a([A.a1(s,B.ahY,B.k,s,s,new A.Z(r,s,A.aU(A.D(64,B.T.k()>>>16&255,B.T.k()>>>8&255,B.T.k()&255),-1,1),q,s,s,B.m),s,s,s,s,B.bf,s,s,1/0),B.a2,B.aiL,B.ahw,B.ur,B.aiE,B.aj1,B.ab,p.Mo(o,"PMJAY (Ayushman Bharat)","https://pmjay.gov.in"),p.Mo(o,"National Health Authority","https://nha.gov.in"),p.Mo(o,"Ayushman Bharat Digital Mission","https://abdm.gov.in"),B.ur,B.aii,B.ahN],n),B.w,B.j,B.ac),s,B.E,s,s,B.ai)
 return A.i7(A.a([A.eg(B.Iy,new A.b1b(a),s)],n),s,s,s,o,s,s,B.aiZ,s)},
 $S:25}
 A.b1b.prototype={
@@ -64260,7 +64260,7 @@ $1(a){return!1},
 $S:52}
 A.b13.prototype={
 $1(a){var s=null
-return A.i7(A.a([A.eg(B.hF,new A.b11(a),s),A.eg(B.aiQ,new A.b12(a,this.a,this.b),s)],t.p),s,s,s,B.aiE,s,s,B.ahF,s)},
+return A.i7(A.a([A.eg(B.hF,new A.b11(a),s),A.eg(B.aiQ,new A.b12(a,this.a,this.b),s)],t.p),s,s,s,B.aiF,s,s,B.ahF,s)},
 $S:25}
 A.b11.prototype={
 $0(){A.aM(this.a,!1).bJ(null)
@@ -64307,7 +64307,7 @@ o=t.p
 p=A.ai(A.a([b,B.a2,a0,B.er,r,B.ab,A.hF(i,B.aU,!1,i,!0,B.A,i,A.i5(),h,i,i,i,i,i,2,q,B.E,!0,i,!0,i,!1,i,B.b2,i,i,i,i,i,i,i,i,1,i,i,!1,"\u2022",i,new A.b16(a2),i,i,i,!1,i,i,!1,i,!0,i,B.aC,i,i,i,i,i,i,i,i,i,i,i,A.U(i,i,p,i,i,i,i,i,i,i,i,i,i,i,B.a6,i,i,!0,i,2,i,i,i,i,i,i),!0,B.ak,i,B.b1,i,i,i,i)],o),B.w,B.j,B.ac)
 q=A.J(12)
 h=s?i:a.b
-n=A.ba(A.b9o(B.aiC,new A.b17(a1),A.n_(i,i,i,i,i,i,i,i,i,h,i,i,B.eh,i,new A.bp(q,B.r),new A.aH(n,1,B.v,-1),i,i,i,i)),1)
+n=A.ba(A.b9o(B.aiD,new A.b17(a1),A.n_(i,i,i,i,i,i,i,i,i,h,i,i,B.eh,i,new A.bp(q,B.r),new A.aH(n,1,B.v,-1),i,i,i,i)),1)
 h=g?new A.b18(a1,j.d,j.e):i
 c=c?B.cP:B.fN
 b=A.J(12)
@@ -64743,7 +64743,7 @@ l=A.hz(A.a1(h,h,B.k,h,h,new A.Z(h,h,h,A.J(2),h,new A.db(B.cx,B.cM,B.ad,A.a([B.h.
 o=g.ch
 m=o.a
 m=o.b.S(0,m.gq(m))
-m=A.hz(A.ai(A.a([A.x("Your Healthcare Package Companion",h,h,h,h,A.U(h,h,B.h.aw(0.85),h,h,h,h,h,h,h,h,14,h,h,B.W,h,h,!0,h,0.8,h,h,h,h,h,h),h,h),B.cH],i),B.l,B.j,B.i),m)
+m=A.hz(A.ai(A.a([A.x("Your Package Reference Guide",h,h,h,h,A.U(h,h,B.h.aw(0.85),h,h,h,h,h,h,h,h,14,h,h,B.W,h,h,!0,h,0.8,h,h,h,h,h,h),h,h),B.cH],i),B.l,B.j,B.i),m)
 o=g.cx
 o===$&&A.b()
 n=o.a
@@ -64854,14 +64854,14 @@ if(d)n.push(A.eg(A.x(h,i,i,i,i,A.U(i,i,g.ay,i,i,i,i,i,i,i,i,i,i,i,i,i,i,!0,i,i,i
 n.push(B.a2)
 if(d)n.push(A.eg(A.x(h,i,i,i,i,A.U(i,i,g.ay,i,i,i,i,i,i,i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i),i,i),new A.aKf(a),i))
 n.push(B.a2)
-if(j.e.length!==0)n.push(new A.ag(B.iq,A.cd(A.iB(B.ahY,new A.aKg(j),A.ig(i,i,c,i,i,i,0,i,i,B.h,i,i,B.cj,i,new A.bp(A.J(12),B.r),i,i,i,i,i)),i,1/0),i))
+if(j.e.length!==0)n.push(new A.ag(B.iq,A.cd(A.iB(B.ai_,new A.aKg(j),A.ig(i,i,c,i,i,i,0,i,i,B.h,i,i,B.cj,i,new A.bp(A.J(12),B.r),i,i,i,i,i)),i,1/0),i))
 c=j.f
 if(c.length!==0){f=f.a===B.U?A.D(13,B.h.k()>>>16&255,B.h.k()>>>8&255,B.h.k()&255):A.D(13,B.a1.k()>>>16&255,B.a1.k()>>>8&255,B.a1.k()&255)
 b=A.J(12)
 m=A.aU(m,-1,1)
 if(p)s=i
 else{s=q.b
-s=s==null?i:s.R(0.9)}n.push(A.a1(i,A.ai(A.a([B.a8r,B.aJ,A.x(c,i,i,i,i,A.U(i,i,s,i,i,i,i,i,i,i,i,14,i,i,i,i,1.4,!0,i,i,i,i,i,i,i,i),i,i),B.a2,A.cd(A.tC(B.w7,B.IH,new A.aKh(j,a),A.n_(i,i,i,i,i,i,i,i,i,i,i,i,B.dO,i,new A.bp(A.J(10),B.r),i,i,i,i,i)),i,1/0)],k),B.w,B.j,B.i),B.k,i,i,new A.Z(f,i,m,b,i,i,B.m),i,i,i,i,B.aF,i,i,1/0))}if(e)B.b.G(n,A.a([B.a2,B.ai6],k))
+s=s==null?i:s.R(0.9)}n.push(A.a1(i,A.ai(A.a([B.a8r,B.aJ,A.x(c,i,i,i,i,A.U(i,i,s,i,i,i,i,i,i,i,i,14,i,i,i,i,1.4,!0,i,i,i,i,i,i,i,i),i,i),B.a2,A.cd(A.tC(B.w7,B.IH,new A.aKh(j,a),A.n_(i,i,i,i,i,i,i,i,i,i,i,i,B.dO,i,new A.bp(A.J(10),B.r),i,i,i,i,i)),i,1/0)],k),B.w,B.j,B.i),B.k,i,i,new A.Z(f,i,m,b,i,i,B.m),i,i,i,i,B.aF,i,i,1/0))}if(e)B.b.G(n,A.a([B.a2,B.ai8],k))
 n.push(B.er)
 return new A.qA(A.f6(i,g.fx,A.im(A.k_(!0,new A.ag(B.cS,A.h_(A.ai(n,B.l,B.aG,B.i),i,B.E,i,i,B.ai),i),B.aj,!0)),i,i),i,new A.aKi(),d,i,t.G_)}}
 A.aKi.prototype={
@@ -137492,12 +137492,12 @@ B.n3=new A.j5(B.Z,null,null,B.a4m,null)
 B.amI=new A.aLS(0,"material")
 B.n4=new A.lz(null,null,null,null,null,null,null,null,null,null)
 B.i0=new A.j5(B.Z,null,null,B.n4,null)
-B.aib=new A.aA("No feedback found",null,null,null,null,null,null,null,null,null)
-B.MU=new A.j5(B.Z,null,null,B.aib,null)
-B.aip=new A.aA("No matching packages found",null,null,null,null,null,null,null,null,null)
-B.MV=new A.j5(B.Z,null,null,B.aip,null)
-B.aiJ=new A.aA("Cart not found.",null,null,null,null,null,null,null,null,null)
-B.MW=new A.j5(B.Z,null,null,B.aiJ,null)
+B.aid=new A.aA("No feedback found",null,null,null,null,null,null,null,null,null)
+B.MU=new A.j5(B.Z,null,null,B.aid,null)
+B.air=new A.aA("No matching packages found",null,null,null,null,null,null,null,null,null)
+B.MV=new A.j5(B.Z,null,null,B.air,null)
+B.aiK=new A.aA("Cart not found.",null,null,null,null,null,null,null,null,null)
+B.MW=new A.j5(B.Z,null,null,B.aiK,null)
 B.MX=new A.As(null,null,null,null,null,null,null,null,null)
 B.fJ=new A.At(0,0,"none")
 B.eK=new A.At(1,1,"isTrue")
@@ -139166,9 +139166,9 @@ B.x4=s(["S","M","T","W","T","F","S"],t.s)
 B.x5=s(["J","F","M","A","M","J","J","A","S","O","N","D"],t.s)
 B.x6=s(["Procedures...","Package descriptions...","Search without name and age...","Associated keywords...","Anemia...","Blood transfusion..."],t.s)
 B.Io=new A.A(!0,B.G,null,"monospace",null,null,12,B.a6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahW=new A.aA("Time Remaining: ",null,B.Io,null,null,null,null,null,null,null)
+B.ahX=new A.aA("Time Remaining: ",null,B.Io,null,null,null,null,null,null,null)
 B.alw=new A.QP(null)
-B.a2n=s([B.ahW,B.alw],t.p)
+B.a2n=s([B.ahX,B.alw],t.p)
 B.cr=new A.i(0,2)
 B.L9=new A.b7(0.75,B.z,B.tA,B.cr,1.5)
 B.a2p=s([B.L9],t.V)
@@ -140401,8 +140401,8 @@ B.a6N=new A.a0f(1,"end")
 B.a6O=new A.a0g(0,"nearestOverlay")
 B.a6P=new A.a0g(1,"rootOverlay")
 B.acE=new A.A(!0,B.jM,null,null,null,null,14,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aiF=new A.aA("All search queries remain strictly confidential within your system and are not shared externally. This application functions purely as a reference dictionary and package catalog. It does not provide medical logic, clinical suggestions, or diagnoses. We do not collect, store, or share any personal user or patient data.\n\nThe search engine serves exclusively to index and match package code terms. Please rely on proper guidelines to verify any matched codes.",null,B.acE,B.hB,null,null,null,null,null,null)
-B.a6Q=new A.ag(B.aF,B.aiF,null)
+B.aiG=new A.aA("All search queries remain strictly confidential within your system and are not shared externally. This application functions purely as a reference dictionary and package catalog. It does not provide medical logic, clinical suggestions, or diagnoses. We do not collect, store, or share any personal user or patient data.\n\nThe search engine serves exclusively to index and match package code terms. Please rely on proper guidelines to verify any matched codes.",null,B.acE,B.hB,null,null,null,null,null,null)
+B.a6Q=new A.ag(B.aF,B.aiG,null)
 B.uL=new A.a5(10,0,10,0)
 B.XL=new A.ak(58646,"MaterialIcons",!1)
 B.Zk=new A.cc(B.XL,14,null,null,null)
@@ -140526,17 +140526,17 @@ B.IC=new A.aA("Update Instructions:",null,B.Il,null,null,null,null,null,null,nul
 B.a1W=s([B.Z0,B.a4,B.IC],t.p)
 B.a8r=new A.na(B.b5,B.j,B.i,B.l,null,B.d_,null,0,B.a1W,null)
 B.afB=new A.A(!0,null,null,null,null,null,18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aij=new A.aA("\ud83c\udfdb\ufe0f",null,B.afB,null,null,null,null,null,null,null)
+B.ail=new A.aA("\ud83c\udfdb\ufe0f",null,B.afB,null,null,null,null,null,null,null)
 B.Oc=new A.p(1,0.0784313725490196,0.3254901960784314,0.17647058823529413,B.e)
 B.adt=new A.A(!0,B.Oc,null,null,null,null,15,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aiW=new A.aA("Official Data Sources",null,B.adt,null,null,null,null,null,null,null)
-B.a1b=s([B.aij,B.a4,B.aiW],t.p)
+B.a1b=s([B.ail,B.a4,B.aiW],t.p)
 B.a8s=new A.na(B.b5,B.j,B.i,B.l,null,B.d_,null,0,B.a1b,null)
 B.YJ=new A.cc(B.iC,28,B.h,null,null)
 B.aV=new A.cX(10,null,null,null)
 B.af8=new A.A(!0,B.h,null,null,null,null,20,B.a6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahz=new A.aA("Delete Account",null,B.af8,null,null,null,null,null,null,null)
-B.a13=s([B.YJ,B.aV,B.ahz],t.p)
+B.ahA=new A.aA("Delete Account",null,B.af8,null,null,null,null,null,null,null)
+B.a13=s([B.YJ,B.aV,B.ahA],t.p)
 B.a8t=new A.na(B.b5,B.j,B.i,B.l,null,B.d_,null,0,B.a13,null)
 B.a8u=new A.Mk(1333)
 B.q_=new A.Mk(2222)
@@ -140843,35 +140843,35 @@ B.aaS=new A.oJ(3,"hide")
 B.amG=new A.oJ(4,"remove")
 B.aaT=new A.oJ(5,"timeout")
 B.aaU=new A.DE(null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai4=new A.aA("Passwords do not match",null,null,null,null,null,null,null,null,null)
-B.aaV=new A.h0(B.ai4,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.aiH=new A.aA("Reset link sent! Check your email.",null,null,null,null,null,null,null,null,null)
-B.aaW=new A.h0(B.aiH,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.ai6=new A.aA("Passwords do not match",null,null,null,null,null,null,null,null,null)
+B.aaV=new A.h0(B.ai6,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.aiI=new A.aA("Reset link sent! Check your email.",null,null,null,null,null,null,null,null,null)
+B.aaW=new A.h0(B.aiI,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.IB=new A.aA("Could not open email client. Please email claimsure.packages@gmail.com directly.",null,null,null,null,null,null,null,null,null)
 B.qC=new A.h0(B.IB,null,null,null,null,null,null,null,null,null,null,null,null,B.ip,!1,null,null,null,B.A,null)
-B.aiG=new A.aA("Keywords copied to clipboard",null,null,null,null,null,null,null,null,null)
-B.aaX=new A.h0(B.aiG,B.al,null,null,null,null,null,null,B.lS,null,null,null,null,B.ee,!1,null,null,null,B.A,null)
+B.aiH=new A.aA("Keywords copied to clipboard",null,null,null,null,null,null,null,null,null)
+B.aaX=new A.h0(B.aiH,B.al,null,null,null,null,null,null,B.lS,null,null,null,null,B.ee,!1,null,null,null,B.A,null)
 B.aiR=new A.aA("Please enter your email",null,null,null,null,null,null,null,null,null)
 B.aaY=new A.h0(B.aiR,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.ahq=new A.aA("Export is available on mobile app only.",null,null,null,null,null,null,null,null,null)
 B.HI=new A.h0(B.ahq,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.ahp=new A.aA("Instructions copied",null,null,null,null,null,null,null,null,null)
 B.aaZ=new A.h0(B.ahp,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.ain=new A.aA("Please fill all fields",null,null,null,null,null,null,null,null,null)
-B.ab_=new A.h0(B.ain,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.aia=new A.aA("Please meet all password requirements",null,null,null,null,null,null,null,null,null)
-B.ab0=new A.h0(B.aia,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.aip=new A.aA("Please fill all fields",null,null,null,null,null,null,null,null,null)
+B.ab_=new A.h0(B.aip,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.aic=new A.aA("Please meet all password requirements",null,null,null,null,null,null,null,null,null)
+B.ab0=new A.h0(B.aic,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.ahk=new A.aA("Please specify a valid department",null,null,null,null,null,null,null,null,null)
 B.ab1=new A.h0(B.ahk,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.aht=new A.aA("OCR document scanner is available on mobile app only.",null,null,null,null,null,null,null,null,null)
 B.ab2=new A.h0(B.aht,null,null,null,null,null,null,null,B.lS,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.aiI=new A.aA("Instructions copied to clipboard",null,null,null,null,null,null,null,null,null)
-B.ab3=new A.h0(B.aiI,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.aiJ=new A.aA("Instructions copied to clipboard",null,null,null,null,null,null,null,null,null)
+B.ab3=new A.h0(B.aiJ,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.ab4=new A.h0(B.IB,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.ai3=new A.aA("Please specify a valid position",null,null,null,null,null,null,null,null,null)
-B.ab5=new A.h0(B.ai3,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
-B.air=new A.aA("Verification email resent! Check your inbox.",null,null,null,null,null,null,null,null,null)
-B.ab6=new A.h0(B.air,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.ai5=new A.aA("Please specify a valid position",null,null,null,null,null,null,null,null,null)
+B.ab5=new A.h0(B.ai5,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
+B.ait=new A.aA("Verification email resent! Check your inbox.",null,null,null,null,null,null,null,null,null)
+B.ab6=new A.h0(B.ait,null,null,null,null,null,null,null,null,null,null,null,null,B.bC,!1,null,null,null,B.A,null)
 B.HJ=new A.Nd(0,"permissive")
 B.ab7=new A.Nd(1,"normal")
 B.ab8=new A.Nd(2,"forced")
@@ -141299,14 +141299,14 @@ B.ahs=new A.aA("Sign Out",null,null,null,null,null,null,null,null,null)
 B.ahu=new A.aA("Admin Dashboard",null,B.e0,null,null,null,null,null,null,null)
 B.qN=new A.A(!0,B.h,null,null,null,null,26,B.t,null,0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ahv=new A.aA("Create Account",null,B.qN,null,null,null,null,null,null,null)
-B.ahw=new A.aA("Got it, I'll Check Package",null,B.hD,null,null,null,null,null,null,null)
-B.ahx=new A.aA("Send Reset Link",null,B.cW,null,null,null,null,null,null,null)
+B.qO=new A.A(!0,null,null,null,null,null,14,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.ahw=new A.aA("This application is intended for reference and educational purposes only. It is designed to assist users in identifying potential scheme packages but does NOT guarantee pre-authorization or claim approval.\n\nThe final decision regarding package eligibility, coding, and claims rests with the relevant authorities. Users are advised to verify all information against official guidelines.\n",null,B.qO,null,null,null,null,null,null,null)
+B.ahx=new A.aA("Got it, I'll Check Package",null,B.hD,null,null,null,null,null,null,null)
+B.ahy=new A.aA("Send Reset Link",null,B.cW,null,null,null,null,null,null,null)
 B.Iu=new A.aA("No, keep deactivated",null,B.Ir,null,null,null,null,null,null,null)
-B.ahy=new A.aA("Save",null,null,null,null,null,null,null,null,null)
+B.ahz=new A.aA("Save",null,null,null,null,null,null,null,null,null)
 B.qP=new A.aA("Select Something Else",null,null,null,null,null,null,null,null,null)
-B.ahA=new A.aA("Did you mean?",null,null,null,null,null,null,null,null,null)
-B.ady=new A.A(!0,null,null,null,null,null,13,B.W,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahB=new A.aA("\u26a0\ufe0f This app is NOT affiliated with, endorsed by, or representative of any government entity including the National Health Authority (NHA), PMJAY, or any State Health Agency. This is an independent reference tool.",null,B.ady,null,null,null,null,null,null,null)
+B.ahB=new A.aA("Did you mean?",null,null,null,null,null,null,null,null,null)
 B.adi=new A.A(!0,B.h,null,null,null,null,34,B.aT,null,1.5,null,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ahC=new A.aA("MediPackages",null,B.adi,null,null,null,null,null,null,null)
 B.Iv=new A.aA("Continue",null,null,null,null,null,null,null,null,null)
@@ -141320,75 +141320,75 @@ B.ahJ=new A.aA("Light Mode",null,null,null,null,null,null,null,null,null)
 B.ahK=new A.aA("Contact Team MediPackages",null,null,null,null,null,null,null,null,null)
 B.ahL=new A.aA("Clear",null,null,null,null,null,null,null,null,null)
 B.ahM=new A.aA("Complete Your Profile",null,null,null,null,null,null,null,null,null)
-B.ahN=new A.aA("Reset Password",null,null,null,null,null,null,null,null,null)
+B.ahN=new A.aA("Your data privacy is important to us.\n\n\u2022 Dataset uploads are processed locally on your device.\n\u2022 Profile information is stored securely in the cloud.\n\u2022 No personal data is collected or transmitted by this app.",null,B.qO,null,null,null,null,null,null,null)
+B.ahO=new A.aA("Reset Password",null,null,null,null,null,null,null,null,null)
 B.adz=new A.A(!0,B.bX,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahO=new A.aA("I have read and understood the above",null,B.adz,null,null,null,null,null,null,null)
-B.ahP=new A.aA("Send Mail to MediPackages",null,B.Is,null,null,null,null,null,null,null)
-B.ahQ=new A.aA("Relevant only",null,null,null,null,null,null,null,null,null)
+B.ahP=new A.aA("I have read and understood the above",null,B.adz,null,null,null,null,null,null,null)
+B.ahQ=new A.aA("Send Mail to MediPackages",null,B.Is,null,null,null,null,null,null,null)
+B.ahR=new A.aA("Relevant only",null,null,null,null,null,null,null,null,null)
 B.hF=new A.aA("Cancel",null,null,null,null,null,null,null,null,null)
-B.ahR=new A.aA("Sign In",null,B.cW,null,null,null,null,null,null,null)
-B.ahS=new A.aA("Interactive Smart Search",null,null,null,null,null,null,null,null,null)
+B.ahS=new A.aA("Sign In",null,B.cW,null,null,null,null,null,null,null)
+B.ahT=new A.aA("Interactive Smart Search",null,null,null,null,null,null,null,null,null)
 B.agk=new A.A(!0,B.h,null,null,null,null,17,B.a6,null,0.2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahT=new A.aA("Recommendations Ready",null,B.agk,null,null,null,null,null,null,null)
-B.ahU=new A.aA("Please verify by yourself. This is an AI suggestion and may not always be accurate.\n\nDo you want to continue?",null,null,null,null,null,null,null,null,null)
-B.ahV=new A.aA("MediPackages",null,B.qN,null,null,null,null,null,null,null)
+B.ahU=new A.aA("Recommendations Ready",null,B.agk,null,null,null,null,null,null,null)
+B.ahV=new A.aA("Please verify by yourself. This is an AI suggestion and may not always be accurate.\n\nDo you want to continue?",null,null,null,null,null,null,null,null,null)
+B.ahW=new A.aA("MediPackages",null,B.qN,null,null,null,null,null,null,null)
+B.ady=new A.A(!0,null,null,null,null,null,13,B.W,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.ahY=new A.aA("\u26a0\ufe0f This app is NOT affiliated with, endorsed by, or representative of any government entity including the National Health Authority (NHA), PMJAY, or any State Health Agency. This is an independent reference tool. It does not provide any healthcare services.",null,B.ady,null,null,null,null,null,null,null)
 B.Iw=new A.aA("Smart Package Selection",null,null,null,null,null,null,null,null,null)
-B.ahX=new A.aA("Delete",null,null,null,null,null,null,null,null,null)
-B.ahY=new A.aA("Update Now",null,B.cW,null,null,null,null,null,null,null)
-B.ahZ=new A.aA("Verify Email",null,B.qN,null,null,null,null,null,null,null)
+B.ahZ=new A.aA("Delete",null,null,null,null,null,null,null,null,null)
+B.ai_=new A.aA("Update Now",null,B.cW,null,null,null,null,null,null,null)
+B.ai0=new A.aA("Verify Email",null,B.qN,null,null,null,null,null,null,null)
 B.Ix=new A.aA("Your account is currently deactivated. Would you like to reactivate it and continue?",null,null,null,null,null,null,null,null,null)
 B.Iq=new A.A(!0,null,null,null,null,null,null,B.a6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai_=new A.aA("Change Selection",null,B.Iq,null,null,null,null,null,null,null)
+B.ai1=new A.aA("Change Selection",null,B.Iq,null,null,null,null,null,null,null)
 B.Iy=new A.aA("Close",null,null,null,null,null,null,null,null,null)
-B.ai0=new A.aA("Go Back",null,B.hD,null,null,null,null,null,null,null)
+B.ai2=new A.aA("Go Back",null,B.hD,null,null,null,null,null,null,null)
 B.agN=new A.A(!0,null,null,null,null,null,20,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai1=new A.aA("\u26a0\ufe0f",null,B.agN,null,null,null,null,null,null,null)
+B.ai3=new A.aA("\u26a0\ufe0f",null,B.agN,null,null,null,null,null,null,null)
 B.ae7=new A.A(!0,B.h,null,null,null,null,24,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai2=new A.aA("Forgot Password?",null,B.ae7,null,null,null,null,null,null,null)
-B.ai5=new A.aA("All Verified!",null,null,B.aH,null,null,null,null,null,null)
+B.ai4=new A.aA("Forgot Password?",null,B.ae7,null,null,null,null,null,null,null)
+B.ai7=new A.aA("All Verified!",null,null,B.aH,null,null,null,null,null,null)
 B.agD=new A.A(!0,B.G,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai6=new A.aA("This update is mandatory to continue using the app.",null,B.agD,B.aH,null,null,null,null,null,null)
+B.ai8=new A.aA("This update is mandatory to continue using the app.",null,B.agD,B.aH,null,null,null,null,null,null)
 B.aeY=new A.A(!0,B.lb,null,null,null,null,16,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai7=new A.aA("Update Available",null,B.aeY,null,null,null,null,null,null,null)
+B.ai9=new A.aA("Update Available",null,B.aeY,null,null,null,null,null,null,null)
 B.Iz=new A.aA("Welcome Back!",null,null,null,null,null,null,null,null,null)
 B.afD=new A.A(!0,B.bX,null,null,null,null,24,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ai8=new A.aA("Important Notice",null,B.afD,null,null,null,null,null,null,null)
-B.ai9=new A.aA("Search Original",null,null,null,null,null,null,null,null,null)
-B.aic=new A.aA("Apply Filters",null,B.cW,null,null,null,null,null,null,null)
-B.aid=new A.aA("Continue to Search",null,B.hD,null,null,null,null,null,null,null)
-B.aie=new A.aA("Invalid Selection",null,null,null,null,null,null,null,null,null)
-B.aif=new A.aA("Change Password",null,null,null,null,null,null,null,null,null)
-B.aig=new A.aA("\nSecurity Info\n",null,B.cW,null,null,null,null,null,null,null)
+B.aia=new A.aA("Important Notice",null,B.afD,null,null,null,null,null,null,null)
+B.aib=new A.aA("Search Original",null,null,null,null,null,null,null,null,null)
+B.aie=new A.aA("Apply Filters",null,B.cW,null,null,null,null,null,null,null)
+B.aif=new A.aA("Continue to Search",null,B.hD,null,null,null,null,null,null,null)
+B.aig=new A.aA("Invalid Selection",null,null,null,null,null,null,null,null,null)
+B.aih=new A.aA("Change Password",null,null,null,null,null,null,null,null,null)
+B.aii=new A.aA("\nSecurity Info\n",null,B.cW,null,null,null,null,null,null,null)
 B.IA=new A.aA("Update Available",null,null,null,null,null,null,null,null,null)
-B.aih=new A.aA("Later",null,null,null,null,null,null,null,null,null)
-B.aii=new A.aA("Continue Anyway",null,B.Iq,null,null,null,null,null,null,null)
+B.aij=new A.aA("Later",null,null,null,null,null,null,null,null,null)
+B.aik=new A.aA("Continue Anyway",null,B.Iq,null,null,null,null,null,null,null)
 B.agi=new A.A(!0,B.G,null,null,null,null,10,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aik=new A.aA("ADMIN",null,B.agi,null,null,null,null,null,null,null)
-B.ail=new A.aA("Delete Package List?",null,null,null,null,null,null,null,null,null)
+B.aim=new A.aA("ADMIN",null,B.agi,null,null,null,null,null,null,null)
+B.ain=new A.aA("Delete Package List?",null,null,null,null,null,null,null,null,null)
 B.Ik=new A.A(!0,B.h,null,null,null,null,16,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aim=new A.aA("Complete Setup",null,B.Ik,B.aH,null,null,null,null,null,null)
-B.aio=new A.aA("Send Mail",null,B.hD,null,null,null,null,null,null,null)
+B.aio=new A.aA("Complete Setup",null,B.Ik,B.aH,null,null,null,null,null,null)
+B.aiq=new A.aA("Send Mail",null,B.hD,null,null,null,null,null,null,null)
 B.qQ=new A.aA("Update",null,null,null,null,null,null,null,null,null)
-B.aiq=new A.aA("Yes, Correct it",null,null,null,null,null,null,null,null,null)
+B.ais=new A.aA("Yes, Correct it",null,null,null,null,null,null,null,null,null)
 B.adK=new A.A(!0,B.T,null,null,null,null,11,B.t,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ais=new A.aA("Stand Alone",null,B.adK,null,null,null,null,null,null,null)
-B.ait=new A.aA("Rename Package List",null,null,null,null,null,null,null,null,null)
-B.aiu=new A.aA("Start Over",null,null,null,null,null,null,null,null,null)
-B.qO=new A.A(!0,null,null,null,null,null,14,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aiv=new A.aA("Your data privacy is important to us.\n\n\u2022 Dataset uploads are processed locally on your device.\n\u2022 Profile information is stored securely in the cloud.\n\u2022 No patient data is collected or transmitted by this app.",null,B.qO,null,null,null,null,null,null,null)
-B.aiw=new A.aA("Understood & Go Back",null,B.e0,null,null,null,null,null,null,null)
-B.aix=new A.aA("No Internet",null,null,null,null,null,null,null,null,null)
-B.aiy=new A.aA("In order to set a new password, you must verify your current one.",null,null,null,null,null,null,null,null,null)
-B.aiz=new A.aA("Go Back",null,B.e0,null,null,null,null,null,null,null)
-B.aiA=new A.aA("Send Mail for AI Access",null,B.hD,null,null,null,null,null,null,null)
-B.aiB=new A.aA("View Checklist",null,null,null,null,null,null,null,null,null)
+B.aiu=new A.aA("Stand Alone",null,B.adK,null,null,null,null,null,null,null)
+B.aiv=new A.aA("Rename Package List",null,null,null,null,null,null,null,null,null)
+B.aiw=new A.aA("Start Over",null,null,null,null,null,null,null,null,null)
+B.aix=new A.aA("Understood & Go Back",null,B.e0,null,null,null,null,null,null,null)
+B.aiy=new A.aA("No Internet",null,null,null,null,null,null,null,null,null)
+B.aiz=new A.aA("In order to set a new password, you must verify your current one.",null,null,null,null,null,null,null,null,null)
+B.aiA=new A.aA("Go Back",null,B.e0,null,null,null,null,null,null,null)
+B.aiB=new A.aA("Send Mail for AI Access",null,B.hD,null,null,null,null,null,null,null)
+B.aiC=new A.aA("View Checklist",null,null,null,null,null,null,null,null,null)
 B.Ij=new A.A(!0,null,null,null,null,null,null,B.a0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aiC=new A.aA("Cancel",null,B.Ij,null,null,null,null,null,null,null)
-B.aiD=new A.aA("\nOfficial Data Sources\n",null,B.cW,null,null,null,null,null,null,null)
-B.aiE=new A.aA("Your account will be disabled but your data will be kept safe. You will be logged out immediately.\n\nTo reactivate, simply log in again with your credentials.",null,B.In,null,null,null,null,null,null,null)
-B.aiK=new A.aA("Disclaimer\n",null,B.cW,null,null,null,null,null,null,null)
-B.aiL=new A.aA("Send Mail for AI Access",null,null,null,null,null,null,null,null,null)
-B.aiM=new A.aA("This application is intended for reference and educational purposes only. It is designed to assist medical professionals in identifying potential MAA YOJANA packages but does NOT guarantee pre-authorization or claim approval.\n\nThe final decision regarding package eligibility, coding, and claims rests with the insurance provider and government authorities. Users are advised to verify all information against official guidelines.\n",null,B.qO,null,null,null,null,null,null,null)
+B.aiD=new A.aA("Cancel",null,B.Ij,null,null,null,null,null,null,null)
+B.aiE=new A.aA("\nOfficial Data Sources\n",null,B.cW,null,null,null,null,null,null,null)
+B.aiF=new A.aA("Your account will be disabled but your data will be kept safe. You will be logged out immediately.\n\nTo reactivate, simply log in again with your credentials.",null,B.In,null,null,null,null,null,null,null)
+B.aiL=new A.aA("Disclaimer\n",null,B.cW,null,null,null,null,null,null,null)
+B.aiM=new A.aA("Send Mail for AI Access",null,null,null,null,null,null,null,null,null)
 B.ag4=new A.A(!0,B.G,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aiN=new A.aA("Sign Out",null,B.ag4,null,null,null,null,null,null,null)
 B.aeZ=new A.A(!0,B.G,null,null,null,null,11,B.aT,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
