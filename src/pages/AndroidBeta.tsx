@@ -9,7 +9,7 @@ export default function AndroidBeta() {
           platformName: "Android",
           title: "Join Android Beta Testing",
           subtitle:
-            "Register your Google Play email to join our beta channel and access the newest MediPackages features first.",
+            "Enter your details and we'll instantly open the Google Group join page for Android closed beta access.",
           emailLabel: "Google Play Store Email",
           emailPlaceholder: "yourname@gmail.com",
           hint: "Use the same email linked with your Google Play account.",
@@ -17,27 +17,29 @@ export default function AndroidBeta() {
             "We only use this email for beta onboarding and product updates related to testing. We do not share your data with third parties.",
           successHeader: "You're Registered! 🎉",
           successSubtitle:
-            "Your Play Store email has been submitted to Medipackages Team. Follow the steps below to get the app.",
+            "Your details were submitted successfully. Complete the Google Group join step, then install the app from Play Store.",
           steps: [
             {
               title: "✅ Registration Received",
               description:
-                "We've recorded your email. The Medipackages Team will add you to the Google Play closed testing group.",
+                "We've saved your details and opened the Google Group join page in a new tab.",
             },
             {
-              title: "⏳ Wait for Invitation",
+              title: "👥 Join the Google Group",
               description:
-                "You'll receive a beta testing invitation email from Google Play within 24-48 hours. Check your inbox (and spam folder).",
+                "On the opened page, click Join group using the same Google account linked to your Play Store.",
+              linkText: "Join Android Testers Group →",
+              linkHref:
+                "https://groups.google.com/g/android-closed-beta-testers/about",
             },
             {
-              title: "📧 Accept the Invitation",
+              title: "⏳ Wait for Access Sync",
               description:
-                'Open the invitation email and click "Accept Invite" or "Become a Tester" to join the beta program.',
+                "After joining the group, Play Store beta access usually activates within a few minutes (sometimes longer).",
             },
             {
               title: "📥 Download from Play Store",
-              description:
-                "Once you've accepted the invite, download MediPackages from the",
+              description: "Then download or update MediPackages from the",
               linkText: "Google Play Store →",
               linkHref:
                 "https://play.google.com/store/apps/details?id=in.medi.packages",
@@ -51,11 +53,13 @@ export default function AndroidBeta() {
           primaryActionLabel: "Open Play Store",
           primaryActionHref:
             "https://play.google.com/store/apps/details?id=in.medi.packages",
+          autoJoinHref:
+            "https://groups.google.com/g/android-closed-beta-testers/about",
           infoBlock: {
             title: "Having trouble?",
             lines: [
-              "If you don't receive the invitation within 48 hours, please contact us at medipackages.app/contact.",
-              "Make sure you registered with the correct email linked to your Google Play account.",
+              "If the group page did not open automatically, use the Join Android Testers Group link above.",
+              "Make sure you join with the same Google account linked to your Google Play Store.",
             ],
           },
         }}

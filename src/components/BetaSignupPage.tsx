@@ -41,6 +41,7 @@ export type BetaSignupConfig = {
   primaryActionLabel: string;
   primaryActionHref: string;
   infoBlock: SuccessInfo;
+  autoJoinHref?: string;
 };
 
 type FormState = "idle" | "submitting" | "success" | "error";
@@ -103,6 +104,17 @@ export function BetaSignupPage({ config }: { config: BetaSignupConfig }) {
 
     if (!validate()) {
       return;
+    }
+
+    if (config.autoJoinHref) {
+      const popup = window.open(
+        config.autoJoinHref,
+        "_blank",
+        "noopener,noreferrer",
+      );
+      if (!popup) {
+        console.warn("Auto-open blocked by browser popup settings.");
+      }
     }
 
     setFormState("submitting");
@@ -194,7 +206,7 @@ export function BetaSignupPage({ config }: { config: BetaSignupConfig }) {
                   <div className="space-y-3">
                     {config.steps.map((step, idx) => (
                       <motion.div
-                        key={step}
+                        key={step.title}
                         initial={{ opacity: 0, x: -10 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: idx * 0.08 }}
