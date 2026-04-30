@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { PageTransition } from "@/components/PageTransition";
+import SEO from "@/lib/SEO";
 
 export default function AboutUs() {
   // Use Vite's BASE_URL to handle GitHub Pages subfolders automatically
@@ -37,7 +38,13 @@ export default function AboutUs() {
   ];
 
   return (
-    <PageTransition className="pt-32 pb-20">
+    <>
+      <SEO
+        title="About Us — MediPackages"
+        description="MediPackages is built by clinicians and engineers to simplify PMJAY & MAA Yojana package selection and enforce compliance across hospitals in India."
+        keywords="MediPackages team, PMJAY, Maa Yojana, medical software India"
+      />
+      <PageTransition className="pt-32 pb-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Story Section */}
         <div className="max-w-4xl mx-auto mb-32">
@@ -165,5 +172,6 @@ export default function AboutUs() {
         </div>
       </div>
     </PageTransition>
+    </>
   );
 }

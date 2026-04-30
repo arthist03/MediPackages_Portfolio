@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Globe, Smartphone, TabletSmartphone } from "lucide-react";
 import { PageTransition } from "@/components/PageTransition";
+import SEO from "@/lib/SEO";
 
 const cards = [
   {
@@ -36,7 +37,13 @@ const cards = [
 
 export default function GetStarted() {
   return (
-    <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <>
+      <SEO
+        title="Get Started — MediPackages"
+        description="Get started with MediPackages — join Android or iOS beta, or open the web app for PMJAY & MAA Yojana package search and validation."
+        keywords="Get started MediPackages, Android beta, iOS beta, web app, PMJAY"
+      />
+      <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center mb-12 sm:mb-14">
           <motion.p
@@ -114,5 +121,6 @@ export default function GetStarted() {
         </div>
       </section>
     </PageTransition>
+    </>
   );
 }

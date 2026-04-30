@@ -10,10 +10,17 @@ import {
   WifiOff,
 } from "lucide-react";
 import { PageTransition } from "@/components/PageTransition";
+import SEO from "@/lib/SEO";
 
 export default function Features() {
   return (
-    <PageTransition className="pt-32 pb-20">
+    <>
+      <SEO
+        title="Features — MediPackages"
+        description="Explore MediPackages features: AI Smart Search, PMJAY & MAA Yojana business rules enforcement, OCR extraction, and offline mode for hospitals."
+        keywords="MediPackages features, PMJAY tools, MAA Yojana, medical package search, AI medical packages"
+      />
+      <PageTransition className="pt-32 pb-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-20 max-w-3xl mx-auto">
           <motion.h1
@@ -176,5 +183,6 @@ export default function Features() {
         </div>
       </div>
     </PageTransition>
+    </>
   );
 }

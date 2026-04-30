@@ -1,13 +1,20 @@
 import { PageTransition } from "@/components/PageTransition";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { motion } from "motion/react";
+import SEO from "@/lib/SEO";
 
 const ANDROID_TESTING_LINK =
   "https://play.google.com/apps/testing/in.medi.packages";
 
 export default function AndroidBeta() {
   return (
-    <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <>
+      <SEO
+        title="Android Beta — MediPackages"
+        description="Join MediPackages Android testing on Google Play to try PMJAY & MAA Yojana package search features before public release."
+        keywords="MediPackages Android beta, PMJAY app, Maa Yojana app, join beta"
+      />
+      <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
           <div className="bg-white rounded-4xl border border-slate-200 shadow-xl overflow-hidden">
@@ -100,5 +107,6 @@ export default function AndroidBeta() {
         </div>
       </section>
     </PageTransition>
+    </>
   );
 }

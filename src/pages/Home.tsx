@@ -10,13 +10,20 @@ import {
 } from "lucide-react";
 import { MagnetButton } from "@/components/MagnetButton";
 import { PageTransition } from "@/components/PageTransition";
+import SEO from "@/lib/SEO";
 import { useNavigate } from "react-router-dom";
 
 export default function Home() {
   const navigate = useNavigate();
 
   return (
-    <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <>
+      <SEO
+        title="Medical Package Finder"
+        description="MediPackages helps hospitals and clinicians find PMJAY & MAA Yojana medical packages quickly using AI — surgical packages, package validation, and offline support."
+        keywords="medi, medical packages, surgical packages, PMJAY, MAA Yojana, Maa Yojana, healthcare packages, hospital billing"
+      />
+      <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       {/* Hero Section */}
       <section className="container mx-auto px-4 sm:px-6 lg:px-8 mb-20 sm:mb-24 lg:mb-32">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -273,5 +280,6 @@ export default function Home() {
         </div>
       </section>
     </PageTransition>
+    </>
   );
 }

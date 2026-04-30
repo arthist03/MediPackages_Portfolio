@@ -4,6 +4,7 @@ import { CheckCircle2, Send, Mail, MapPin, Phone } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import { PageTransition } from "@/components/PageTransition";
 import { MagnetButton } from "@/components/MagnetButton";
+import SEO from "@/lib/SEO";
 
 export default function ContactUs() {
   const [formState, setFormState] = useState<"idle" | "submitting" | "success">(
@@ -61,7 +62,13 @@ export default function ContactUs() {
   };
 
   return (
-    <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <>
+      <SEO
+        title="Contact — MediPackages"
+        description="Contact MediPackages for partnership, support, and enterprise inquiries about PMJAY & MAA Yojana package validation and hospital integrations."
+        keywords="Contact MediPackages, PMJAY support, Maa Yojana support"
+      />
+      <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto bg-white rounded-[2.5rem] shadow-xl border border-slate-100 overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-5">
@@ -269,5 +276,6 @@ export default function ContactUs() {
         </div>
       </div>
     </PageTransition>
+    </>
   );
 }

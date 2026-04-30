@@ -1,9 +1,16 @@
 import { PageTransition } from "@/components/PageTransition";
+import SEO from "@/lib/SEO";
 import { BetaSignupPage } from "@/components/BetaSignupPage";
 
 export default function IOSBeta() {
   return (
-    <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
+    <>
+      <SEO
+        title="iOS Beta — MediPackages"
+        description="Join the MediPackages TestFlight iOS beta to test PMJAY & MAA Yojana package search and validation features on iPhone."
+        keywords="MediPackages iOS beta, TestFlight, PMJAY app, Maa Yojana app"
+      />
+      <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
       <BetaSignupPage
         config={{
           platformName: "iOS",
@@ -66,5 +73,6 @@ export default function IOSBeta() {
         }}
       />
     </PageTransition>
+    </>
   );
 }
