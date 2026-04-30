@@ -5,13 +5,6 @@ import { motion } from "motion/react";
 const ANDROID_TESTING_LINK =
   "https://play.google.com/apps/testing/in.medi.packages";
 
-const steps = [
-  "Go to the testing link below.",
-  "Tap Become a tester to join the open testing program.",
-  "Once you see the open testing screen, install or update the app.",
-  "Use the app after installation and share feedback if needed.",
-];
-
 export default function AndroidBeta() {
   return (
     <PageTransition className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20">
@@ -28,9 +21,8 @@ export default function AndroidBeta() {
                   Join Android Open Testing
                 </h1>
                 <p className="text-slate-600 max-w-xl">
-                  We removed the signup form for Android. Use the Play testing
-                  link below, become a tester, and then install the app from the
-                  open testing program.
+                  No form is required. Open the tester link below, tap Become a
+                  tester, and you will be in open testing.
                 </p>
               </div>
             </div>
@@ -39,25 +31,45 @@ export default function AndroidBeta() {
               <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900 flex items-start gap-3">
                 <CheckCircle2 size={20} className="mt-0.5 shrink-0" />
                 <p>
-                  Tap the tester link, choose Become a tester, and you’ll land
-                  in the open testing flow shown in your reference.
+                  Open the link, tap Become a tester, and Google Play will show
+                  the open testing page like your reference image.
                 </p>
               </div>
 
               <div className="space-y-3">
-                {steps.map((step, index) => (
-                  <div
-                    key={step}
-                    className="flex gap-3 items-start bg-slate-50 border border-slate-200 rounded-xl px-4 py-3"
-                  >
-                    <span className="w-6 h-6 rounded-full bg-oceanic/10 text-oceanic text-xs font-bold flex items-center justify-center mt-0.5">
-                      {index + 1}
-                    </span>
-                    <p className="text-sm text-slate-700 leading-relaxed">
-                      {step}
-                    </p>
-                  </div>
-                ))}
+                <div className="flex gap-3 items-start bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                  <span className="w-6 h-6 rounded-full bg-oceanic/10 text-oceanic text-xs font-bold flex items-center justify-center mt-0.5">
+                    1
+                  </span>
+                  <p className="text-sm text-slate-700 leading-relaxed">
+                    Go to the tester link below.
+                  </p>
+                </div>
+                <div className="flex gap-3 items-start bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                  <span className="w-6 h-6 rounded-full bg-oceanic/10 text-oceanic text-xs font-bold flex items-center justify-center mt-0.5">
+                    2
+                  </span>
+                  <p className="text-sm text-slate-700 leading-relaxed">
+                    Tap <strong>Become a tester</strong> and join open testing.
+                  </p>
+                </div>
+                <div className="flex gap-3 items-start bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                  <span className="w-6 h-6 rounded-full bg-oceanic/10 text-oceanic text-xs font-bold flex items-center justify-center mt-0.5">
+                    3
+                  </span>
+                  <p className="text-sm text-slate-700 leading-relaxed">
+                    Install or update MediPackages from Google Play.
+                  </p>
+                </div>
+                <div className="flex gap-3 items-start bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                  <span className="w-6 h-6 rounded-full bg-oceanic/10 text-oceanic text-xs font-bold flex items-center justify-center mt-0.5">
+                    4
+                  </span>
+                  <p className="text-sm text-slate-700 leading-relaxed">
+                    Please make sure you use the app after joining so testing is
+                    verified.
+                  </p>
+                </div>
               </div>
 
               <div className="flex flex-wrap gap-3">
@@ -71,7 +83,6 @@ export default function AndroidBeta() {
                   className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-linear-to-r from-oceanic via-sky-500 to-electric px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-oceanic/25 ring-1 ring-white/20 transition-shadow hover:shadow-2xl hover:shadow-oceanic/30"
                 >
                   <span className="absolute inset-0 bg-linear-to-r from-white/0 via-white/20 to-white/0 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-                  <span className="absolute -left-8 top-1/2 h-12 w-12 -translate-y-1/2 rounded-full bg-white/15 blur-xl transition-all duration-500 group-hover:left-2 group-hover:scale-125" />
                   <span className="relative z-10">Open tester link</span>
                   <motion.span
                     className="relative z-10"
@@ -83,14 +94,6 @@ export default function AndroidBeta() {
                     <ArrowRight size={16} />
                   </motion.span>
                 </motion.a>
-              </div>
-
-              <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-slate-700">
-                <p className="font-semibold text-slate-900 mb-2">Important</p>
-                <p>
-                  Please make sure you install and use the app after joining
-                  open testing so the beta is actually verified on your device.
-                </p>
               </div>
             </div>
           </div>
