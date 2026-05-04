@@ -6,6 +6,16 @@ import SEO from "@/lib/SEO";
 
 const cards = [
   {
+    title: "Web App",
+    description:
+      "Open MediPackages instantly in browser. No install required, works on desktop and mobile.",
+    cta: "Open Web App",
+    to: `${import.meta.env.BASE_URL}app/index.html`,
+    icon: Globe,
+    style: "from-sky-400/20 to-sky-100",
+    external: true,
+  },
+  {
     title: "Android Beta",
     description:
       "Join our Google Play closed beta and get early access to new package search features.",
@@ -23,16 +33,7 @@ const cards = [
     icon: TabletSmartphone,
     style: "from-indigo-400/20 to-indigo-100",
   },
-  {
-    title: "Web App",
-    description:
-      "Open MediPackages instantly in browser. No install required, works on desktop and mobile.",
-    cta: "Open Web App",
-    to: `${import.meta.env.BASE_URL}app/index.html`,
-    icon: Globe,
-    style: "from-sky-400/20 to-sky-100",
-    external: true,
-  },
+
 ];
 
 export default function GetStarted() {
