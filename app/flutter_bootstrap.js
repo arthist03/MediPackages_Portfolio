@@ -85,14 +85,10 @@ _flutter.buildConfig = {"engineRevision":"6c0baaebf70e0148f485f27d5616b3d3382da7
   });
 })();
 
-// ── Load Flutter App with HTML renderer for performance ──
+// ── Load Flutter App ──
 _flutter.loader.load({
-  config: {
-    // HTML renderer is ~3x faster to load on low-end phones (no 2.5MB WASM download)
-    renderer: 'html',
-  },
   serviceWorker: {
-    serviceWorkerVersion: "1468728763" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "3168649163" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     var appRunner = await engineInitializer.initializeEngine();
