@@ -82,13 +82,20 @@ _flutter.buildConfig = {"engineRevision":"6c0baaebf70e0148f485f27d5616b3d3382da7
         // Silently ignore update check failures (offline, etc.)
       });
     }, UPDATE_CHECK_INTERVAL);
+
+    // Force update check when the app becomes visible again
+    document.addEventListener('visibilitychange', function() {
+      if (document.visibilityState === 'visible') {
+        registration.update().catch(function() {});
+      }
+    });
   });
 })();
 
 // ── Load Flutter App ──
 _flutter.loader.load({
   serviceWorker: {
-    serviceWorkerVersion: "2214506696" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "3091444115" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     var appRunner = await engineInitializer.initializeEngine();
