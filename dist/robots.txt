@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://medipackages.example/sitemap.xml
