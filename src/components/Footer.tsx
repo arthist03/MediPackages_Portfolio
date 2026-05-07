@@ -59,7 +59,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="#" className="hover:text-electric transition-colors">
+                <Link to="/subscribe" className="hover:text-electric transition-colors">
                   Pricing
                 </Link>
               </li>

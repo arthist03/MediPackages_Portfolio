@@ -14,6 +14,7 @@ import ContactUs from "./pages/ContactUs";
 import GetStarted from "./pages/GetStarted.tsx";
 import AndroidBeta from "./pages/AndroidBeta.tsx";
 import IOSBeta from "./pages/IOSBeta.tsx";
+import Subscribe from "./pages/Subscribe.tsx";
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -29,6 +30,7 @@ function AnimatedRoutes() {
         <Route path="/get-started" element={<GetStarted />} />
         <Route path="/get-started/android" element={<AndroidBeta />} />
         <Route path="/get-started/ios" element={<IOSBeta />} />
+        <Route path="/subscribe" element={<Subscribe />} />
       </Routes>
     </AnimatePresence>
   );
