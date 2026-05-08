@@ -219,7 +219,7 @@ export default function Subscribe() {
                   </div>
                 ))}
               </div>
-              {sub.status !== 'cancelled' && sub.grantedBy === 'payment' && (
+              {sub.status !== 'cancelled' && (sub.grantedBy === 'payment' || sub.grantedBy === 'trial') && (
                 <button onClick={() => setCancelOpen(true)} className="text-xs text-blue-200 hover:text-white underline underline-offset-2">Cancel subscription</button>
               )}
               {sub.status === 'cancelled' && <p className="text-xs text-yellow-200">⚠️ Cancelled — active until {sub.endDate?.toLocaleDateString('en-IN')}</p>}
