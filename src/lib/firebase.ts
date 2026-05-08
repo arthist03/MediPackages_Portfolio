@@ -54,12 +54,8 @@ function ensureDb() {
 
 export async function signInWithGoogle() {
   const a = ensureAuth();
-  // Use popup on localhost, redirect on production (avoids COOP issues)
-  if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-    return signInWithPopup(a, googleProvider);
-  }
-  // Redirect-based login — page reloads after Google auth completes
-  return signInWithRedirect(a, googleProvider);
+  // Using popup for all environments — Hostinger COOP headers fixed via .htaccess
+  return signInWithPopup(a, googleProvider);
 }
 
 export async function signInWithEmail(email: string, password: string) {
