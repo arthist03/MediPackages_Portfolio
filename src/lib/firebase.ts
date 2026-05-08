@@ -33,9 +33,6 @@ if (isConfigured) {
   app = getApps().length ? getApp() : initializeApp(firebaseConfig);
   auth = getAuth(app);
   db = getFirestore(app);
-
-  // Handle redirect result (for production Google Sign-In)
-  getRedirectResult(auth).catch(() => {});
 }
 
 const googleProvider = new GoogleAuthProvider();
@@ -54,8 +51,10 @@ function ensureDb() {
 
 export async function signInWithGoogle() {
   const a = ensureAuth();
-  // Using popup for all environments — Hostinger COOP headers fixed via .htaccess
-  return signInWithPopup(a, googleProvider);
+  if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+    return signInWithPopup(a, googleProvider);
+  }
+  return signInWithRedirect(a, googleProvider);
 }
 
 export async function signInWithEmail(email: string, password: string) {
@@ -94,6 +93,11 @@ export async function getUserSubscription(uid: string) {
     isPro: (sub.plan === 'pro' || sub.plan === 'trial') && 
       (!sub.endDate || new Date() <= (sub.endDate?.toDate?.() ?? new Date())),
   };
+}
+
+export async function handleRedirectResult() {
+  const a = ensureAuth();
+  return getRedirectResult(a);
 }
 
 export { auth, db };

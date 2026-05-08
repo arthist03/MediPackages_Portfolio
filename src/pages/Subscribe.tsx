@@ -7,6 +7,7 @@ import {
   signOut,
   onAuthChange,
   getUserSubscription,
+  handleRedirectResult,
 } from '../lib/firebase';
 import { createSubscription, openCheckout, cancelSubscription } from '../lib/razorpay';
 import type { User } from 'firebase/auth';
@@ -45,12 +46,31 @@ export default function Subscribe() {
   const [pass, setPass] = useState('');
 
   useEffect(() => {
-    const unsub = onAuthChange(async u => {
-      setUser(u);
-      if (u) setSub(await getUserSubscription(u.uid));
-      else setSub(null);
-      setLoading(false);
-    });
+    let unsub = () => {};
+
+    // 1. Process any pending OAuth redirect first
+    handleRedirectResult()
+      .then((cred) => {
+        if (cred) {
+          setMsg({ t: 'ok', text: 'Successfully logged in!' });
+          setShowLogin(false);
+        }
+      })
+      .catch((e: any) => {
+        if (e.code !== 'auth/redirect-cancelled-by-user') {
+          setMsg({ t: 'err', text: e.message });
+        }
+      })
+      .finally(() => {
+        // 2. Start listening to auth state AFTER redirect finishes
+        unsub = onAuthChange(async u => {
+          setUser(u);
+          if (u) setSub(await getUserSubscription(u.uid));
+          else setSub(null);
+          setLoading(false);
+        });
+      });
+
     return () => unsub();
   }, []);
 
