@@ -1,5 +1,15 @@
 import { initializeApp, getApps, getApp } from 'firebase/app';
-import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, signOut as fbSignOut, onAuthStateChanged, type User } from 'firebase/auth';
+import {
+  getAuth,
+  GoogleAuthProvider,
+  signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
+  signInWithEmailAndPassword,
+  signOut as fbSignOut,
+  onAuthStateChanged,
+  type User,
+} from 'firebase/auth';
 import { getFirestore, doc, getDoc } from 'firebase/firestore';
 
 // Same Firebase project as the mobile app and admin panel
@@ -23,6 +33,9 @@ if (isConfigured) {
   app = getApps().length ? getApp() : initializeApp(firebaseConfig);
   auth = getAuth(app);
   db = getFirestore(app);
+
+  // Handle redirect result (for production Google Sign-In)
+  getRedirectResult(auth).catch(() => {});
 }
 
 const googleProvider = new GoogleAuthProvider();
@@ -40,7 +53,13 @@ function ensureDb() {
 // ── Auth helpers ──
 
 export async function signInWithGoogle() {
-  return signInWithPopup(ensureAuth(), googleProvider);
+  const a = ensureAuth();
+  // Use popup on localhost, redirect on production (avoids COOP issues)
+  if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+    return signInWithPopup(a, googleProvider);
+  }
+  // Redirect-based login — page reloads after Google auth completes
+  return signInWithRedirect(a, googleProvider);
 }
 
 export async function signInWithEmail(email: string, password: string) {
