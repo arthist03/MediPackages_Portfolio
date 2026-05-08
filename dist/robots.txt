@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
-Sitemap: https://medipackages.example/sitemap.xml
+Allow: /features
+Allow: /about
+Allow: /contact
+Allow: /subscribe
+
+Sitemap: https://medipackages.app/sitemap.xml
