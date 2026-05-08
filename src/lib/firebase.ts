@@ -51,10 +51,7 @@ function ensureDb() {
 
 export async function signInWithGoogle() {
   const a = ensureAuth();
-  if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-    return signInWithPopup(a, googleProvider);
-  }
-  return signInWithRedirect(a, googleProvider);
+  return signInWithPopup(a, googleProvider);
 }
 
 export async function signInWithEmail(email: string, password: string) {
