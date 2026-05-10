@@ -8,9 +8,11 @@ import {
   signInWithEmailAndPassword,
   signOut as fbSignOut,
   onAuthStateChanged,
+  browserLocalPersistence,
+  setPersistence,
   type User,
 } from 'firebase/auth';
-import { getFirestore, doc, getDoc } from 'firebase/firestore';
+import { getFirestore, doc, getDoc, updateDoc, onSnapshot, serverTimestamp } from 'firebase/firestore';
 
 // Same Firebase project as the mobile app and admin panel
 const firebaseConfig = {
@@ -33,6 +35,8 @@ if (isConfigured) {
   app = getApps().length ? getApp() : initializeApp(firebaseConfig);
   auth = getAuth(app);
   db = getFirestore(app);
+  // Use local persistence for faster re-auth on return visits
+  setPersistence(auth, browserLocalPersistence).catch(() => {});
 }
 
 const googleProvider = new GoogleAuthProvider();
@@ -94,7 +98,56 @@ export async function getUserSubscription(uid: string) {
 
 export async function handleRedirectResult() {
   const a = ensureAuth();
+  // Fast-path: skip redirect check if user is already authenticated
+  // This saves ~1-2 seconds on return visits
+  if (a.currentUser) return null;
   return getRedirectResult(a);
+}
+
+// ── Session Security Helpers ──
+
+/** Generate a random session ID for this browser tab */
+function generateSessionId(): string {
+  const arr = new Uint8Array(16);
+  crypto.getRandomValues(arr);
+  return Array.from(arr, b => b.toString(16).padLeft(2, '0')).join('');
+}
+
+// Store the session ID for this tab
+let _webSessionId = '';
+
+/** Write this browser tab's session to Firestore so Flutter can detect the conflict */
+export async function setActiveSession(uid: string): Promise<string> {
+  const firestore = ensureDb();
+  if (!_webSessionId) {
+    _webSessionId = generateSessionId();
+  }
+  await updateDoc(doc(firestore, 'users', uid), {
+    'activeSession': {
+      'sessionId': _webSessionId,
+      'platform': 'web',
+      'startedAt': serverTimestamp(),
+    },
+  });
+  return _webSessionId;
+}
+
+/** Watch activeSession field for real-time conflict detection on web */
+export function watchActiveSession(
+  uid: string,
+  onConflict: (isConflict: boolean) => void
+): () => void {
+  const firestore = ensureDb();
+  return onSnapshot(doc(firestore, 'users', uid), (snapshot) => {
+    const data = snapshot.data();
+    if (!data?.activeSession) return;
+    const remoteId = data.activeSession.sessionId || '';
+    if (remoteId && remoteId !== _webSessionId) {
+      onConflict(true);
+    } else {
+      onConflict(false);
+    }
+  });
 }
 
 export { auth, db };

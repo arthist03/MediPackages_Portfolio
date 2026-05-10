@@ -8,6 +8,8 @@ import {
   onAuthChange,
   getUserSubscription,
   handleRedirectResult,
+  setActiveSession,
+  watchActiveSession,
 } from '../lib/firebase';
 import { createSubscription, openCheckout, cancelSubscription } from '../lib/razorpay';
 import type { User } from 'firebase/auth';
@@ -30,7 +32,8 @@ const features = [
 const fadeUp = (i: number) => ({
   initial: { opacity: 0, y: 24 },
   animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.45, delay: i * 0.08 },
+  // Reduced delay from 0.08s to 0.04s for snappier loading
+  transition: { duration: 0.45, delay: i * 0.04 },
 });
 
 export default function Subscribe() {
@@ -44,9 +47,11 @@ export default function Subscribe() {
   const [showLogin, setShowLogin] = useState(false);
   const [email, setEmail] = useState('');
   const [pass, setPass] = useState('');
+  const [sessionConflict, setSessionConflict] = useState(false);
 
   useEffect(() => {
-    let unsub = () => {};
+    let unsubAuth = () => {};
+    let unsubSession = () => {};
 
     // 1. Process any pending OAuth redirect first
     handleRedirectResult()
@@ -63,15 +68,27 @@ export default function Subscribe() {
       })
       .finally(() => {
         // 2. Start listening to auth state AFTER redirect finishes
-        unsub = onAuthChange(async u => {
+        unsubAuth = onAuthChange(async u => {
           setUser(u);
-          if (u) setSub(await getUserSubscription(u.uid));
-          else setSub(null);
+          if (u) {
+            setSub(await getUserSubscription(u.uid));
+            // Register this web session and listen for conflicts
+            await setActiveSession(u.uid);
+            unsubSession(); // clear previous
+            unsubSession = watchActiveSession(u.uid, setSessionConflict);
+          } else {
+            setSub(null);
+            setSessionConflict(false);
+            unsubSession();
+          }
           setLoading(false);
         });
       });
 
-    return () => unsub();
+    return () => {
+      unsubAuth();
+      unsubSession();
+    };
   }, []);
 
   const refresh = async () => { if (user) setSub(await getUserSubscription(user.uid)); };
@@ -128,6 +145,16 @@ export default function Subscribe() {
             {msg.t === 'err' ? <AlertCircle className="w-5 h-5 shrink-0" /> : <Sparkles className="w-5 h-5 shrink-0" />}
             <span className="flex-1">{msg.text}</span>
             <button onClick={() => setMsg(null)}><X className="w-4 h-4" /></button>
+          </motion.div>
+        )}
+
+        {sessionConflict && (
+          <motion.div {...fadeUp(0)} className="w-full max-w-2xl mx-auto bg-red-500/10 border border-red-500/20 rounded-xl p-4 flex gap-3 items-start backdrop-blur-md mb-8">
+            <AlertCircle className="w-6 h-6 text-red-500 shrink-0 mt-0.5" />
+            <div>
+              <h3 className="text-red-500 font-bold">Account in use on another device</h3>
+              <p className="text-red-400/90 text-sm mt-1">Smart Search is disabled. Please ensure you are only logged in on one device at a time to use premium features.</p>
+            </div>
           </motion.div>
         )}
 
@@ -249,8 +276,8 @@ export default function Subscribe() {
             <motion.div initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 0.2 }}
               className="bg-white rounded-2xl max-w-sm w-full p-7 shadow-2xl relative">
               <button onClick={() => { setShowLogin(false); setEmailMode(false); }} className="absolute top-4 right-4 text-slate-400 hover:text-slate-600"><X className="w-5 h-5" /></button>
-              <h2 className="text-xl font-bold text-slate-900 mb-1 text-center">Sign in to subscribe</h2>
-              <p className="text-sm text-slate-500 text-center mb-6">Use the same account you use in the MediPackages app.</p>
+              <h2 className="text-xl font-bold text-slate-900 mb-1 text-center">Log in to subscribe</h2>
+              <p className="text-sm text-slate-500 text-center mb-6">An account is required to link your subscription. If you are a new user, please create an account in the MediPackages app first.</p>
 
               <button onClick={doGoogle} disabled={busy}
                 className="w-full flex items-center justify-center gap-3 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 transition-all mb-4 disabled:opacity-50">
