@@ -95,7 +95,7 @@ _flutter.buildConfig = {"engineRevision":"6c0baaebf70e0148f485f27d5616b3d3382da7
 // ── Load Flutter App ──
 _flutter.loader.load({
   serviceWorker: {
-    serviceWorkerVersion: "3992660548" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "2484401175" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     var appRunner = await engineInitializer.initializeEngine();
