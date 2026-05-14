@@ -108,11 +108,10 @@ export default function Subscribe() {
   const doSubscribe = async () => {
     if (!user) return; setBusy(true); setMsg(null);
     try {
-      const { subscriptionId, razorpayKeyId, trialDays } = await createSubscription(user.uid, user.email || '', user.displayName || '');
-      if (trialDays > 0) { setMsg({ t: 'ok', text: `🎉 ${trialDays}-day free trial started!` }); await refresh(); }
+      const { subscriptionId, razorpayKeyId } = await createSubscription(user.uid, user.email || '', user.displayName || '');
       await openCheckout({
         subscriptionId, razorpayKeyId, userEmail: user.email || '', userName: user.displayName || '',
-        onSuccess: async () => { setMsg({ t: 'ok', text: '✅ Payment successful! Activating…' }); setTimeout(async () => { await refresh(); setBusy(false); }, 3000); },
+        onSuccess: async () => { setMsg({ t: 'ok', text: '✅ Payment successful! Activating your subscription…' }); setTimeout(async () => { await refresh(); setBusy(false); }, 4000); },
         onDismiss: () => setBusy(false),
       });
     } catch (e: any) { setMsg({ t: 'err', text: e.message }); setBusy(false); }
