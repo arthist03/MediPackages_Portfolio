@@ -71,11 +71,16 @@ export default function Subscribe() {
         unsubAuth = onAuthChange(async u => {
           setUser(u);
           if (u) {
-            setSub(await getUserSubscription(u.uid));
-            // Register this web session and listen for conflicts
-            await setActiveSession(u.uid);
-            unsubSession(); // clear previous
-            unsubSession = watchActiveSession(u.uid, setSessionConflict);
+            try {
+              setSub(await getUserSubscription(u.uid));
+              // Register this web session and listen for conflicts
+              await setActiveSession(u.uid);
+              unsubSession(); // clear previous
+              unsubSession = watchActiveSession(u.uid, setSessionConflict);
+            } catch (e: any) {
+              console.error('Subscribe: failed to load user data', e);
+              setSub(null);
+            }
           } else {
             setSub(null);
             setSessionConflict(false);
