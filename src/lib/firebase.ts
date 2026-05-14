@@ -92,6 +92,7 @@ export async function getUserSubscription(uid: string) {
     grantedBy: sub.grantedBy || null,
     razorpaySubscriptionId: sub.razorpaySubscriptionId || null,
     isPro: (sub.plan === 'pro' || sub.plan === 'trial') && 
+      sub.status !== 'cancelled' && sub.status !== 'expired' &&
       (!sub.endDate || new Date() <= (sub.endDate?.toDate?.() ?? new Date())),
   };
 }
