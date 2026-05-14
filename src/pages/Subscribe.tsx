@@ -50,6 +50,8 @@ export default function Subscribe() {
   const [sessionConflict, setSessionConflict] = useState(false);
   const [subDetails, setSubDetails] = useState<any>(null);
   const [detailsLoading, setDetailsLoading] = useState(false);
+  const [verifying, setVerifying] = useState(false);
+  const [verifyCountdown, setVerifyCountdown] = useState(0);
 
   useEffect(() => {
     let unsubAuth = () => {};
@@ -138,7 +140,23 @@ export default function Subscribe() {
       const { subscriptionId, razorpayKeyId } = await createSubscription(user.uid, user.email || '', user.displayName || '');
       await openCheckout({
         subscriptionId, razorpayKeyId, userEmail: user.email || '', userName: user.displayName || '',
-        onSuccess: async () => { setMsg({ t: 'ok', text: '✅ Payment successful! Activating your subscription…' }); setTimeout(async () => { await refresh(); setBusy(false); }, 4000); },
+        onSuccess: async () => { 
+          setMsg(null);
+          setBusy(true);
+          setVerifying(true);
+          setVerifyCountdown(10);
+          
+          const int = setInterval(() => {
+            setVerifyCountdown(c => c > 0 ? c - 1 : 0);
+          }, 1000);
+          
+          setTimeout(async () => { 
+            clearInterval(int);
+            await refresh(); 
+            setVerifying(false);
+            setBusy(false); 
+          }, 10000); 
+        },
         onDismiss: () => setBusy(false),
       });
     } catch (e: any) { setMsg({ t: 'err', text: e.message }); setBusy(false); }
@@ -190,8 +208,9 @@ export default function Subscribe() {
         )}
 
         {/* ── Plan Cards ── */}
-        <div className="grid md:grid-cols-2 gap-6 mb-16 max-w-3xl mx-auto">
-          {/* Free */}
+        {!sub?.isPro && (
+          <div className="grid md:grid-cols-2 gap-6 mb-16 max-w-3xl mx-auto">
+            {/* Free */}
           <motion.div {...fadeUp(1)} className="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
             <h3 className="text-lg font-bold text-slate-900">Free</h3>
             <p className="text-slate-400 text-sm mb-5">Basic package search</p>
@@ -252,6 +271,28 @@ export default function Subscribe() {
             )}
           </motion.div>
         </div>
+        )}
+
+        {/* ── Payment Verifying Overlay ── */}
+        {verifying && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 backdrop-blur-sm p-4">
+            <motion.div initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="bg-white rounded-3xl shadow-2xl p-8 max-w-sm w-full text-center">
+              <div className="w-20 h-20 mx-auto bg-blue-50/50 rounded-full flex items-center justify-center mb-6 relative">
+                <div className="absolute inset-0 border-[3px] border-blue-400 rounded-full border-t-transparent animate-spin"></div>
+                <div className="absolute inset-2 border-[3px] border-indigo-300 rounded-full border-b-transparent animate-spin" style={{ animationDirection: 'reverse', animationDuration: '1.5s' }}></div>
+                <Zap className="w-8 h-8 text-blue-600 animate-pulse" />
+              </div>
+              <h3 className="text-2xl font-bold text-slate-900 mb-2">Verifying Payment</h3>
+              <p className="text-slate-500 mb-6 text-sm leading-relaxed">
+                Your money is safe! Please don't close this window. We are securely activating your premium features.
+              </p>
+              <div className="bg-slate-50 rounded-xl p-4 border border-slate-100">
+                <div className="text-4xl font-black text-blue-600 mb-1">{verifyCountdown}s</div>
+                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Estimated Time</div>
+              </div>
+            </motion.div>
+          </div>
+        )}
 
         {/* ── Active Subscription Card ── */}
         {user && sub?.isPro && (
