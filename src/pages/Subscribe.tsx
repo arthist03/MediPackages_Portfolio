@@ -111,6 +111,10 @@ export default function Subscribe() {
     try {
       const data = await fetchSubscriptionDetails(uid);
       setSubDetails(data);
+      // If the API auto-synced Firestore (webhook missed), refresh sub status
+      if (data?.synced) {
+        setSub(await getUserSubscription(uid));
+      }
     } catch { setSubDetails(null); }
     finally { setDetailsLoading(false); }
   };
