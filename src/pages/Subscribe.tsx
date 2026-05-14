@@ -124,6 +124,12 @@ export default function Subscribe() {
 
   const doSubscribe = async () => {
     if (!user) return; setBusy(true); setMsg(null);
+    // If already subscribed, just refresh details
+    if (sub?.isPro) {
+      await refresh();
+      setBusy(false);
+      return;
+    }
     try {
       const { subscriptionId, razorpayKeyId } = await createSubscription(user.uid, user.email || '', user.displayName || '');
       await openCheckout({
