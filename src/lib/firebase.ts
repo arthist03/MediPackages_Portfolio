@@ -110,7 +110,7 @@ export async function handleRedirectResult() {
 function generateSessionId(): string {
   const arr = new Uint8Array(16);
   crypto.getRandomValues(arr);
-  return Array.from(arr, b => b.toString(16).padLeft(2, '0')).join('');
+  return Array.from(arr, b => b.toString(16).padStart(2, '0')).join('');
 }
 
 // Store the session ID for this tab
