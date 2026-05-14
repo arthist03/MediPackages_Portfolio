@@ -101,3 +101,19 @@ export async function cancelSubscription(uid: string) {
 
   return response.json();
 }
+
+export async function fetchSubscriptionDetails(uid: string) {
+  const baseUrl = import.meta.env.VITE_API_BASE_URL || '';
+  const response = await fetch(`${baseUrl}/api/subscription-details`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ uid }),
+  });
+
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.error || 'Failed to fetch subscription details');
+  }
+
+  return response.json();
+}

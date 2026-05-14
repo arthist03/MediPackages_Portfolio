@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
-import { Check, Crown, Zap, Shield, Sparkles, LogOut, Loader2, X, AlertCircle, ScanLine, Brain, Flame, FileText, HeadphonesIcon } from 'lucide-react';
+import { Check, Crown, Zap, Shield, Sparkles, LogOut, Loader2, X, AlertCircle, ScanLine, Brain, Flame, FileText, HeadphonesIcon, Calendar, Receipt, ExternalLink, CreditCard } from 'lucide-react';
 import {
   signInWithGoogle,
   signInWithEmail,
@@ -11,7 +11,7 @@ import {
   setActiveSession,
   watchActiveSession,
 } from '../lib/firebase';
-import { createSubscription, openCheckout, cancelSubscription } from '../lib/razorpay';
+import { createSubscription, openCheckout, cancelSubscription, fetchSubscriptionDetails } from '../lib/razorpay';
 import type { User } from 'firebase/auth';
 
 interface SubStatus {
@@ -48,6 +48,8 @@ export default function Subscribe() {
   const [email, setEmail] = useState('');
   const [pass, setPass] = useState('');
   const [sessionConflict, setSessionConflict] = useState(false);
+  const [subDetails, setSubDetails] = useState<any>(null);
+  const [detailsLoading, setDetailsLoading] = useState(false);
 
   useEffect(() => {
     let unsubAuth = () => {};
@@ -73,6 +75,7 @@ export default function Subscribe() {
           if (u) {
             try {
               setSub(await getUserSubscription(u.uid));
+              loadDetails(u.uid);
               // Register this web session and listen for conflicts
               await setActiveSession(u.uid);
               unsubSession(); // clear previous
@@ -96,7 +99,21 @@ export default function Subscribe() {
     };
   }, []);
 
-  const refresh = async () => { if (user) setSub(await getUserSubscription(user.uid)); };
+  const refresh = async () => {
+    if (user) {
+      setSub(await getUserSubscription(user.uid));
+      loadDetails(user.uid);
+    }
+  };
+
+  const loadDetails = async (uid: string) => {
+    setDetailsLoading(true);
+    try {
+      const data = await fetchSubscriptionDetails(uid);
+      setSubDetails(data);
+    } catch { setSubDetails(null); }
+    finally { setDetailsLoading(false); }
+  };
 
   const doGoogle = async () => { setBusy(true); setMsg(null); try { await signInWithGoogle(); } catch (e: any) { setMsg({ t: 'err', text: e.message }); } finally { setBusy(false); } };
 
@@ -228,21 +245,24 @@ export default function Subscribe() {
 
         {/* ── Active Subscription Card ── */}
         {user && sub?.isPro && (
-          <motion.div {...fadeUp(3)} className="max-w-xl mx-auto mb-14">
+          <motion.div {...fadeUp(3)} className="max-w-2xl mx-auto mb-14 space-y-4">
+            {/* Main Status Card */}
             <div className="bg-gradient-to-br from-indigo-600 to-blue-700 rounded-2xl p-6 text-white shadow-xl">
-              <div className="flex items-center gap-3 mb-4">
+              <div className="flex items-center gap-3 mb-5">
                 <div className="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center"><Crown className="w-5 h-5" /></div>
                 <div>
                   <h2 className="text-lg font-bold">You're Pro! 🎉</h2>
                   <p className="text-blue-200 text-sm">Your subscription is active</p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-3 mb-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-5">
                 {[
-                  ['Plan', sub.plan === 'trial' ? 'Trial' : 'Pro'],
-                  [sub.plan === 'trial' ? 'Trial Ends' : 'Renews', sub.endDate ? sub.endDate.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
+                  ['Plan', sub.plan === 'trial' ? 'Trial' : 'Pro Monthly'],
+                  ['Status', sub.status === 'cancelled' ? '⚠️ Cancelled' : '✅ Active'],
+                  [sub.plan === 'trial' ? 'Trial Ends' : 'Renews On', sub.endDate ? sub.endDate.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
                   ['AI Tokens', '50,000/day'],
-                  ['Source', (sub.grantedBy || 'payment')],
+                  ['Next Charge', subDetails?.subscription?.chargeAt ? new Date(subDetails.subscription.chargeAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
+                  ['Amount', `₹${subDetails?.subscription?.amount || 99}/mo`],
                 ].map(([l, v]) => (
                   <div key={l} className="bg-white/10 rounded-xl p-3">
                     <p className="text-blue-200 text-[11px] font-medium mb-0.5">{l}</p>
@@ -250,11 +270,89 @@ export default function Subscribe() {
                   </div>
                 ))}
               </div>
-              {sub.status !== 'cancelled' && (sub.grantedBy === 'payment' || sub.grantedBy === 'trial') && (
-                <button onClick={() => setCancelOpen(true)} className="text-xs text-blue-200 hover:text-white underline underline-offset-2">Cancel subscription</button>
+
+              {/* Subscription ID */}
+              {subDetails?.subscription?.id && (
+                <div className="bg-white/5 rounded-lg px-3 py-2 mb-4 flex items-center gap-2">
+                  <CreditCard className="w-4 h-4 text-blue-200 shrink-0" />
+                  <p className="text-[11px] text-blue-200">Subscription ID: <span className="font-mono text-white/80">{subDetails.subscription.id}</span></p>
+                </div>
               )}
-              {sub.status === 'cancelled' && <p className="text-xs text-yellow-200">⚠️ Cancelled — active until {sub.endDate?.toLocaleDateString('en-IN')}</p>}
+
+              <div className="flex items-center gap-4 flex-wrap">
+                {sub.status !== 'cancelled' && (sub.grantedBy === 'payment' || sub.grantedBy === 'trial') && (
+                  <button onClick={() => setCancelOpen(true)} className="text-xs text-blue-200 hover:text-white underline underline-offset-2">Cancel subscription</button>
+                )}
+                {sub.status === 'cancelled' && <p className="text-xs text-yellow-200">⚠️ Cancelled — active until {sub.endDate?.toLocaleDateString('en-IN')}</p>}
+                {subDetails?.subscription?.shortUrl && (
+                  <a href={subDetails.subscription.shortUrl} target="_blank" rel="noreferrer" className="text-xs text-blue-200 hover:text-white flex items-center gap-1">
+                    <ExternalLink className="w-3 h-3" /> Razorpay Portal
+                  </a>
+                )}
+              </div>
             </div>
+
+            {/* Billing Info Card */}
+            {subDetails?.subscription && (
+              <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                <div className="flex items-center gap-2 mb-4">
+                  <Calendar className="w-5 h-5 text-indigo-600" />
+                  <h3 className="text-sm font-bold text-slate-900">Billing Details</h3>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
+                  {[
+                    ['Current Period Start', subDetails.subscription.currentStart ? new Date(subDetails.subscription.currentStart).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
+                    ['Current Period End', subDetails.subscription.currentEnd ? new Date(subDetails.subscription.currentEnd).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
+                    ['Payments Made', `${subDetails.subscription.paidCount || 0} of ${subDetails.subscription.totalCount || '∞'}`],
+                    ['Remaining Cycles', subDetails.subscription.remainingCount ?? '—'],
+                    ['Razorpay Status', subDetails.subscription.status || '—'],
+                    ['Created', subDetails.subscription.createdAt ? new Date(subDetails.subscription.createdAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'],
+                  ].map(([l, v]) => (
+                    <div key={l} className="bg-slate-50 rounded-xl p-3">
+                      <p className="text-[11px] text-slate-400 font-medium mb-0.5">{l}</p>
+                      <p className="font-semibold text-slate-800 capitalize">{v}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Invoices Card */}
+            {subDetails?.invoices && subDetails.invoices.length > 0 && (
+              <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                <div className="flex items-center gap-2 mb-4">
+                  <Receipt className="w-5 h-5 text-indigo-600" />
+                  <h3 className="text-sm font-bold text-slate-900">Payment History</h3>
+                </div>
+                <div className="divide-y divide-slate-100">
+                  {subDetails.invoices.map((inv: any) => (
+                    <div key={inv.id} className="flex items-center justify-between py-3">
+                      <div>
+                        <p className="text-sm font-semibold text-slate-800">₹{inv.amount}</p>
+                        <p className="text-xs text-slate-400">{inv.date ? new Date(inv.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'}</p>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${
+                          inv.status === 'paid' ? 'bg-emerald-50 text-emerald-600' : 'bg-amber-50 text-amber-600'
+                        }`}>{inv.status}</span>
+                        {inv.shortUrl && (
+                          <a href={inv.shortUrl} target="_blank" rel="noreferrer" className="text-indigo-500 hover:text-indigo-700">
+                            <ExternalLink className="w-3.5 h-3.5" />
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {detailsLoading && (
+              <div className="text-center py-4">
+                <Loader2 className="w-5 h-5 animate-spin text-indigo-400 mx-auto" />
+                <p className="text-xs text-slate-400 mt-1">Loading billing details…</p>
+              </div>
+            )}
           </motion.div>
         )}
 
