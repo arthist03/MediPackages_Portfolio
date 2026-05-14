@@ -176,14 +176,22 @@ export default function Subscribe() {
 
         {/* ── Hero ── */}
         <motion.div {...fadeUp(0)} className="text-center mb-14">
-          <span className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-100 to-yellow-100 px-4 py-1.5 rounded-full mb-5 text-sm font-semibold text-amber-700">
-            <Crown className="w-4 h-4" /> MediPackages Pro
+          <span className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-100 to-yellow-100 px-4 py-1.5 rounded-full mb-5 text-sm font-semibold text-amber-700 shadow-sm border border-amber-200/50">
+            <Crown className="w-4 h-4" /> {sub?.isPro ? 'Pro Dashboard' : 'MediPackages Pro'}
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
-            Simple pricing,<br className="hidden sm:block" /> powerful features
+            {sub?.isPro ? (
+              <>Your Premium <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Access</span></>
+            ) : (
+              <>Simple pricing,<br className="hidden sm:block" /> powerful features</>
+            )}
           </h1>
           <p className="text-lg text-slate-500 max-w-xl mx-auto">
-            Everything you need for PMJAY &amp; Maa Yojana — starting at just <strong className="text-slate-800">₹99/month</strong>.
+            {sub?.isPro ? (
+              <>Manage your subscription, billing details, and invoices below.</>
+            ) : (
+              <>Everything you need for PMJAY &amp; Maa Yojana — starting at just <strong className="text-slate-800">₹99/month</strong>.</>
+            )}
           </p>
         </motion.div>
 
