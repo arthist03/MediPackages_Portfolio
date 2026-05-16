@@ -1,4 +1,4 @@
-import{c as a}from"./index-DrisaL2o-1778855449833.js";/**
+import{c as a}from"./index-YJuPYXiD-1778956237482.js";/**
  * @license lucide-react v0.546.0 - ISC
  *
  * This source code is licensed under the ISC license.
