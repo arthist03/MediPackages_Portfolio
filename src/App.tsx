@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Suspense, lazy, useState, useEffect } from 'react';
+import { Suspense, lazy, useState, useEffect, useCallback } from 'react';
 import { Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence } from "motion/react";
 import { Navbar } from "./components/Navbar";
@@ -53,22 +53,25 @@ export default function App() {
   const [renderApp, setRenderApp] = useState(false);
 
   useEffect(() => {
-    // Mount the main app at 2000ms, which is 800ms before it becomes visible
-    // and 340ms before the zoom-out starts at 2340ms (3 * 0.78).
-    // This gives the browser plenty of time to mount, calculate styles,
-    // and layout the home screen in the background without overlapping
-    // with the active splash screen animations, avoiding layout-induced stutter.
+    // Mount the app almost immediately in the background so the browser
+    // has time to parse and layout the DOM before the heavy splash animations.
+    // This prevents layout-induced stutter mid-animation.
     const timer = setTimeout(() => {
       setRenderApp(true);
-    }, 2000);
+    }, 50);
     return () => clearTimeout(timer);
+  }, []);
+
+  // Memoize to prevent SplashScreen's useEffect from re-running when App re-renders
+  const handleSplashComplete = useCallback(() => {
+    setShowSplash(false);
   }, []);
 
   return (
     <>
       <AnimatePresence mode="wait">
         {showSplash && (
-          <SplashScreen key="splash" onComplete={() => setShowSplash(false)} />
+          <SplashScreen key="splash" onComplete={handleSplashComplete} />
         )}
       </AnimatePresence>
 
@@ -76,7 +79,7 @@ export default function App() {
         <div 
           className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic"
           style={{
-            visibility: showSplash && !renderApp ? "hidden" : "visible"
+            display: showSplash ? "none" : "flex" // Use display:none to completely remove from render tree during splash, improving perf
           }}
         >
           <Navbar />
