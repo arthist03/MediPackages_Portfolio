@@ -67,7 +67,7 @@ export function Navbar() {
           className={cn(
             "flex items-center justify-between rounded-full transition-all duration-500",
             scrolled
-              ? "bg-white/80 backdrop-blur-xl border border-white/70 shadow-[0_10px_30px_rgba(0,82,212,0.12)] px-3 py-2 sm:px-5 sm:py-2.5"
+              ? "glass-panel px-3 py-2 sm:px-5 sm:py-2.5"
               : "bg-transparent px-2 py-2",
           )}
         >
@@ -83,7 +83,12 @@ export function Navbar() {
             </div>
             <span
               className={cn(
-                "font-display font-bold tracking-tight text-slate-900 transition-all duration-300",
+                "font-display font-bold tracking-tight transition-all duration-300",
+                scrolled
+                  ? "text-slate-900"
+                  : location.pathname === "/about"
+                  ? "text-white"
+                  : "text-slate-900",
                 scrolled ? "text-lg" : "text-xl",
               )}
             >

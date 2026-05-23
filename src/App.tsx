@@ -3,12 +3,13 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Suspense, lazy } from 'react';
+import { Suspense, lazy, useState, useEffect } from 'react';
 import { Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence } from "motion/react";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Loader2 } from 'lucide-react';
+import SplashScreen from "./components/SplashScreen";
 
 const Home = lazy(() => import("./pages/Home"));
 const Features = lazy(() => import("./pages/Features"));
@@ -48,13 +49,43 @@ function AnimatedRoutes() {
 }
 
 export default function App() {
+  const [showSplash, setShowSplash] = useState(true);
+  const [renderApp, setRenderApp] = useState(false);
+
+  useEffect(() => {
+    // Mount the main app at 2000ms, which is 800ms before it becomes visible
+    // and 340ms before the zoom-out starts at 2340ms (3 * 0.78).
+    // This gives the browser plenty of time to mount, calculate styles,
+    // and layout the home screen in the background without overlapping
+    // with the active splash screen animations, avoiding layout-induced stutter.
+    const timer = setTimeout(() => {
+      setRenderApp(true);
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <div className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic">
-      <Navbar />
-      <main className="grow">
-        <AnimatedRoutes />
-      </main>
-      <Footer />
-    </div>
+    <>
+      <AnimatePresence mode="wait">
+        {showSplash && (
+          <SplashScreen key="splash" onComplete={() => setShowSplash(false)} />
+        )}
+      </AnimatePresence>
+
+      {renderApp && (
+        <div 
+          className="min-h-screen flex flex-col selection:bg-oceanic/20 selection:text-oceanic"
+          style={{
+            visibility: showSplash && !renderApp ? "hidden" : "visible"
+          }}
+        >
+          <Navbar />
+          <main className="grow">
+            <AnimatedRoutes />
+          </main>
+          <Footer />
+        </div>
+      )}
+    </>
   );
 }

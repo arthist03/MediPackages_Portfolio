@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Righteous&family=Bungee&family=Cinzel+Decorative:wght@700&family=Creepster&family=Eater&family=Fascinate+Inline&family=Fredoka+One&family=Kumar+One+Outline&family=Major+Mono+Display&family=Megrim&family=Monoton&family=Nabla&family=Orbitron:wght@700&family=Pacifico&family=Permanent+Marker&family=Press+Start+2P&family=Rubik+Glitch&family=Rubik+Iso&family=Rye&family=Satisfy&family=Special+Elite&family=Syncopate:wght@700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -7,24 +7,90 @@
 
   --color-oceanic: #0052D4;
   --color-electric: #0080FF;
+  --color-gold: #F59E0B;
+  --color-emerald: #10B981;
+  --color-violet: #8B5CF6;
   --color-glass: rgba(255, 255, 255, 0.1);
   --color-glass-border: rgba(255, 255, 255, 0.2);
+
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-blob: blob 7s infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes shimmer {
+    from {
+      backgroundPosition: 200% 0;
+    }
+    to {
+      backgroundPosition: -200% 0;
+    }
+  }
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+  @keyframes float {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }
 }
 
 @layer utilities {
   .glass-panel {
-    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-[0_8px_32px_0_rgba(0,82,212,0.1)];
+    @apply bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_0_rgba(0,82,212,0.15)] transition-all duration-300;
+  }
+  .glass-panel:hover {
+    @apply shadow-[0_12px_40px_0_rgba(0,82,212,0.25)] border-white/80;
   }
   .glass-panel-dark {
-    @apply bg-slate-900/70 backdrop-blur-md border border-slate-700/50 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
+    @apply bg-slate-900/80 backdrop-blur-xl border border-slate-700/60 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)] transition-all duration-300;
+  }
+  .glass-panel-dark:hover {
+    @apply shadow-[0_12px_40px_0_rgba(0,128,255,0.15)] border-slate-600/80;
   }
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-oceanic to-electric;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-oceanic via-electric to-oceanic bg-[length:200%_auto] animate-shimmer;
+  }
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-amber-400 to-amber-600;
+  }
+  .mesh-bg {
+    background-color: #f8fafc;
+    background-image: 
+      radial-gradient(at 40% 20%, hsla(217,100%,70%,0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, hsla(189,100%,56%,0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, hsla(228,100%,74%,0.15) 0px, transparent 50%);
+  }
+  .mesh-bg-dark {
+    background-color: #0f172a;
+    background-image: 
+      radial-gradient(at 40% 20%, hsla(217,100%,70%,0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, hsla(250,100%,66%,0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, hsla(228,100%,74%,0.15) 0px, transparent 50%);
   }
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden;
+  @apply bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden selection:bg-oceanic/20 selection:text-oceanic;
+  scroll-behavior: smooth;
 }
 
 .nav-9 .item {
