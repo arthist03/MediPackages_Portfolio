@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Righteous&family=Bungee&family=Cinzel+Decorative:wght@700&family=Creepster&family=Eater&family=Fascinate+Inline&family=Fredoka+One&family=Kumar+One+Outline&family=Major+Mono+Display&family=Megrim&family=Monoton&family=Nabla&family=Orbitron:wght@700&family=Pacifico&family=Permanent+Marker&family=Press+Start+2P&family=Rubik+Glitch&family=Rubik+Iso&family=Rye&family=Satisfy&family=Special+Elite&family=Syncopate:wght@700&display=swap');
+/* Essential fonts only — decorative fonts are lazy-loaded on the About Us page */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {

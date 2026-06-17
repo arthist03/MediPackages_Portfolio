@@ -11,6 +11,10 @@ import {
   CheckCircle2
 } from "lucide-react";
 
+// Lazy-load decorative fonts only when this page renders (saves ~800KB globally)
+const DECORATIVE_FONTS_URL =
+  "https://fonts.googleapis.com/css2?family=Righteous&family=Bungee&family=Cinzel+Decorative:wght@700&family=Creepster&family=Eater&family=Fascinate+Inline&family=Fredoka+One&family=Kumar+One+Outline&family=Major+Mono+Display&family=Megrim&family=Monoton&family=Nabla&family=Orbitron:wght@700&family=Pacifico&family=Permanent+Marker&family=Press+Start+2P&family=Rubik+Glitch&family=Rubik+Iso&family=Rye&family=Satisfy&family=Special+Elite&family=Syncopate:wght@700&display=swap";
+
 const fonts = [
   "'Righteous', sans-serif",
   "'Orbitron', sans-serif",
@@ -51,6 +55,22 @@ const colors = [
 
 export default function AboutUs() {
   const baseUrl = import.meta.env.BASE_URL;
+
+  // Dynamically inject the decorative fonts stylesheet on mount
+  useEffect(() => {
+    const linkId = "decorative-fonts-stylesheet";
+    if (!document.getElementById(linkId)) {
+      const link = document.createElement("link");
+      link.id = linkId;
+      link.rel = "stylesheet";
+      link.href = DECORATIVE_FONTS_URL;
+      document.head.appendChild(link);
+    }
+    return () => {
+      const existing = document.getElementById(linkId);
+      if (existing) existing.remove();
+    };
+  }, []);
 
   const [fontStyle, setFontStyle] = useState({
     fontFamily: fonts[0],
