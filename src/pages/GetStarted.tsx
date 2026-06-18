@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Link } from "react-router-dom";
 import {
@@ -15,7 +15,8 @@ import {
   Layers,
   AlertCircle,
   TrendingUp,
-  FileCheck
+  FileCheck,
+  Download
 } from "lucide-react";
 import { PageTransition } from "@/components/PageTransition";
 import SEO from "@/lib/SEO";
@@ -328,6 +329,35 @@ const examples: PackageExample[] = [
 
 export default function GetStarted() {
   const [activeTab, setActiveTab] = useState<'narrative' | 'diagnostic' | 'direct'>('narrative');
+  const [showScrollBtn, setShowScrollBtn] = useState(true);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const target = document.getElementById("download-apps");
+      if (target) {
+        const rect = target.getBoundingClientRect();
+        // Hide button if the target section is already in view (near the top/mid screen)
+        if (rect.top < window.innerHeight * 0.75) {
+          setShowScrollBtn(false);
+        } else {
+          setShowScrollBtn(true);
+        }
+      }
+    };
+    
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    // Run once initially to check status
+    handleScroll();
+    
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const scrollToApps = () => {
+    const element = document.getElementById("download-apps");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   // Helper function to highlight text matches
   const highlightText = (text: string, highlights: string[]) => {
@@ -563,7 +593,7 @@ export default function GetStarted() {
           </div>
 
           {/* Choose Your Platform Section (Moved below the interactive playground) */}
-          <div className="mt-20 border-t border-slate-200/60 pt-20 max-w-6xl mx-auto">
+          <div id="download-apps" className="mt-20 border-t border-slate-200/60 pt-20 max-w-6xl mx-auto scroll-mt-24">
             <div className="text-center mb-16 max-w-3xl mx-auto">
               <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-electric/10 text-electric font-bold text-xs mb-4 uppercase tracking-wider">
                 <Smartphone className="w-3.5 h-3.5" /> Platform Support
@@ -627,6 +657,23 @@ export default function GetStarted() {
               })}
             </div>
           </div>
+
+          {/* Floating Download Button */}
+          <AnimatePresence>
+            {showScrollBtn && (
+              <motion.button
+                initial={{ opacity: 0, y: 20, scale: 0.9 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: 20, scale: 0.9 }}
+                transition={{ duration: 0.3 }}
+                onClick={scrollToApps}
+                className="fixed bottom-6 left-6 z-50 flex items-center gap-2.5 px-5 py-3.5 rounded-full bg-linear-to-r from-oceanic to-electric text-white text-sm font-bold shadow-[0_8px_30px_rgba(0,82,212,0.3)] border border-white/20 hover:shadow-[0_12px_40px_rgba(0,82,212,0.5)] transition-all cursor-pointer group hover:scale-[1.03] active:scale-95"
+              >
+                <Download className="w-4 h-4 animate-bounce group-hover:animate-none shrink-0" />
+                <span>Download App</span>
+              </motion.button>
+            )}
+          </AnimatePresence>
         </section>
       </PageTransition>
     </>

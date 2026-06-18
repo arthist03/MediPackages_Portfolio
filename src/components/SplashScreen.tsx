@@ -12,20 +12,20 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
     // 1. Snappily transition to merge state (M and P slide in)
     setStep("merge");
 
-    // 2. Expand to show full MediPackages after 0.8s
+    // 2. Expand to show full MediPackages after 0.45s
     const expandTimer = setTimeout(() => {
       setStep("expand");
-    }, 800);
+    }, 450);
 
-    // 3. Zoom out to exit after 2.2s
+    // 3. Zoom out to exit after 1.25s
     const exitTimer = setTimeout(() => {
       setStep("exit");
-    }, 2200);
+    }, 1250);
 
-    // 4. Complete splash screen and unmount after 3.0s
+    // 4. Complete splash screen and unmount after 1.75s
     const completeTimer = setTimeout(() => {
       onComplete();
-    }, 3000);
+    }, 1750);
 
     return () => {
       clearTimeout(expandTimer);
@@ -41,7 +41,7 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
     expand: { opacity: 1 },
     exit: {
       opacity: 0,
-      transition: { duration: 0.8, ease: "easeInOut" as const }
+      transition: { duration: 0.5, ease: "easeInOut" as const }
     }
   };
 
@@ -61,7 +61,7 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
       scale: [1, 0.94, 15],
       opacity: [1, 1, 0],
       transition: { 
-        duration: 0.8, 
+        duration: 0.5, 
         times: [0, 0.2, 1], 
         ease: ["easeInOut", "easeIn"] as const 
       }

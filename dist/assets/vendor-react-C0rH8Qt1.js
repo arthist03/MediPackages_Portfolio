@@ -1,4 +1,4 @@
-import{a as O}from"./vendor-motion-DdoBzJKU-1781777598715.js";var y={exports:{}},n={};/**
+import{a as O}from"./vendor-motion-DdoBzJKU.js";var y={exports:{}},n={};/**
  * @license React
  * react-dom.production.js
  *

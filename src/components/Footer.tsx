@@ -73,7 +73,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-400 hover:text-white transition-colors flex items-center gap-2 group">
+                <Link to="/reviews" className="text-slate-400 hover:text-white transition-colors flex items-center gap-2 group">
                   <span className="w-1.5 h-1.5 rounded-full bg-electric opacity-0 group-hover:opacity-100 transition-opacity"></span> Reviews
                 </Link>
               </li>
