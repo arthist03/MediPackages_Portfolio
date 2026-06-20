@@ -49,9 +49,10 @@ jobs:
           VITE_API_BASE_URL: ${{ secrets.VITE_API_BASE_URL || 'https://medipackages-api.vercel.app' }}
         run: npm run build
 
-      - name: Copy SPA fallback and .htaccess
+      - name: Copy SPA fallback and app folder
         run: |
           cp dist/index.html dist/404.html
+          cp -R app dist/app
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
