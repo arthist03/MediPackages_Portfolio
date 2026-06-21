@@ -22,6 +22,7 @@ const AndroidBeta = lazy(() => import("./pages/AndroidBeta.tsx"));
 const IOSBeta = lazy(() => import("./pages/IOSBeta.tsx"));
 const Subscribe = lazy(() => import("./pages/Subscribe.tsx"));
 const Reviews = lazy(() => import("./pages/Reviews.tsx"));
+const Newsletters = lazy(() => import("./pages/Newsletters.tsx"));
 
 function PageLoader() {
   return (
@@ -47,6 +48,7 @@ function AnimatedRoutes() {
         <Route path="/get-started/ios" element={<Suspense fallback={<PageLoader />}><IOSBeta /></Suspense>} />
         <Route path="/subscribe" element={<Suspense fallback={<PageLoader />}><Subscribe /></Suspense>} />
         <Route path="/reviews" element={<Suspense fallback={<PageLoader />}><Reviews /></Suspense>} />
+        <Route path="/newsletters" element={<Suspense fallback={<PageLoader />}><Newsletters /></Suspense>} />
       </Routes>
     </AnimatePresence>
   );

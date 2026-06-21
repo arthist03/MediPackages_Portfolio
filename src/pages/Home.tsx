@@ -8,6 +8,7 @@ import {
   Camera,
   WifiOff,
   Sparkles,
+  Newspaper,
 } from "lucide-react";
 import { MagnetButton } from "@/components/MagnetButton";
 import { PageTransition } from "@/components/PageTransition";
@@ -261,7 +262,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
                 {
                   title: "AI Smart Search",
@@ -284,6 +285,14 @@ export default function Home() {
                   color: "from-amber-500 to-orange-500",
                   bg: "bg-amber-500/10 text-amber-400"
                 },
+                {
+                  title: "Healthcare News",
+                  desc: "Swipe through premium, exclusive healthcare news & PMJAY updates tailored just for you.",
+                  icon: Newspaper,
+                  color: "from-purple-500 to-pink-500",
+                  bg: "bg-purple-500/10 text-purple-400",
+                  link: "/newsletters"
+                },
               ].map((feature, idx) => (
                 <motion.div
                   key={idx}
@@ -295,15 +304,41 @@ export default function Home() {
                 >
                   <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${feature.color} opacity-0 group-hover:opacity-10 blur-3xl transition-opacity duration-500`} />
                   
-                  <div className={`w-16 h-16 rounded-2xl ${feature.bg} flex items-center justify-center mb-8 border border-white/10 group-hover:scale-110 transition-transform duration-500 shadow-lg`}>
-                    <feature.icon size={32} strokeWidth={2} />
-                  </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">
-                    {feature.title}
-                  </h3>
-                  <p className="text-slate-400 leading-relaxed font-medium">
-                    {feature.desc}
-                  </p>
+                  {feature.link ? (
+                    <div 
+                      onClick={() => navigate(feature.link!)}
+                      className="cursor-pointer h-full flex flex-col"
+                    >
+                      <div className={`w-16 h-16 rounded-2xl ${feature.bg} flex items-center justify-center mb-8 border border-white/10 group-hover:scale-110 transition-transform duration-500 shadow-lg relative`}>
+                        <feature.icon size={32} strokeWidth={2} />
+                        <div className="absolute -top-2 -right-2 bg-red-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full animate-pulse shadow-lg shadow-red-500/50">NEW</div>
+                      </div>
+                      <h3 className="text-2xl font-bold text-white mb-4">
+                        {feature.title}
+                      </h3>
+                      <p className="text-slate-400 leading-relaxed font-medium flex-1">
+                        {feature.desc}
+                      </p>
+                      <div className="mt-8 pt-4 border-t border-white/5">
+                        <button className="flex items-center gap-2 text-sm font-bold text-white bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-3 rounded-xl shadow-[0_0_20px_rgba(168,85,247,0.4)] group-hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] group-hover:scale-105 transition-all duration-300 w-full justify-center relative overflow-hidden">
+                          <span className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out"></span>
+                          <span className="relative z-10 flex items-center gap-2">Tap to Read <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" /></span>
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
+                      <div className={`w-16 h-16 rounded-2xl ${feature.bg} flex items-center justify-center mb-8 border border-white/10 group-hover:scale-110 transition-transform duration-500 shadow-lg`}>
+                        <feature.icon size={32} strokeWidth={2} />
+                      </div>
+                      <h3 className="text-2xl font-bold text-white mb-4">
+                        {feature.title}
+                      </h3>
+                      <p className="text-slate-400 leading-relaxed font-medium">
+                        {feature.desc}
+                      </p>
+                    </>
+                  )}
                 </motion.div>
               ))}
             </div>
