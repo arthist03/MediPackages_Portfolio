@@ -183,7 +183,7 @@ export default function AboutUs() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="font-display text-5xl md:text-7xl font-black mb-8 tracking-tight leading-[1.1] text-white"
+              className="font-display text-4xl md:text-7xl font-black mb-8 tracking-tight leading-[1.1] text-white"
             >
               Where Clinical Insight <br className="hidden md:block" />
               <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-indigo-400 to-violet-500 animate-shimmer bg-[length:200%_auto]">

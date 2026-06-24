@@ -12,20 +12,20 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
     // 1. Snappily transition to merge state (M and P slide in)
     setStep("merge");
 
-    // 2. Expand to show full MediPackages after 0.45s
+    // 2. Expand to show full MediPackages after 0.3s
     const expandTimer = setTimeout(() => {
       setStep("expand");
-    }, 450);
+    }, 500);
 
-    // 3. Zoom out to exit after 1.25s
+    // 3. Zoom out to exit after 0.8s
     const exitTimer = setTimeout(() => {
       setStep("exit");
-    }, 1250);
+    }, 1000);
 
-    // 4. Complete splash screen and unmount after 1.75s
+    // 4. Complete splash screen and unmount after 1.1s
     const completeTimer = setTimeout(() => {
       onComplete();
-    }, 1750);
+    }, 1500);
 
     return () => {
       clearTimeout(expandTimer);
@@ -41,29 +41,29 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
     expand: { opacity: 1 },
     exit: {
       opacity: 0,
-      transition: { duration: 0.5, ease: "easeInOut" as const }
+      transition: { duration: 0.3, ease: "easeInOut" as const }
     }
   };
 
   // Main logo container sequence: zoom-through exit at the end
   const logoContainerVariants: Variants = {
     initial: { scale: 0.95, opacity: 0 },
-    merge: { 
-      scale: 1, 
+    merge: {
+      scale: 1,
       opacity: 1,
       transition: { duration: 0.6, ease: "easeOut" as const }
     },
-    expand: { 
-      scale: 1, 
-      opacity: 1 
+    expand: {
+      scale: 1,
+      opacity: 1
     },
-    exit: { 
+    exit: {
       scale: [1, 0.94, 15],
       opacity: [1, 1, 0],
-      transition: { 
-        duration: 0.5, 
-        times: [0, 0.2, 1], 
-        ease: ["easeInOut", "easeIn"] as const 
+      transition: {
+        duration: 0.3,
+        times: [0, 0.2, 1],
+        ease: ["easeInOut", "easeIn"] as const
       }
     }
   };
@@ -71,8 +71,8 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   // M slides from left
   const mVariants: Variants = {
     initial: { x: -60, opacity: 0 },
-    merge: { 
-      x: 0, 
+    merge: {
+      x: 0,
       opacity: 1,
       transition: { duration: 0.6, ease: "easeOut" as const }
     },
@@ -83,8 +83,8 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   // P slides from right
   const pVariants: Variants = {
     initial: { x: 60, opacity: 0 },
-    merge: { 
-      x: 0, 
+    merge: {
+      x: 0,
       opacity: 1,
       transition: { duration: 0.6, ease: "easeOut" as const }
     },
@@ -96,8 +96,8 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   const ediVariants: Variants = {
     initial: { width: 0, opacity: 0 },
     merge: { width: 0, opacity: 0 },
-    expand: { 
-      width: "auto", 
+    expand: {
+      width: "auto",
       opacity: 1,
       transition: { duration: 0.6, ease: "easeOut" as const }
     },
@@ -108,8 +108,8 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   const ackagesVariants: Variants = {
     initial: { width: 0, opacity: 0 },
     merge: { width: 0, opacity: 0 },
-    expand: { 
-      width: "auto", 
+    expand: {
+      width: "auto",
       opacity: 1,
       transition: { duration: 0.6, ease: "easeOut" as const }
     },
@@ -120,8 +120,8 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   const subtitleVariants: Variants = {
     initial: { opacity: 0, y: 10 },
     merge: { opacity: 0, y: 10 },
-    expand: { 
-      opacity: 0.8, 
+    expand: {
+      opacity: 0.8,
       y: 0,
       transition: { delay: 0.3, duration: 0.6, ease: "easeOut" as const }
     },
@@ -153,17 +153,17 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
       >
         {/* Simple premium logo typography using 'Outfit' display font */}
         <div className="font-display text-5xl sm:text-7xl md:text-8xl font-black tracking-tight select-none flex items-center justify-center text-white">
-          
+
           {/* Medi component: M + edi */}
           <div className="flex items-center overflow-hidden">
-            <motion.span 
-              variants={mVariants} 
+            <motion.span
+              variants={mVariants}
               className="text-white"
             >
               M
             </motion.span>
-            <motion.span 
-              variants={ediVariants} 
+            <motion.span
+              variants={ediVariants}
               className="overflow-hidden whitespace-nowrap text-slate-200"
               style={{ display: "inline-block" }}
             >
@@ -173,21 +173,21 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
 
           {/* Packages component: P + ackages */}
           <div className="flex items-center overflow-hidden">
-            <motion.span 
-              variants={pVariants} 
+            <motion.span
+              variants={pVariants}
               className="text-blue-400"
             >
               P
             </motion.span>
-            <motion.span 
-              variants={ackagesVariants} 
+            <motion.span
+              variants={ackagesVariants}
               className="overflow-hidden whitespace-nowrap text-blue-400"
               style={{ display: "inline-block" }}
             >
               ackages
             </motion.span>
           </div>
-          
+
         </div>
 
         {/* Premium subtle subtext */}

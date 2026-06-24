@@ -11,7 +11,6 @@ import { Footer } from "./components/Footer";
 import { Loader2 } from 'lucide-react';
 import SplashScreen from "./components/SplashScreen";
 import CookieConsent from "./components/CookieConsent";
-import TargetCursor from "./components/TargetCursor";
 
 const Home = lazy(() => import("./pages/Home"));
 const Features = lazy(() => import("./pages/Features"));
@@ -111,11 +110,6 @@ export default function App() {
             display: showSplash ? "none" : "flex" // Use display:none to completely remove from render tree during splash, improving perf
           }}
         >
-          <TargetCursor 
-            targetSelector="button, a, .cursor-target, [role='button'], input, textarea, select"
-            cursorColor="#0052D4"
-            cursorColorOnTarget="#0080FF"
-          />
           <Navbar />
           <main className="grow">
             <AnimatedRoutes />
